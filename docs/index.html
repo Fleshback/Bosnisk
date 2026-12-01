@@ -1189,7 +1189,7 @@ function vOral() {
 
 /* Claude */
 var HAS = { sample: null, downloads: null };
-var APPVER = "2026-12-01 16:29";
+var APPVER = "2026-12-01 16:32";
 var OFFLINE = !(window.claude && window.claude.use); // kjører utenfor Claude, f.eks. som installert app
 function askClaude(meaning) {
   var ss = UI.ss, it = ss.items[ss.i];
@@ -1388,17 +1388,20 @@ function vHomescreen() {
 /* ---------- Ord i sammenheng (luke-kort) ---------- */
 function clozeOK(w) { return w && w.t === "n" && w.g && !w.pt && !(w.ux && String(w.ux).indexOf("pl-irr") >= 0 && w.b === "oko"); }
 function clozeFor(w) {
-  var gl = (w.nd || w.n.split(/[;,(]/)[0]).trim(), fr = [], an = w.an && w.g === "m";
+  // Norske former: bestemt (nb/nd) til «om …» og «med …», ubestemt (ordboksformen) til «ingen …»
+  var indef = w.n.split(/[;,(]/)[0].trim(), def = w.nb || w.nd || indef, fr = [], an = w.an && w.g === "m";
   if (w.cat && w.cat.indexOf("pl") >= 0 && w.ndir) {
     fr.push({ cs: "lok", bs: cap(w.prep || "u") + " ___ sam.", no: "Jeg er " + w.nd + ".", why: (w.prep || "u") + " + lokativ: hvor." });
     fr.push({ cs: "akk", bs: "Idem " + (w.prep || "u") + " ___.", no: "Jeg drar " + w.ndir + ".", why: (w.prep || "u") + " + akkusativ: hvorhen." });
   } else {
-    fr.push({ cs: "lok", bs: "Govorimo o ___.", no: "Vi snakker om " + gl + ".", why: "o + lokativ: «om»." });
-    fr.push({ cs: "gen", bs: "Nema ___.", no: w.an ? cap(gl) + " er ikke her." : "Det er ikke noe " + gl.replace(/^(en|et|ei) /, "") + ".", why: "nema + genitiv: noe eller noen finnes ikke." });
-    if (w.cat) fr.push({ cs: "akk", bs: "Vidim ___.", no: "Jeg ser " + gl + ".", why: "Objektet står i akkusativ." + (an ? " Levende hankjønn får -a." : w.g === "m" ? " Ting i hankjønn er like i nominativ og akkusativ." : "") });
-    if (w.cat && w.cat.indexOf("pe") >= 0) fr.push({ cs: "ins", bs: "Idem s ___.", no: "Jeg går med " + gl + ".", why: "s + instrumental: sammen med." });
+    fr.push({ cs: "lok", bs: "Govorimo o ___.", no: "Vi snakker om " + def + ".", why: "o + lokativ: «om»." });
+    var fd = w.cat && w.cat.indexOf("fd") >= 0;
+    fr.push({ cs: "gen", bs: "Nema ___.", no: w.an ? cap(def) + " er ikke her." : (fd || /et$/.test(def)) ? "Det er ikke noe " + indef.replace(/^(en|et|ei) /, "") + "." : "Det er ingen " + indef + ".", why: "nema + genitiv: noe eller noen finnes ikke." });
+    if (w.cat) fr.push({ cs: "akk", bs: "Vidim ___.", no: "Jeg ser " + (w.nd || def) + ".", why: "Objektet står i akkusativ." + (an ? " Levende hankjønn får -a." : w.g === "m" ? " Ting i hankjønn er like i nominativ og akkusativ." : "") });
+    if (w.an) fr.push({ cs: "ins", bs: "Idem s ___.", no: "Jeg går med " + (w.nd || def) + ".", why: "s + instrumental: sammen med." });
   }
   var f = pick(fr), right = decl(w, f.cs), opts = uniq([right].concat(otherForms(w, f.cs, 3)));
+  if (f.cs === "ins" && /^([sšzž]|ps|mn)/i.test(right)) f = Object.assign({}, f, { bs: f.bs.replace("s ___", "sa ___") });
   return { f: f, right: right, opts: shuffle(opts) };
 }
 
