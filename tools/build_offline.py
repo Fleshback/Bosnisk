@@ -29,7 +29,7 @@ head = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#166960">
+<meta name="theme-color" content="#3A3A38">
 <meta name="description" content="Lær bosnisk med ordkort, setninger og muntlig oversettelse.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png" type="image/png">
@@ -79,7 +79,7 @@ manifest = {
     "display": "standalone",
     "orientation": "portrait",
     "background_color": "#E4E1D8",
-    "theme_color": "#166960",
+    "theme_color": "#3A3A38",
     "icons": [
         {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
         {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
@@ -124,41 +124,54 @@ self.addEventListener("fetch", (e) => {
 """ % version
 open(os.path.join(DOCS, "sw.js"), "w", encoding="utf8").write(sw)
 
-# Ikoner: en burek (snurret paibakst) som ser ut som en bæsj
+# Ikoner: en brutalistisk fremstilling av Tito i profil, som et betongmonument
 from PIL import Image, ImageDraw
 
-TEAL = (22, 105, 96, 255)
+CONCRETE = (150, 148, 140, 255)
 
 def icon(size, maskable=False):
     S = 1024  # tegn stort og skaler ned for jevne kanter
-    img = Image.new("RGBA", (S, S), TEAL if maskable else (0, 0, 0, 0))
+    img = Image.new("RGBA", (S, S), CONCRETE)
     d = ImageDraw.Draw(img)
-    if not maskable:
-        d.rounded_rectangle([0, 0, S - 1, S - 1], radius=int(S * 0.22), fill=TEAL)
-    k = 0.78 if maskable else 0.92          # maskerbare ikoner må holde seg innenfor midten
+    # forskalingsmerker i betongen
+    for i in range(1, 12):
+        y = int(S * i / 12)
+        d.line([(0, y), (S, y)], fill=(136, 134, 126, 255), width=int(S * 0.006))
+    k = 0.80 if maskable else 0.96
     o = S * (1 - k) / 2
-    def X(v): return o + v * S * k
-    def box(x0, y0, x1, y1): return [X(x0), X(y0), X(x1), X(y1)]
-    # tallerken
-    d.ellipse(box(0.10, 0.74, 0.90, 0.90), fill=(236, 233, 224, 255))
-    d.ellipse(box(0.16, 0.76, 0.84, 0.87), fill=(214, 209, 196, 255))
-    dark, mid, light, flake = (122, 74, 26, 255), (184, 120, 44, 255), (226, 170, 82, 255), (150, 92, 30, 255)
-    tiers = [(0.18, 0.56, 0.82, 0.80), (0.26, 0.42, 0.74, 0.62), (0.34, 0.30, 0.66, 0.47)]
-    for (x0, y0, x1, y1) in tiers:
-        d.ellipse(box(x0, y0 + 0.025, x1, y1 + 0.025), fill=dark)   # skygge
-        d.ellipse(box(x0, y0, x1, y1), fill=mid)
-        d.ellipse(box(x0 + 0.05, y0 + 0.02, x1 - 0.12, y1 - 0.09), fill=light)  # glans
-        w = (x1 - x0)
-        for i in range(3):  # flak i deigen
-            yy = y0 + (y1 - y0) * (0.45 + i * 0.15)
-            d.arc(box(x0 + w * 0.08, yy - 0.05, x1 - w * 0.08, yy + 0.05), start=20, end=160, fill=flake, width=int(S * 0.008))
-    # krøllete tupp på toppen
-    d.ellipse(box(0.40, 0.215, 0.62, 0.355), fill=dark)
-    d.ellipse(box(0.40, 0.19, 0.62, 0.33), fill=mid)
-    d.ellipse(box(0.43, 0.20, 0.54, 0.27), fill=light)
-    d.polygon([(X(0.43), X(0.25)), (X(0.60), X(0.25)), (X(0.55), X(0.13))], fill=mid)
-    d.arc(box(0.47, 0.07, 0.61, 0.19), start=150, end=330, fill=mid, width=int(S * 0.045))
-    d.ellipse(box(0.465, 0.115, 0.505, 0.155), fill=mid)
+    def P(pts): return [(o + x * S * k, o + y * S * k) for x, y in pts]
+    dark, shade, face, light, red = (52, 52, 50, 255), (92, 91, 86, 255), (186, 184, 176, 255), (214, 212, 204, 255), (170, 34, 28, 255)
+    # skuldre og uniform: en tung blokk
+    d.polygon(P([(0.10, 1.02), (0.18, 0.80), (0.40, 0.72), (0.70, 0.72), (0.90, 0.82), (0.96, 1.02)]), fill=dark)
+    d.polygon(P([(0.40, 0.72), (0.70, 0.72), (0.66, 0.82), (0.44, 0.84)]), fill=shade)  # krage
+    # nakke
+    d.polygon(P([(0.42, 0.60), (0.64, 0.56), (0.66, 0.74), (0.42, 0.76)]), fill=shade)
+    # hode i profil mot venstre, i harde flater
+    head = [(0.36, 0.24), (0.33, 0.35), (0.26, 0.45), (0.32, 0.48), (0.30, 0.53), (0.33, 0.61), (0.46, 0.66), (0.62, 0.60), (0.70, 0.44), (0.70, 0.30), (0.62, 0.19), (0.48, 0.16)]
+    d.polygon(P(head), fill=face)
+    d.polygon(P([(0.36, 0.24), (0.33, 0.35), (0.42, 0.34), (0.46, 0.22)]), fill=light)      # panne
+    d.polygon(P([(0.33, 0.35), (0.26, 0.45), (0.32, 0.48), (0.38, 0.40)]), fill=light)      # nese
+    d.polygon(P([(0.38, 0.40), (0.48, 0.44), (0.47, 0.62), (0.33, 0.61), (0.30, 0.53), (0.32, 0.48)]), fill=(166, 164, 156, 255))  # kinn
+    d.polygon(P([(0.47, 0.63), (0.62, 0.60), (0.64, 0.54), (0.48, 0.56)]), fill=shade)      # kjeve i skygge
+    d.polygon(P([(0.35, 0.33), (0.44, 0.33), (0.44, 0.36), (0.35, 0.36)]), fill=dark)       # tungt øyenbryn
+    d.polygon(P([(0.58, 0.38), (0.64, 0.38), (0.65, 0.50), (0.59, 0.50)]), fill=shade)      # øre
+    # bakoverstrøket hår som en betongplate
+    d.polygon(P([(0.35, 0.25), (0.42, 0.14), (0.60, 0.12), (0.72, 0.21), (0.73, 0.38), (0.64, 0.30), (0.50, 0.24)]), fill=dark)
+    for t in (0.16, 0.20, 0.24):
+        d.line(P([(0.44, t + 0.01), (0.70, t + 0.06)]), fill=shade, width=int(S * 0.008))
+    # rød stjerne på kragen
+    import math
+    cx, cy, R, r = 0.55, 0.78, 0.045, 0.019
+    star = []
+    for j in range(10):
+        a = -math.pi / 2 + j * math.pi / 5
+        rad = R if j % 2 == 0 else r
+        star.append((cx + rad * math.cos(a), cy + rad * math.sin(a)))
+    d.polygon(P(star), fill=red)
+    if not maskable:  # avrundede hjørner
+        mask = Image.new("L", (S, S), 0)
+        ImageDraw.Draw(mask).rounded_rectangle([0, 0, S - 1, S - 1], radius=int(S * 0.22), fill=255)
+        img.putalpha(mask)
     return img.resize((size, size), Image.LANCZOS)
 
 icon(192).save(os.path.join(DOCS, "icon-192.png"))
