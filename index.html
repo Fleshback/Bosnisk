@@ -780,7 +780,7 @@ function diagnose(it, userStr) {
 }
 
 /* ---------- Hilsen på forsiden ---------- */
-// 1 av 10: svært høflig. 1 av 10: svært grov. 1 av 3: hyggelig (nøktern). Resten: en (kjærlig) fornærmelse,
+// 1 av 10: svært høflig. 1 av 3: hyggelig (nøktern). Resten: en (kjærlig) fornærmelse,
 // gjerne basert på brukerens egen fremgang.
 function greetStats() {
   var t = now(), tt = totals(), all = S.logs.r.concat(S.logs.s, S.logs.o), last = all.reduce(function (m, l) { return Math.max(m, l[0]); }, 0);
@@ -805,22 +805,7 @@ function greeting() {
     ["Klanjam Vam se. Vaša posvećenost bosanskom jeziku nas duboko dira.", "Jeg bøyer meg for Dem. Deres hengivenhet til det bosniske språket rører oss dypt."],
     ["Izvolite, sjedite. Kako je zdravlje, kako porodica?", "Vær så god, sett Dem. Hvordan er helsa, hvordan har familien det?"]
   ];
-  else if (r < 0.2) {
-    // 1 av 10: svært grov
-    pool = [
-      ["Jebem ti gramatiku, opet ti!", "Faen ta grammatikken, det er deg igjen!"],
-      ["Pička ti materina, je li to bosanski ili norveški s greškama?", "Faen heller, er det bosnisk eller norsk med feil?"],
-      ["Tvoj akuzativ je govno, a lokativ još gore.", "Akkusativen din er dritt, og lokativen er enda verre."],
-      ["Kurac si " + g("naučio", "naučila") + " jučer. Ajde sad, jebote.", "En dritt har du lært i går. Kom igjen nå, for faen."],
-      ["Sranje od izgovora, ali barem si tu, " + g("šupče", "kravo") + ".", "Uttalen er dritt, men du er i det minste her, " + g("drittsekk", "kua di") + "."],
-      ["Jebote, " + g("magarče", "magarice") + ", rod nije tako težak!", "Faen, ditt esel, kjønn er ikke så vanskelig!"],
-      ["Idi u pičku materinu s tim padežima.", "Dra til helvete med de kasusene dine."],
-      ["Da ti jebem znanje, opet ništa ne znaš.", "Faen ta kunnskapen din, du kan fortsatt ingenting."]
-    ];
-    if (st.leech.length) { var lw0 = pick(st.leech); pool.push(["Jebem ti «" + lw0 + "». Sto puta, i opet ništa.", "Faen ta «" + lw0 + "». Hundre ganger, og fortsatt ingenting."]); }
-    if (st.away >= 2) pool.push(["Gdje si se " + g("jebo", "jebala") + " " + st.away + " dana?", "Hvor faen har du vært i " + st.away + " dager?"]);
-  }
-  else if (r < 0.2 + 1 / 3) {
+  else if (r < 0.1 + 1 / 3) {
     // 1 av 3: hyggelig, men nøktern
     pool = [
       ["Nije loše.", "Ikke verst."],
@@ -1255,7 +1240,7 @@ function vOral() {
 
 /* Claude */
 var HAS = { sample: null, downloads: null };
-var APPVER = "2026-12-01 16:39";
+var APPVER = "2026-12-01 16:44";
 var OFFLINE = !(window.claude && window.claude.use); // kjører utenfor Claude, f.eks. som installert app
 function askClaude(meaning) {
   var ss = UI.ss, it = ss.items[ss.i];
