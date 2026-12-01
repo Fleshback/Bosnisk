@@ -1490,6 +1490,22 @@ function startSync() {
   });
 }
 
+/* ---------- Blink ved oppstart: Tito eller Vučić i 0,6 sekunder ---------- */
+(function () {
+  var img = new Image(), shown = false;
+  img.onload = function () {
+    if (shown) return; shown = true;
+    var o = document.createElement("div");
+    o.setAttribute("aria-hidden", "true");
+    o.style.cssText = "position:fixed;inset:0;z-index:100;background:#000;display:flex;align-items:center;justify-content:center";
+    img.style.cssText = "width:100%;height:100%;object-fit:cover";
+    o.appendChild(img); document.body.appendChild(o);
+    setTimeout(function () { o.remove(); }, 600);
+  };
+  setTimeout(function () { shown = true; }, 1500); // er bildet ikke klart etter 1,5 s, hoppes blinket over
+  img.src = Math.random() < 0.5 ? SPLASH.tito : SPLASH.vucic;
+})();
+
 /* ---------- Oppstart ---------- */
 document.querySelectorAll("nav.bottom button").forEach(function (b) { b.onclick = function () { UI.plan = null; go(b.dataset.nav); }; });
 applyLook();

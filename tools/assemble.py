@@ -17,7 +17,7 @@ if first in css:  # fjern forrige utgave av extra.css
 markup = src.split("</style>", 1)[1].split("<script>", 1)[0]
 import datetime
 script = open(os.path.join(TOOLS, "script.js"), encoding="utf8").read().replace("__APPVER__", datetime.datetime.now().strftime("%Y-%m-%d %H:%M"))
-fight = open(os.path.join(TOOLS, "fight-heads.js"), encoding="utf8").read() + open(os.path.join(TOOLS, "fight.js"), encoding="utf8").read()
+fight = open(os.path.join(TOOLS, "splash-images.js"), encoding="utf8").read() + open(os.path.join(TOOLS, "fight-heads.js"), encoding="utf8").read() + open(os.path.join(TOOLS, "fight.js"), encoding="utf8").read()
 out = head + "<style>" + css + extra + "</style>" + markup + "<script>\n" + fight + script + "</script>\n"
 open(os.path.join(ROOT, "index.html"), "w", encoding="utf8").write(out)
 print("index.html:", len(out), "tegn")
