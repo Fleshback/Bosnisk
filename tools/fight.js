@@ -1,4 +1,4 @@
-/* ---------- Slåsskamp på forsiden (loop, 12 sekunder) ----------
+/* ---------- Slåsskamp på forsiden (loop, 40 sekunder) ----------
    2D-rigg med ledd: hver figur har hofte, overkropp, lår/legg og overarm/underarm.
    Vinkler måles fra loddrett ned, positivt = framover (mot motstanderen). */
 var FIGHT = { raf: 0 };
@@ -14,7 +14,7 @@ var POSES = {
 };
 function startFight(canvas) {
   cancelAnimationFrame(FIGHT.raf);
-  var ctx = canvas.getContext("2d"), dpr = Math.min(2, window.devicePixelRatio || 1), T = 12, t0 = performance.now();
+  var ctx = canvas.getContext("2d"), dpr = Math.min(2, window.devicePixelRatio || 1), T = 40, t0 = performance.now();
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var css = getComputedStyle(document.documentElement), tok = function (n) { return css.getPropertyValue(n).trim() || "#888"; };
   var C = { fg: tok("--fg"), bg: tok("--surface"), line: tok("--line") };
@@ -41,6 +41,16 @@ function startFight(canvas) {
   function ease(x) { return x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; }
   function bump(t, a, b) { var x = seg(t, a, b); return Math.sin(x * Math.PI); }
   function mix(p, q, w) { if (w <= 0) return p; var o = {}; for (var k in p) o[k] = p[k] + (q[k] - p[k]) * Math.min(1, w); return o; }
+  // Koreografi for 40 sekunder: hendelser med starttid. «by» er den som angriper.
+  var BEATS = [
+    [2.6, "jab", "A", "BUM!"], [4.15, "duck", "B"], [4.95, "upper", "A"], [6.15, "flurry", "A", 6],
+    [7.7, "kick", "B"], [10.0, "say", "Ajde, ajde!", "Ma šta?!"], [12.0, "upper", "B"],
+    [13.5, "quick", "A", "PAF!"], [13.8, "quick", "A", "BAM!"], [15.0, "duck", "A"], [15.8, "jab", "B", "BUM!"],
+    [16.9, "kick", "A"], [19.0, "say", "Ja sam gradio Jugoslaviju!", "Ja gradim tornjeve!"],
+    [21.2, "flurry", "B", 10], [24.0, "cross"], [24.6, "dizzy", 1.6], [26.4, "upper", "A"],
+    [27.9, "jab", "B", "BUM!"], [29.2, "kickmiss", "B"], [30.1, "quick", "A", "PAF!"],
+    [31.2, "say", "Druže, umoran sam.", "I ja, brate."], [33.6, "cross"], [34.0, "ko"]
+  ];
   function scene(t, W) {
     var A = { x: 0, y: 0, rot: 0, p: Object.assign({}, POSES.guard), dizzy: 0, say: null }, B = { x: 0, y: 0, rot: 0, p: Object.assign({}, POSES.guard), dizzy: 0, say: null }, fx = [];
     var walk = ease(seg(t, 0, 1.3)), ax = W / 2 - 34, bx = W / 2 + 34;
@@ -48,24 +58,27 @@ function startFight(canvas) {
     if (t < 1.3) [A, B].forEach(function (F, i) { var ph = t * 9 + i; F.p.hf = 0.45 * Math.sin(ph); F.p.hb = -0.45 * Math.sin(ph); F.p.kf = -0.35 * Math.max(0, -Math.sin(ph)); F.p.kb = -0.35 * Math.max(0, Math.sin(ph)); F.y = -Math.abs(Math.cos(ph)) * 2.5; });
     if (t > 1.3 && t < 2.6) { A.say = "Bratstvo i jedinstvo!"; B.say = "Beograd na vodi!"; }
     var idle = Math.sin(t * 6) * 1.5; if (t > 1.3) { A.y += idle; B.y -= idle; }
-    A.p = mix(A.p, POSES.jab, bump(t, 2.6, 3.15) * 1.6);
-    var h1 = bump(t, 2.9, 3.9); B.p = mix(B.p, POSES.hit, h1); B.x += h1 * 26; if (t > 2.9 && t < 3.45) fx.push({ text: "BUM!", who: "b" });
-    B.p = mix(B.p, POSES.jab, bump(t, 4.15, 4.75) * 1.6); A.p = mix(A.p, POSES.duck, bump(t, 4.15, 4.95) * 1.4); A.y += bump(t, 4.15, 4.95) * 10; A.x -= bump(t, 4.15, 4.95) * 14;
-    if (t > 4.4 && t < 4.85) fx.push({ text: "VUŠ!", who: "a" });
-    A.p = mix(A.p, POSES.upper, bump(t, 4.95, 5.45) * 1.6); var up = bump(t, 5.15, 6.0); B.p = mix(B.p, POSES.hit, up); B.y -= up * 30; B.rot -= up * 0.2;
-    if (t > 5.15 && t < 5.75) fx.push({ text: "TRAS!", who: "b" });
-    for (var k = 0; k < 6; k++) {
-      var s0 = 6.15 + k * 0.26, ab = k % 2 === 0, w = bump(t, s0, s0 + 0.24) * 1.5, h = bump(t, s0 + 0.08, s0 + 0.34);
-      if (ab) { A.p = mix(A.p, POSES.jab, w); B.p = mix(B.p, POSES.hit, h * 0.5); B.x += h * 7; } else { B.p = mix(B.p, POSES.jab, w); A.p = mix(A.p, POSES.hit, h * 0.5); A.x -= h * 7; }
-      if (t > s0 + 0.08 && t < s0 + 0.25) fx.push({ text: "PAF!", who: ab ? "b" : "a" });
-    }
-    B.p = mix(B.p, POSES.kick, bump(t, 7.7, 8.4) * 1.5);
-    var fly = ease(seg(t, 7.98, 8.5)) * (1 - ease(seg(t, 9.1, 9.8))); A.p = mix(A.p, POSES.hit, fly); A.x -= fly * 40; A.rot -= fly * 0.25;
-    if (t > 7.98 && t < 8.6) fx.push({ text: "AU!", who: "a" });
-    var down = ease(seg(t, 9.9, 10.5)) * (1 - ease(seg(t, 11.3, 11.9)));
-    A.p = mix(A.p, POSES.down, down); B.p = mix(B.p, POSES.down, down); A.rot -= down * 1.45; B.rot -= down * 1.45; A.x += down * 8; B.x -= down * 18; A.dizzy = B.dizzy = down;
-    if (t > 10.5 && t < 11.3) { A.say = "Druže…"; B.say = "Brate…"; }
-    return { A: A, B: B, fx: fx, alpha: 1 - bump(t, 11.6, 12) * 0.9 };
+    function pair(by) { return by === "A" ? [A, B, 1, "a", "b"] : [B, A, -1, "b", "a"]; }
+    BEATS.forEach(function (ev) {
+      var u = t - ev[0]; if (u < 0 || u > 4) return;
+      var k = ev[1], P = ev[2] ? pair(ev[2]) : null, at = P && P[0], df = P && P[1], dir = P && P[2];
+      if (k === "jab") { at.p = mix(at.p, POSES.jab, bump(u, 0, 0.55) * 1.6); var h = bump(u, 0.3, 1.3); df.p = mix(df.p, POSES.hit, h); df.x += dir * h * 26; if (u > 0.3 && u < 0.85) fx.push({ text: ev[3], who: P[4] }); }
+      else if (k === "quick") { at.p = mix(at.p, POSES.jab, bump(u, 0, 0.24) * 1.5); var q = bump(u, 0.08, 0.34); df.p = mix(df.p, POSES.hit, q * 0.5); df.x += dir * q * 7; if (u > 0.08 && u < 0.25) fx.push({ text: ev[3], who: P[4] }); }
+      else if (k === "duck") { at.p = mix(at.p, POSES.jab, bump(u, 0, 0.6) * 1.6); var dk = bump(u, 0, 0.8); df.p = mix(df.p, POSES.duck, dk * 1.4); df.y += dk * 10; df.x -= dir * dk * 14; if (u > 0.25 && u < 0.7) fx.push({ text: "VUŠ!", who: P[4] }); }
+      else if (k === "upper") { at.p = mix(at.p, POSES.upper, bump(u, 0, 0.5) * 1.6); var up = bump(u, 0.2, 1.05); df.p = mix(df.p, POSES.hit, up); df.y -= up * 30; df.rot -= up * 0.2; if (u > 0.2 && u < 0.8) fx.push({ text: "TRAS!", who: P[4] }); }
+      else if (k === "kick") { at.p = mix(at.p, POSES.kick, bump(u, 0, 0.7) * 1.5); var fl = ease(seg(u, 0.28, 0.8)) * (1 - ease(seg(u, 1.4, 2.1))); df.p = mix(df.p, POSES.hit, fl); df.x += dir * fl * 40; df.rot -= fl * 0.25; if (u > 0.28 && u < 0.9) fx.push({ text: "AU!", who: P[4] }); }
+      else if (k === "kickmiss") { at.p = mix(at.p, POSES.kick, bump(u, 0, 0.7) * 1.5); var bk = bump(u, 0, 0.9); df.x += dir * bk * 18; df.p = mix(df.p, POSES.hit, bk * 0.3); if (u > 0.2 && u < 0.6) fx.push({ text: "VUŠ!", who: P[4] }); }
+      else if (k === "flurry") { for (var n = 0; n < ev[3]; n++) { var s0 = n * 0.26, mine = n % 2 === 0, w = bump(u, s0, s0 + 0.24) * 1.5, hh = bump(u, s0 + 0.08, s0 + 0.34), X = mine ? pair(ev[2]) : pair(ev[2] === "A" ? "B" : "A");
+          X[0].p = mix(X[0].p, POSES.jab, w); X[1].p = mix(X[1].p, POSES.hit, hh * 0.5); X[1].x += X[2] * hh * 7; if (u > s0 + 0.08 && u < s0 + 0.25) fx.push({ text: n % 3 === 2 ? "BAM!" : "PAF!", who: X[4] }); } }
+      else if (k === "cross") { var c = bump(u, 0, 0.5) * 1.6, ch = bump(u, 0.28, 1.1); A.p = mix(A.p, POSES.jab, c); B.p = mix(B.p, POSES.jab, c); if (u > 0.3) { A.p = mix(A.p, POSES.hit, ch); B.p = mix(B.p, POSES.hit, ch); A.x -= ch * 14; B.x += ch * 14; } if (u > 0.3 && u < 0.8) { fx.push({ text: "BUM!", who: "a" }); fx.push({ text: "BUM!", who: "b" }); } }
+      else if (k === "dizzy") { var dz = bump(u, 0, ev[2]); A.dizzy = B.dizzy = Math.min(1, dz * 1.6); A.rot += Math.sin(u * 7) * 0.08 * dz; B.rot -= Math.sin(u * 7 + 1) * 0.08 * dz; }
+      else if (k === "say") { if (u < 2.0) { A.say = ev[2]; B.say = ev[3]; } }
+    });
+    // Knockout: begge i bakken, så tilbake for ny runde
+    var down = ease(seg(t, 34.1, 34.7)) * (1 - ease(seg(t, 38.6, 39.4)));
+    A.p = mix(A.p, POSES.down, down); B.p = mix(B.p, POSES.down, down); A.rot -= down * 1.45; B.rot -= down * 1.45; A.x += down * 8; B.x -= down * 18; A.dizzy = Math.max(A.dizzy, down); B.dizzy = Math.max(B.dizzy, down);
+    if (t > 35.0 && t < 38.2) { A.say = "Druže…"; B.say = "Brate…"; }
+    return { A: A, B: B, fx: fx, alpha: 1 - bump(t, 39.4, 40) * 0.9 };
   }
   var HOLD = { lean: 0.02, hf: 0.05, kf: 0, hb: -0.05, kb: 0, sf: 0.40, ef: 1.85, sb: -0.10, eb: 0.15, head: 0 };
   var SIP = { lean: -0.05, hf: 0.05, kf: 0, hb: -0.05, kb: 0, sf: 1.30, ef: 1.90, sb: -0.10, eb: 0.15, head: -0.3 };

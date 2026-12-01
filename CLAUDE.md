@@ -70,7 +70,7 @@ et ord som må fjernes, byttes ut på samme linje.
 - Forsiden: hilsen på bosnisk med skjult oversettelse. Fordeling: 1/10 svært høflig,
   1/11 faktum om Balkan/språket, 1/3 nøktern hyggelig, resten komisk fornærmelse
   (gjerne basert på fremgangen). **Ingen svært grove hilsener** (brukeren ba om å fjerne dem).
-- Forsiden: tegnefilm der Tito og Vučić slåss (12 s loop, figurer med ledd, ansikter fra
+- Forsiden: tegnefilm der Tito og Vučić slåss (40 s loop med koreografi i `BEATS`, figurer med ledd, ansikter fra
   `assets/`). Hvert 30. sekund går en gjest (Slobodan) inn fra høyre, drikker av en liten kopp og
   blir så «huket ut» til høyre med vaudeville-kroken (ferdig; bare portrettet mangler). **Lag aldri en scene der gjesten dør, faller om eller drikker gift.**
   Det er avtalt med brukeren.
