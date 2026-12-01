@@ -296,7 +296,7 @@ function isDue(c, t) { if (!c) return false; var de = dayStart(t) + DAY; return 
 /* ---------- Kortkø ---------- */
 function collect() {
   var t = now(), ds = dayStart(t), de = ds + DAY;
-  var res = { learnNow: [], learnAhead: [], reviews: [], pNew: [], rNew: [], fNew: [], cNew: [], cIntro: 0, nextDue: null, overdue: 0, introduced: 0, waiting: 0 };
+  var res = { learnNow: [], learnAhead: [], learnLater: [], reviews: [], pNew: [], rNew: [], fNew: [], cNew: [], cIntro: 0, nextDue: null, overdue: 0, introduced: 0, waiting: 0 };
   allWords().forEach(function (wid) {
     var w = W(wid), rid = wid + ":r", pid = wid + ":p", rc = S.cards[rid], pc = S.cards[pid];
     if (locked(w)) { res.waiting++; return; }
@@ -316,7 +316,7 @@ function collect() {
       if (c.st === 1 || c.st === 3) {
         if (c.due <= t) res.learnNow.push(id);
         else if (c.due <= t + 20 * MIN) res.learnAhead.push(id);
-        else if (c.due < de && (res.nextDue == null || c.due < res.nextDue)) res.nextDue = c.due;
+        else if (c.due < de) { res.learnLater.push(id); if (res.nextDue == null || c.due < res.nextDue) res.nextDue = c.due; }
         return;
       }
       if (c.due < de) {
@@ -339,7 +339,7 @@ function collect() {
   while (nn.length || oo.length) { var A1 = nounFirst ? nn : oo, B1 = nounFirst ? oo : nn; if (A1.length) mix.push(A1.shift()); if (B1.length) mix.push(B1.shift()); }
   res.rNew = res.fNew.concat(mix).slice(0, Math.max(0, allowed));
   var byDue = function (a, b) { return S.cards[a].due - S.cards[b].due; };
-  res.learnNow.sort(byDue); res.learnAhead.sort(byDue); res.reviews.sort(byDue);
+  res.learnNow.sort(byDue); res.learnAhead.sort(byDue); res.learnLater.sort(byDue); res.reviews.sort(byDue);
   res.news = res.pNew.concat(res.rNew, res.cNew.slice(0, Math.max(0, 5 - res.cIntro)));
   res.remainingNew = allWords().filter(function (w) { var c = S.cards[w + ":r"]; return !locked(W(w)) && (!c || c.st === 0); }).length;
   return res;
@@ -350,10 +350,15 @@ function pickNext(n, recent) {
   var ln = fresh(q.learnNow); if (ln.length) return ln[0];
   if (q.reviews.length && q.news.length) return n % 3 === 2 ? q.news[0] : q.reviews[0];
   if (q.reviews.length || q.news.length) return q.reviews[0] || q.news[0];
-  var la = fresh(q.learnAhead); if (la.length) return la[0];
+  // Gå heller videre til et annet læringskort, selv om det ikke er helt klart ennå
+  var la = fresh(q.learnAhead.concat(q.learnLater)); if (la.length) return la[0];
+  var all = q.learnNow.concat(q.learnAhead, q.learnLater);
+  if (!all.length) return null;
+  var last = recent[recent.length - 1], others = all.filter(function (id) { return id !== last; });
+  if (others.length) { others.sort(function (a, b) { return recent.indexOf(a) - recent.indexOf(b); }); return others[0]; }
+  // Bare ett kort igjen: vis det hvis det er klart, ellers en kort pause
   if (q.learnNow.length) return q.learnNow[0];
-  if (q.learnAhead.length) return { wait: q.learnAhead[0], due: S.cards[q.learnAhead[0]].due };
-  return null;
+  return { wait: all[0], due: S.cards[all[0]].due };
 }
 
 /* ---------- Ord-hjelpere ---------- */
@@ -1184,6 +1189,7 @@ function vOral() {
 
 /* Claude */
 var HAS = { sample: null, downloads: null };
+var APPVER = "2026-12-01 16:27";
 var OFFLINE = !(window.claude && window.claude.use); // kjører utenfor Claude, f.eks. som installert app
 function askClaude(meaning) {
   var ss = UI.ss, it = ss.items[ss.i];
@@ -1252,7 +1258,7 @@ function vMore() {
   var n = leechList().length;
   view.innerHTML = '<h1>Mer</h1><div class="list">' +
     [["words", "Ordliste", "Søk, rediger og legg til egne ord"], ["leeches", "Vanskelige ord", n ? n + " ord du sliter med" : "Ingen ennå"], ["names", "Navn", "Navnene i setningene og hvor de kommer fra"], ["settings", "Innstillinger", "Palett, tema, nye ord per dag, bobler"], ["backup", "Sikkerhetskopi", "Last ned eller gjenopprett fremgangen"], ["homescreen", "Legg appen på hjemskjermen", "Slik gjør du det i Chrome"]]
-      .map(function (x) { return '<button class="li" data-v="' + x[0] + '"><span class="l"><b style="font-family:var(--font-ui);font-size:1rem">' + x[1] + '</b><span>' + x[2] + '</span></span><span class="muted">›</span></button>'; }).join("") + '</div>';
+      .map(function (x) { return '<button class="li" data-v="' + x[0] + '"><span class="l"><b style="font-family:var(--font-ui);font-size:1rem">' + x[1] + '</b><span>' + x[2] + '</span></span><span class="muted">›</span></button>'; }).join("") + '</div><p class="small muted">Versjon ' + esc(APPVER) + (OFFLINE ? " · offline" : " · Claude") + '</p>';
   view.querySelectorAll("[data-v]").forEach(function (b) { b.onclick = function () { go(b.dataset.v); }; });
 }
 function vNames() {
