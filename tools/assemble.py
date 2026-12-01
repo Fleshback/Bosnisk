@@ -1,13 +1,21 @@
-import sys, os
-d = sys.argv[1]
-src = open(os.path.join(d, 'index.html'), encoding='utf8').read()
-head = src.split('<style>', 1)[0]
-css = src.split('<style>', 1)[1].split('</style>', 1)[0]
-# behold kun original-CSS (før extra.css ble lagt til) ved å kutte ved første linje av extra.css
-extra = open(os.path.join(d, 'extra.css'), encoding='utf8').read()
+"""Setter sammen index.html (Claude-versjonen) fra tools/extra.css og tools/script.js.
+
+Bruk: python3 tools/assemble.py   (kjøres fra roten av repoet)
+"""
+import os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TOOLS = os.path.join(ROOT, "tools")
+
+src = open(os.path.join(ROOT, "index.html"), encoding="utf8").read()
+head, after = src.split("<style>", 1)
+css = after.split("</style>", 1)[0]
+extra = open(os.path.join(TOOLS, "extra.css"), encoding="utf8").read()
 first = extra.splitlines()[0]
-if first in css: css = css.split(first, 1)[0]
-markup = src.split('</style>', 1)[1].split('<script>', 1)[0]
-out = head + '<style>' + css + extra + '</style>' + markup + '<script>\n' + open(os.path.join(d, 'script.js'), encoding='utf8').read() + '</script>\n'
-open(os.path.join(d, 'index.html'), 'w', encoding='utf8').write(out)
-print(len(out))
+if first in css:  # fjern forrige utgave av extra.css
+    css = css.split(first, 1)[0]
+markup = src.split("</style>", 1)[1].split("<script>", 1)[0]
+script = open(os.path.join(TOOLS, "script.js"), encoding="utf8").read()
+out = head + "<style>" + css + extra + "</style>" + markup + "<script>\n" + script + "</script>\n"
+open(os.path.join(ROOT, "index.html"), "w", encoding="utf8").write(out)
+print("index.html:", len(out), "tegn")

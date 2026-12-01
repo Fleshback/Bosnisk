@@ -1,0 +1,4024 @@
+{
+ "lessons": [
+  {
+   "id": 0,
+   "title": "Presens og pronomen",
+   "sub": "Radim. Govoriš li bosanski?",
+   "gen": "pres",
+   "intro": "<p>Verbet bøyes etter hvem som gjør noe. Endelsen forteller hvem, så pronomenet (ja, ti, on…) droppes som regel: <b>Radim</b> = Jeg jobber.</p><table><tr><th></th><th>a-type<br>čitati</th><th>i-type<br>raditi</th><th>e-type<br>piti</th></tr><tr><td>ja</td><td>čitam</td><td>radim</td><td>pijem</td></tr><tr><td>ti</td><td>čitaš</td><td>radiš</td><td>piješ</td></tr><tr><td>on/ona</td><td>čita</td><td>radi</td><td>pije</td></tr><tr><td>mi</td><td>čitamo</td><td>radimo</td><td>pijemo</td></tr><tr><td>vi</td><td>čitate</td><td>radite</td><td>pijete</td></tr><tr><td>oni</td><td>čitaju</td><td>rade</td><td>piju</td></tr></table><p><b>Nekting:</b> ne foran verbet: <b>Ne radim.</b> Unntak: nemam (ikke ha), neću (ikke ville), nisam (ikke være).</p><p><b>Spørsmål:</b> verb + li, eller da li + verb: <b>Radiš li?</b> / <b>Da li radiš?</b></p>",
+   "items": [
+    {
+     "no": "Jeg jobber.",
+     "a": [
+      "radim",
+      "ja radim"
+     ],
+     "d": [
+      "radiš",
+      "radi",
+      "rade"
+     ],
+     "f": "pres"
+    },
+    {
+     "no": "Du leser.",
+     "a": [
+      "čitaš",
+      "ti čitaš"
+     ],
+     "d": [
+      "čitam",
+      "čita",
+      "čitaju"
+     ],
+     "f": "pres"
+    },
+    {
+     "no": "Hun sover.",
+     "a": [
+      "ona spava",
+      "spava"
+     ],
+     "d": [
+      "spavam",
+      "spavaju",
+      "on"
+     ],
+     "f": "pres"
+    },
+    {
+     "no": "Vi lærer bosnisk.",
+     "a": [
+      "učimo bosanski",
+      "mi učimo bosanski"
+     ],
+     "d": [
+      "učim",
+      "uče",
+      "učite"
+     ],
+     "f": "pres"
+    },
+    {
+     "no": "Dere snakker fort.",
+     "a": [
+      "govorite brzo",
+      "vi govorite brzo",
+      "brzo govorite"
+     ],
+     "d": [
+      "govorimo",
+      "govore",
+      "govoriš"
+     ],
+     "f": "pres"
+    },
+    {
+     "no": "De venter.",
+     "a": [
+      "čekaju",
+      "oni čekaju"
+     ],
+     "d": [
+      "čeka",
+      "čekamo",
+      "čekate"
+     ],
+     "f": "pres"
+    },
+    {
+     "no": "Jeg forstår ikke.",
+     "a": [
+      "ne razumijem",
+      "ja ne razumijem"
+     ],
+     "d": [
+      "razumiješ",
+      "razumije",
+      "nisam"
+     ],
+     "f": "neg"
+    },
+    {
+     "no": "Vet du?",
+     "a": [
+      "znaš li",
+      "da li znaš"
+     ],
+     "d": [
+      "znam",
+      "zna",
+      "je"
+     ],
+     "f": "q"
+    },
+    {
+     "no": "Han jobber ikke.",
+     "a": [
+      "on ne radi",
+      "ne radi"
+     ],
+     "d": [
+      "radim",
+      "nije",
+      "rade"
+     ],
+     "f": "neg"
+    },
+    {
+     "no": "Vi går.",
+     "a": [
+      "idemo",
+      "mi idemo"
+     ],
+     "d": [
+      "idem",
+      "idu",
+      "ideš"
+     ],
+     "f": "pres"
+    },
+    {
+     "no": "Jeg vil ikke.",
+     "a": [
+      "neću",
+      "ja neću"
+     ],
+     "d": [
+      "hoću",
+      "nećeš",
+      "ne"
+     ],
+     "f": "neg",
+     "x": "Ne + hoću blir til ett ord: neću."
+    },
+    {
+     "no": "Hva gjør du?",
+     "a": [
+      "šta radiš",
+      "šta ti radiš"
+     ],
+     "d": [
+      "radim",
+      "radi",
+      "ko"
+     ],
+     "f": "q"
+    },
+    {
+     "no": "Jeg elsker deg.",
+     "a": [
+      "volim te",
+      "ja te volim"
+     ],
+     "d": [
+      "voliš",
+      "ti",
+      "voli"
+     ],
+     "f": "pres",
+     "x": "te (deg) er trykklett og står på plass to: Volim te / Ja te volim."
+    },
+    {
+     "no": "Snakker du bosnisk?",
+     "a": [
+      "govoriš li bosanski",
+      "da li govoriš bosanski"
+     ],
+     "d": [
+      "govorim",
+      "govori",
+      "je"
+     ],
+     "f": "q"
+    },
+    {
+     "no": "Jeg lærer litt.",
+     "a": [
+      "učim malo",
+      "malo učim",
+      "ja učim malo"
+     ],
+     "d": [
+      "uči",
+      "učiš",
+      "mali"
+     ],
+     "f": "pres"
+    },
+    {
+     "no": "Peđa sover ikke.",
+     "a": [
+      "Peđa ne spava"
+     ],
+     "d": [
+      "spavam",
+      "nije",
+      "spavaju"
+     ],
+     "f": "neg"
+    },
+    {
+     "no": "Aida og Irma snakker.",
+     "a": [
+      "Aida i Irma govore"
+     ],
+     "d": [
+      "govori",
+      "govorimo",
+      "govoriš"
+     ],
+     "f": "pres"
+    },
+    {
+     "no": "Jeg vet ikke.",
+     "a": [
+      "ne znam",
+      "ja ne znam"
+     ],
+     "d": [
+      "znaš",
+      "nisam",
+      "zna"
+     ],
+     "f": "neg"
+    },
+    {
+     "no": "Jobber dere i dag?",
+     "a": [
+      "radite li danas",
+      "da li radite danas",
+      "radite li vi danas",
+      "da li danas radite"
+     ],
+     "d": [
+      "radimo",
+      "rade",
+      "radiš"
+     ],
+     "f": "q"
+    },
+    {
+     "no": "Vi spiser og drikker.",
+     "a": [
+      "jedemo i pijemo",
+      "mi jedemo i pijemo"
+     ],
+     "d": [
+      "jedem",
+      "piju",
+      "jedu"
+     ],
+     "f": "pres"
+    }
+   ],
+   "case": null,
+   "ux": [
+    "pres-irr"
+   ]
+  },
+  {
+   "id": 1,
+   "title": "Biti, nominativ og adjektiv",
+   "sub": "Kuća je velika. Umoran sam.",
+   "gen": "adj",
+   "intro": "<p><b>Biti</b> (å være) har trykklette former som står på plass to i setningen:</p><table><tr><td>ja</td><td>sam</td><td>nisam</td></tr><tr><td>ti</td><td>si</td><td>nisi</td></tr><tr><td>on/ona/ono</td><td>je</td><td>nije</td></tr><tr><td>mi</td><td>smo</td><td>nismo</td></tr><tr><td>vi</td><td>ste</td><td>niste</td></tr><tr><td>oni</td><td>su</td><td>nisu</td></tr></table><p><b>Umoran sam</b> eller <b>Ja sam umoran</b>, men aldri «Sam umoran».</p><p><b>Adjektivet bøyes etter kjønnet</b> til det det handler om: M ender på konsonant (velik, umoran), Ž på <b>-a</b> (velika, umorna), S på <b>-o</b> (veliko, umorno). Flyktig a forsvinner: umor<b>a</b>n → umorna.</p><p>Når du snakker om deg selv, bruker du hankjønn: <b>Umoran sam.</b> Aida sier: <b>Umorna sam.</b></p>",
+   "items": [
+    {
+     "no": "Jeg er trøtt.",
+     "a": [
+      "umoran sam",
+      "ja sam umoran"
+     ],
+     "d": [
+      "umorna",
+      "je",
+      "si"
+     ],
+     "f": "adj"
+    },
+    {
+     "no": "Du er sulten.",
+     "a": [
+      "gladan si",
+      "ti si gladan"
+     ],
+     "d": [
+      "gladna",
+      "sam",
+      "je"
+     ],
+     "f": "adj"
+    },
+    {
+     "no": "Aida er trøtt.",
+     "a": [
+      "Aida je umorna"
+     ],
+     "d": [
+      "umoran",
+      "umorno",
+      "su"
+     ],
+     "f": "adj",
+     "x": "Aida er hunkjønn: umorna."
+    },
+    {
+     "no": "Byen er stor.",
+     "a": [
+      "grad je velik",
+      "grad je veliki"
+     ],
+     "d": [
+      "velika",
+      "veliko",
+      "su"
+     ],
+     "f": "adj"
+    },
+    {
+     "no": "Huset er lite.",
+     "a": [
+      "kuća je mala"
+     ],
+     "d": [
+      "mali",
+      "malo",
+      "sam"
+     ],
+     "f": "adj",
+     "x": "Kuća er hunkjønn, selv om «huset» er intetkjønn på norsk."
+    },
+    {
+     "no": "Landsbyen er fin.",
+     "a": [
+      "selo je lijepo"
+     ],
+     "d": [
+      "lijep",
+      "lijepa",
+      "si"
+     ],
+     "f": "adj"
+    },
+    {
+     "no": "Kaffen er god.",
+     "a": [
+      "kafa je dobra"
+     ],
+     "d": [
+      "dobar",
+      "dobro",
+      "su"
+     ],
+     "f": "adj"
+    },
+    {
+     "no": "Ølet er kaldt.",
+     "a": [
+      "pivo je hladno"
+     ],
+     "d": [
+      "hladan",
+      "hladna",
+      "sam"
+     ],
+     "f": "adj"
+    },
+    {
+     "no": "Vi er venner.",
+     "a": [
+      "mi smo prijatelji",
+      "prijatelji smo"
+     ],
+     "d": [
+      "su",
+      "ste",
+      "prijatelj"
+     ],
+     "f": "biti"
+    },
+    {
+     "no": "De er her.",
+     "a": [
+      "oni su ovdje",
+      "ovdje su"
+     ],
+     "d": [
+      "smo",
+      "je",
+      "tamo"
+     ],
+     "f": "biti"
+    },
+    {
+     "no": "Jeg er ikke dum.",
+     "a": [
+      "nisam glup",
+      "ja nisam glup"
+     ],
+     "d": [
+      "glupa",
+      "nije",
+      "ne"
+     ],
+     "f": "biti"
+    },
+    {
+     "no": "Er du klar?",
+     "a": [
+      "jesi li spreman",
+      "da li si spreman",
+      "jesi li ti spreman"
+     ],
+     "d": [
+      "spremna",
+      "sam",
+      "nisi"
+     ],
+     "f": "biti",
+     "x": "I spørsmål brukes den trykksterke formen: jesi li…"
+    },
+    {
+     "no": "Zoran er glad.",
+     "a": [
+      "Zoran je sretan",
+      "Zoran je srećan"
+     ],
+     "d": [
+      "sretna",
+      "sretno",
+      "sam"
+     ],
+     "f": "adj"
+    },
+    {
+     "no": "Korana er smart.",
+     "a": [
+      "Korana je pametna"
+     ],
+     "d": [
+      "pametan",
+      "pametno",
+      "su"
+     ],
+     "f": "adj"
+    },
+    {
+     "no": "Bilen er ny.",
+     "a": [
+      "auto je nov",
+      "auto je novi"
+     ],
+     "d": [
+      "nova",
+      "novo",
+      "kola"
+     ],
+     "f": "adj",
+     "x": "Auto er hankjønn selv om det ender på -o."
+    },
+    {
+     "no": "Natten er kald.",
+     "a": [
+      "noć je hladna"
+     ],
+     "d": [
+      "hladan",
+      "hladno",
+      "su"
+     ],
+     "f": "adj",
+     "x": "Noć er hunkjønn selv om det ender på konsonant."
+    },
+    {
+     "no": "Boka er gammel.",
+     "a": [
+      "knjiga je stara"
+     ],
+     "d": [
+      "star",
+      "staro",
+      "sam"
+     ],
+     "f": "adj"
+    },
+    {
+     "no": "Barnet er lite.",
+     "a": [
+      "dijete je malo"
+     ],
+     "d": [
+      "mali",
+      "mala",
+      "su"
+     ],
+     "f": "adj"
+    },
+    {
+     "no": "Mannen er ikke her.",
+     "a": [
+      "čovjek nije ovdje"
+     ],
+     "d": [
+      "je",
+      "ne",
+      "nisam"
+     ],
+     "f": "biti"
+    },
+    {
+     "no": "Nebojša er sint.",
+     "a": [
+      "Nebojša je ljut"
+     ],
+     "d": [
+      "ljuta",
+      "ljuto",
+      "su"
+     ],
+     "f": "adj",
+     "x": "Nebojša ender på -a, men er en mann: ljut."
+    }
+   ],
+   "case": "nom",
+   "ux": [
+    "m-a",
+    "z-kons",
+    "m-o",
+    "osoba",
+    "flykt"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Akkusativ",
+   "sub": "Vidim kuću. Čekam Aidu.",
+   "gen": "akk",
+   "intro": "<p>Akkusativ brukes for <b>objektet</b>, det verbet virker på, og etter <b>u/na</b> når det betyr <b>hvorhen</b>.</p><table><tr><th>Kjønn</th><th>Nominativ</th><th>Akkusativ</th></tr><tr><td>Ž på -a</td><td>kuća</td><td>kuć<b>u</b></td></tr><tr><td>Ž på konsonant</td><td>stvar</td><td>stvar</td></tr><tr><td>M, ting</td><td>grad</td><td>grad</td></tr><tr><td>M, levende</td><td>brat</td><td>brat<b>a</b></td></tr><tr><td>S</td><td>selo</td><td>selo</td></tr></table><p>Det viktigste skillet: <b>levende hankjønn</b> får -a (Vidim brata, Čekam Armana), mens ting ikke endres (Vidim grad). Mannsnavn på -a/-o: Peđa → Peđ<b>u</b>, Žarko → Žark<b>a</b>.</p><p><b>Hvorhen?</b> Idem <b>u grad</b>, Idem <b>na posao</b>.</p>",
+   "items": [
+    {
+     "no": "Jeg ser huset.",
+     "a": [
+      "vidim kuću",
+      "ja vidim kuću"
+     ],
+     "d": [
+      "kuća",
+      "kući",
+      "kuće"
+     ],
+     "f": "akk"
+    },
+    {
+     "no": "Jeg drikker kaffe.",
+     "a": [
+      "pijem kafu",
+      "ja pijem kafu"
+     ],
+     "d": [
+      "kafa",
+      "kafi",
+      "kafe"
+     ],
+     "f": "akk"
+    },
+    {
+     "no": "Jeg har en bror.",
+     "a": [
+      "imam brata",
+      "ja imam brata"
+     ],
+     "d": [
+      "brat",
+      "bratu",
+      "bratom"
+     ],
+     "f": "akk-an",
+     "x": "Levende hankjønn: brat → brata."
+    },
+    {
+     "no": "Jeg venter på Aida.",
+     "a": [
+      "čekam Aidu",
+      "ja čekam Aidu"
+     ],
+     "d": [
+      "Aida",
+      "Aidi",
+      "Aide"
+     ],
+     "f": "akk"
+    },
+    {
+     "no": "Han leser en bok.",
+     "a": [
+      "on čita knjigu",
+      "čita knjigu"
+     ],
+     "d": [
+      "knjiga",
+      "knjizi",
+      "čitam"
+     ],
+     "f": "akk"
+    },
+    {
+     "no": "Vi kjøper brød.",
+     "a": [
+      "kupujemo hljeb",
+      "mi kupujemo hljeb"
+     ],
+     "d": [
+      "hljeba",
+      "hljebu",
+      "kupuju"
+     ],
+     "f": "akk"
+    },
+    {
+     "no": "Hun elsker Arman.",
+     "a": [
+      "ona voli Armana",
+      "voli Armana"
+     ],
+     "d": [
+      "Arman",
+      "Armanu",
+      "volim"
+     ],
+     "f": "akk-an"
+    },
+    {
+     "no": "Jeg ser på filmen.",
+     "a": [
+      "gledam film",
+      "ja gledam film"
+     ],
+     "d": [
+      "filma",
+      "filmu",
+      "gledaš"
+     ],
+     "f": "akk"
+    },
+    {
+     "no": "Har du telefonen?",
+     "a": [
+      "imaš li telefon",
+      "da li imaš telefon"
+     ],
+     "d": [
+      "telefona",
+      "telefonu",
+      "imam"
+     ],
+     "f": "akk"
+    },
+    {
+     "no": "Vi venter på Žarko.",
+     "a": [
+      "čekamo Žarka",
+      "mi čekamo Žarka"
+     ],
+     "d": [
+      "Žarko",
+      "Žarku",
+      "čekam"
+     ],
+     "f": "akk-an",
+     "x": "Žarko er en mann: akkusativ Žarka."
+    },
+    {
+     "no": "Jeg spiser fisk.",
+     "a": [
+      "jedem ribu",
+      "ja jedem ribu"
+     ],
+     "d": [
+      "riba",
+      "ribi",
+      "ribe"
+     ],
+     "f": "akk"
+    },
+    {
+     "no": "Jeg drikker vann.",
+     "a": [
+      "pijem vodu",
+      "ja pijem vodu"
+     ],
+     "d": [
+      "voda",
+      "vodi",
+      "vode"
+     ],
+     "f": "akk"
+    },
+    {
+     "no": "Jeg ser hunden.",
+     "a": [
+      "vidim psa",
+      "ja vidim psa"
+     ],
+     "d": [
+      "pas",
+      "psu",
+      "pasa"
+     ],
+     "f": "akk-an",
+     "x": "Pas er levende og har flyktig a: psa."
+    },
+    {
+     "no": "Jeg ser bilen.",
+     "a": [
+      "vidim auto",
+      "ja vidim auto"
+     ],
+     "d": [
+      "auta",
+      "autu",
+      "autom"
+     ],
+     "f": "akk",
+     "x": "Bilen er en ting: akkusativ = nominativ."
+    },
+    {
+     "no": "Hun har en sønn.",
+     "a": [
+      "ona ima sina",
+      "ima sina"
+     ],
+     "d": [
+      "sin",
+      "sinu",
+      "imam"
+     ],
+     "f": "akk-an"
+    },
+    {
+     "no": "Jeg elsker Sarajevo.",
+     "a": [
+      "volim Sarajevo",
+      "ja volim Sarajevo"
+     ],
+     "d": [
+      "Sarajeva",
+      "Sarajevu",
+      "voli"
+     ],
+     "f": "akk"
+    },
+    {
+     "no": "Snežana kjenner Velizar.",
+     "a": [
+      "Snežana poznaje Velizara"
+     ],
+     "d": [
+      "Velizar",
+      "Velizaru",
+      "poznajem"
+     ],
+     "f": "akk-an"
+    },
+    {
+     "no": "Jeg drar til byen.",
+     "a": [
+      "idem u grad",
+      "ja idem u grad"
+     ],
+     "d": [
+      "gradu",
+      "grada",
+      "gradom"
+     ],
+     "f": "dir",
+     "x": "u + akkusativ = hvorhen."
+    },
+    {
+     "no": "Vi drar på jobb.",
+     "a": [
+      "idemo na posao",
+      "mi idemo na posao"
+     ],
+     "d": [
+      "poslu",
+      "posla",
+      "idem"
+     ],
+     "f": "dir"
+    },
+    {
+     "no": "Jeg ser deg.",
+     "a": [
+      "vidim te",
+      "ja te vidim"
+     ],
+     "d": [
+      "ti",
+      "tebi",
+      "vidiš"
+     ],
+     "f": "akk"
+    }
+   ],
+   "case": "akk",
+   "ux": [
+    "an-akk",
+    "navn-ubøy",
+    "m-a",
+    "flykt"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Lokativ",
+   "sub": "U kući sam. Živim u Sarajevu.",
+   "gen": "lok",
+   "intro": "<p>Lokativ svarer på <b>hvor?</b> og <b>om hva?</b> Den brukes alltid etter en preposisjon: <b>u</b> (i), <b>na</b> (på), <b>o</b> (om), <b>po</b> (rundt i).</p><table><tr><th>Kjønn</th><th>Nominativ</th><th>Lokativ</th></tr><tr><td>M</td><td>grad</td><td>u grad<b>u</b></td></tr><tr><td>S</td><td>selo</td><td>u sel<b>u</b></td></tr><tr><td>Ž på -a</td><td>kuća</td><td>u kuć<b>i</b></td></tr><tr><td>Ž på konsonant</td><td>noć</td><td>u noć<b>i</b></td></tr></table><p><b>k, g, h</b> blir <b>c, z, s</b> foran -i: knjiga → u knjizi, ruka → u ruci. Navn endres ikke slik: o Peđi.</p><p><b>Hvor eller hvorhen?</b> U gradu sam (lokativ, hvor) ↔ Idem u grad (akkusativ, hvorhen).</p>",
+   "items": [
+    {
+     "no": "Jeg er i huset.",
+     "a": [
+      "u kući sam",
+      "ja sam u kući"
+     ],
+     "d": [
+      "kuću",
+      "kuća",
+      "je"
+     ],
+     "f": "lok"
+    },
+    {
+     "no": "Jeg bor i Sarajevo.",
+     "a": [
+      "živim u Sarajevu",
+      "ja živim u Sarajevu"
+     ],
+     "d": [
+      "Sarajevo",
+      "Sarajeva",
+      "živi"
+     ],
+     "f": "lok"
+    },
+    {
+     "no": "Aida er på jobb.",
+     "a": [
+      "Aida je na poslu"
+     ],
+     "d": [
+      "posao",
+      "posla",
+      "u"
+     ],
+     "f": "lok",
+     "x": "Posao har flyktig a: na poslu."
+    },
+    {
+     "no": "Vi er i byen.",
+     "a": [
+      "u gradu smo",
+      "mi smo u gradu"
+     ],
+     "d": [
+      "grad",
+      "grada",
+      "su"
+     ],
+     "f": "lok"
+    },
+    {
+     "no": "Han er på sykehuset.",
+     "a": [
+      "on je u bolnici",
+      "u bolnici je"
+     ],
+     "d": [
+      "bolnicu",
+      "bolnica",
+      "bolnice"
+     ],
+     "f": "lok",
+     "x": "På bosnisk er man «i» sykehuset: u bolnici."
+    },
+    {
+     "no": "Boka er på bordet.",
+     "a": [
+      "knjiga je na stolu"
+     ],
+     "d": [
+      "sto",
+      "stola",
+      "stolom"
+     ],
+     "f": "lok",
+     "x": "Sto (bord) har stammen stol-: na stolu."
+    },
+    {
+     "no": "Vi snakker om deg.",
+     "a": [
+      "govorimo o tebi",
+      "mi govorimo o tebi"
+     ],
+     "d": [
+      "tebe",
+      "ti",
+      "te"
+     ],
+     "f": "lok"
+    },
+    {
+     "no": "Jeg snakker om Peđa.",
+     "a": [
+      "govorim o Peđi",
+      "ja govorim o Peđi"
+     ],
+     "d": [
+      "Peđa",
+      "Peđu",
+      "Peđe"
+     ],
+     "f": "lok"
+    },
+    {
+     "no": "Barna er på skolen.",
+     "a": [
+      "djeca su u školi"
+     ],
+     "d": [
+      "školu",
+      "škola",
+      "je"
+     ],
+     "f": "lok",
+     "x": "Djeca (barn) står i flertall: su."
+    },
+    {
+     "no": "Mihajlo bor i Tuzla.",
+     "a": [
+      "Mihajlo živi u Tuzli"
+     ],
+     "d": [
+      "Tuzla",
+      "Tuzlu",
+      "živim"
+     ],
+     "f": "lok"
+    },
+    {
+     "no": "Jeg er i Mostar.",
+     "a": [
+      "u Mostaru sam",
+      "ja sam u Mostaru"
+     ],
+     "d": [
+      "Mostar",
+      "Mostara",
+      "je"
+     ],
+     "f": "lok"
+    },
+    {
+     "no": "Hotellet er i byen.",
+     "a": [
+      "hotel je u gradu"
+     ],
+     "d": [
+      "grad",
+      "gradom",
+      "su"
+     ],
+     "f": "lok"
+    },
+    {
+     "no": "Vi sitter på kafeen.",
+     "a": [
+      "sjedimo u kafani",
+      "mi sjedimo u kafani"
+     ],
+     "d": [
+      "kafanu",
+      "kafana",
+      "sjedim"
+     ],
+     "f": "lok"
+    },
+    {
+     "no": "Zina er i bilen.",
+     "a": [
+      "Zina je u autu"
+     ],
+     "d": [
+      "auto",
+      "auta",
+      "sam"
+     ],
+     "f": "lok"
+    },
+    {
+     "no": "Jeg bor i Oslo.",
+     "a": [
+      "živim u Oslu",
+      "ja živim u Oslu"
+     ],
+     "d": [
+      "Oslo",
+      "Osla",
+      "živiš"
+     ],
+     "f": "lok"
+    },
+    {
+     "no": "Han er på rommet.",
+     "a": [
+      "on je u sobi",
+      "u sobi je"
+     ],
+     "d": [
+      "sobu",
+      "soba",
+      "sobe"
+     ],
+     "f": "lok"
+    },
+    {
+     "no": "Bekim er i fengsel.",
+     "a": [
+      "Bekim je u zatvoru"
+     ],
+     "d": [
+      "zatvor",
+      "zatvora",
+      "su"
+     ],
+     "f": "lok"
+    },
+    {
+     "no": "Jeg drar til Mostar.",
+     "a": [
+      "idem u Mostar",
+      "ja idem u Mostar"
+     ],
+     "d": [
+      "Mostaru",
+      "Mostara",
+      "sam"
+     ],
+     "f": "dir",
+     "x": "Hvorhen: akkusativ. Hvor: lokativ (u Mostaru)."
+    },
+    {
+     "no": "Daniela er ved sjøen.",
+     "a": [
+      "Daniela je na moru"
+     ],
+     "d": [
+      "more",
+      "mora",
+      "morem"
+     ],
+     "f": "lok"
+    },
+    {
+     "no": "Vi snakker om jobben.",
+     "a": [
+      "govorimo o poslu",
+      "mi govorimo o poslu"
+     ],
+     "d": [
+      "posao",
+      "posla",
+      "poslom"
+     ],
+     "f": "lok"
+    }
+   ],
+   "case": "lok",
+   "ux": [
+    "sib",
+    "flykt",
+    "navn-ubøy"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Perfektum (fortid)",
+   "sub": "Bio sam u Mostaru. Aida je radila.",
+   "gen": "perf",
+   "intro": "<p>Fortid lages med trykklett <b>biti</b> (sam, si, je…) + en <b>l-form</b> av verbet. L-formen bøyes etter kjønn og tall:</p><table><tr><th></th><th>raditi</th><th>biti</th><th>vidjeti</th><th>ići</th></tr><tr><td>M</td><td>radio</td><td>bio</td><td>vidio</td><td>išao</td></tr><tr><td>Ž</td><td>radila</td><td>bila</td><td>vidjela</td><td>išla</td></tr><tr><td>S</td><td>radilo</td><td>bilo</td><td>vidjelo</td><td>išlo</td></tr><tr><td>M fl.</td><td>radili</td><td>bili</td><td>vidjeli</td><td>išli</td></tr><tr><td>Ž fl.</td><td>radile</td><td>bile</td><td>vidjele</td><td>išle</td></tr></table><p>Du sier <b>Radio sam</b> eller <b>Ja sam radio</b>. Aida sier <b>Radila sam</b>. Nekting: <b>Nisam radio.</b></p><p><b>Ijekavisk:</b> verb på -jeti får -io i hankjønn, men -jela i hunkjønn: vidio / vidjela, živio / živjela (ekavisk: videla, živela).</p><p><b>Aorist</b> (radih, reče) er en eldre fortidsform. Du hører den av og til, særlig i Bosnia, men du trenger ikke lage den selv.</p>",
+   "items": [
+    {
+     "no": "Jeg jobbet.",
+     "a": [
+      "radio sam",
+      "ja sam radio"
+     ],
+     "d": [
+      "radila",
+      "je",
+      "si"
+     ],
+     "f": "perf"
+    },
+    {
+     "no": "Aida jobbet.",
+     "a": [
+      "Aida je radila"
+     ],
+     "d": [
+      "radio",
+      "radilo",
+      "sam"
+     ],
+     "f": "perf"
+    },
+    {
+     "no": "Jeg var i Mostar.",
+     "a": [
+      "bio sam u Mostaru",
+      "ja sam bio u Mostaru",
+      "u Mostaru sam bio"
+     ],
+     "d": [
+      "bila",
+      "Mostar",
+      "je"
+     ],
+     "f": "perf"
+    },
+    {
+     "no": "Velizar var i Mostar.",
+     "a": [
+      "Velizar je bio u Mostaru"
+     ],
+     "d": [
+      "bila",
+      "sam",
+      "Mostar"
+     ],
+     "f": "perf"
+    },
+    {
+     "no": "Irma sov.",
+     "a": [
+      "Irma je spavala"
+     ],
+     "d": [
+      "spavao",
+      "spava",
+      "sam"
+     ],
+     "f": "perf"
+    },
+    {
+     "no": "Vi drakk kaffe.",
+     "a": [
+      "pili smo kafu",
+      "mi smo pili kafu"
+     ],
+     "d": [
+      "pile",
+      "kafa",
+      "su"
+     ],
+     "f": "perf"
+    },
+    {
+     "no": "Jeg så Zoran.",
+     "a": [
+      "vidio sam Zorana",
+      "ja sam vidio Zorana"
+     ],
+     "d": [
+      "vidjela",
+      "Zoran",
+      "je"
+     ],
+     "f": "perf"
+    },
+    {
+     "no": "Snežana så på filmen.",
+     "a": [
+      "Snežana je gledala film"
+     ],
+     "d": [
+      "gledao",
+      "filma",
+      "sam"
+     ],
+     "f": "perf"
+    },
+    {
+     "no": "Hva gjorde du?",
+     "a": [
+      "šta si radio",
+      "šta si ti radio",
+      "šta si radila"
+     ],
+     "d": [
+      "sam",
+      "je",
+      "radim"
+     ],
+     "f": "perf"
+    },
+    {
+     "no": "Jeg forsto ikke.",
+     "a": [
+      "nisam razumio",
+      "ja nisam razumio"
+     ],
+     "d": [
+      "razumjela",
+      "nije",
+      "ne"
+     ],
+     "f": "perf"
+    },
+    {
+     "no": "Hun kom ikke.",
+     "a": [
+      "nije došla",
+      "ona nije došla"
+     ],
+     "d": [
+      "došao",
+      "nisam",
+      "dolazi"
+     ],
+     "f": "perf"
+    },
+    {
+     "no": "Peđa gikk hjem.",
+     "a": [
+      "Peđa je otišao kući"
+     ],
+     "d": [
+      "otišla",
+      "kuću",
+      "sam"
+     ],
+     "f": "perf",
+     "x": "Peđa er en mann: otišao. Kući = hjem."
+    },
+    {
+     "no": "Jeg kjøpte brød.",
+     "a": [
+      "kupio sam hljeb",
+      "ja sam kupio hljeb"
+     ],
+     "d": [
+      "kupila",
+      "kupujem",
+      "je"
+     ],
+     "f": "perf"
+    },
+    {
+     "no": "Vi bodde i Tuzla.",
+     "a": [
+      "živjeli smo u Tuzli",
+      "mi smo živjeli u Tuzli"
+     ],
+     "d": [
+      "živio",
+      "Tuzla",
+      "su"
+     ],
+     "f": "perf"
+    },
+    {
+     "no": "Korana spiste fisk.",
+     "a": [
+      "Korana je jela ribu"
+     ],
+     "d": [
+      "jeo",
+      "riba",
+      "sam"
+     ],
+     "f": "perf"
+    },
+    {
+     "no": "Hvor var du i går?",
+     "a": [
+      "gdje si bio juče",
+      "gdje si juče bio",
+      "gdje si bila juče"
+     ],
+     "d": [
+      "sam",
+      "je",
+      "bili"
+     ],
+     "f": "perf"
+    },
+    {
+     "no": "Stanko leste boka.",
+     "a": [
+      "Stanko je čitao knjigu"
+     ],
+     "d": [
+      "čitala",
+      "knjiga",
+      "sam"
+     ],
+     "f": "perf",
+     "x": "Stanko er en mann: čitao."
+    },
+    {
+     "no": "Jeg har aldri vært i Bihać.",
+     "a": [
+      "nikad nisam bio u Bihaću",
+      "nikada nisam bio u Bihaću"
+     ],
+     "d": [
+      "bila",
+      "sam",
+      "Bihać"
+     ],
+     "f": "perf",
+     "x": "Dobbel nekting: nikad + nisam."
+    },
+    {
+     "no": "Nenad og Bekim jobbet.",
+     "a": [
+      "Nenad i Bekim su radili"
+     ],
+     "d": [
+      "radio",
+      "je",
+      "radile"
+     ],
+     "f": "perf"
+    },
+    {
+     "no": "Zina og Aida var her.",
+     "a": [
+      "Zina i Aida su bile ovdje"
+     ],
+     "d": [
+      "bili",
+      "je",
+      "bila"
+     ],
+     "f": "perf",
+     "x": "To kvinner: hunkjønn flertall, bile."
+    }
+   ],
+   "case": null,
+   "ux": [
+    "ijek",
+    "past-irr",
+    "m-a"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Futurum",
+   "sub": "Sutra ću raditi. Hoćeš li doći?",
+   "gen": "fut",
+   "intro": "<p>Futurum lages med trykklett <b>htjeti</b> + infinitiv:</p><table><tr><td>ja</td><td>ću</td><td>neću</td></tr><tr><td>ti</td><td>ćeš</td><td>nećeš</td></tr><tr><td>on/ona</td><td>će</td><td>neće</td></tr><tr><td>mi</td><td>ćemo</td><td>nećemo</td></tr><tr><td>vi</td><td>ćete</td><td>nećete</td></tr><tr><td>oni</td><td>će</td><td>neće</td></tr></table><p>Også ću står på plass to: <b>Sutra ću raditi</b>, <b>Ja ću raditi</b>.</p><p>Står verbet først, faller <b>-i</b> bort: <b>Radit ću</b> (bosnisk og kroatisk skriver det i to ord; serbisk skriver <i>radiću</i>). Verb på <b>-ći</b> endres ikke: <b>Ići ću</b>, <b>Doći ću</b>.</p><p><b>Spørsmål:</b> Hoćeš li doći? / Da li ćeš doći?</p>",
+   "items": [
+    {
+     "no": "Jeg skal jobbe i morgen.",
+     "a": [
+      "sutra ću raditi",
+      "ja ću sutra raditi",
+      "radit ću sutra"
+     ],
+     "d": [
+      "ćeš",
+      "će",
+      "radim"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "Du skal sove.",
+     "a": [
+      "spavat ćeš",
+      "ti ćeš spavati"
+     ],
+     "d": [
+      "ću",
+      "će",
+      "spavaš"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "Aida skal komme.",
+     "a": [
+      "Aida će doći"
+     ],
+     "d": [
+      "ću",
+      "ćemo",
+      "došla"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "Vi skal drikke kaffe.",
+     "a": [
+      "pit ćemo kafu",
+      "mi ćemo piti kafu"
+     ],
+     "d": [
+      "ću",
+      "kafa",
+      "pijemo"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "Jeg skal ikke drikke.",
+     "a": [
+      "neću piti",
+      "ja neću piti"
+     ],
+     "d": [
+      "nećeš",
+      "ne",
+      "pijem"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "Vil du komme?",
+     "a": [
+      "hoćeš li doći",
+      "da li ćeš doći"
+     ],
+     "d": [
+      "hoću",
+      "će",
+      "dođem"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "Skal vi gå?",
+     "a": [
+      "hoćemo li ići",
+      "idemo li"
+     ],
+     "d": [
+      "hoću",
+      "će",
+      "idem"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "Velizar skal være i Sarajevo.",
+     "a": [
+      "Velizar će biti u Sarajevu"
+     ],
+     "d": [
+      "ću",
+      "Sarajevo",
+      "bio"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "De skal bo i Oslo.",
+     "a": [
+      "živjet će u Oslu",
+      "oni će živjeti u Oslu"
+     ],
+     "d": [
+      "ćemo",
+      "Oslo",
+      "žive"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "Jeg skal kjøpe et hus.",
+     "a": [
+      "kupit ću kuću",
+      "ja ću kupiti kuću"
+     ],
+     "d": [
+      "kuća",
+      "ćeš",
+      "kupujem"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "Hun skal lære bosnisk.",
+     "a": [
+      "ona će učiti bosanski",
+      "učit će bosanski"
+     ],
+     "d": [
+      "ću",
+      "uči",
+      "ćeš"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "Jeg skal ringe deg.",
+     "a": [
+      "zvat ću te",
+      "ja ću te zvati"
+     ],
+     "d": [
+      "ti",
+      "ćeš",
+      "zovem"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "Peđa skal ikke jobbe i morgen.",
+     "a": [
+      "Peđa sutra neće raditi",
+      "Peđa neće raditi sutra",
+      "sutra Peđa neće raditi"
+     ],
+     "d": [
+      "neću",
+      "ne",
+      "radi"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "Vi ses i morgen.",
+     "a": [
+      "vidjet ćemo se sutra",
+      "sutra ćemo se vidjeti",
+      "vidimo se sutra"
+     ],
+     "d": [
+      "ću",
+      "će",
+      "vidim"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "Hva skal du gjøre?",
+     "a": [
+      "šta ćeš raditi",
+      "šta ćeš ti raditi"
+     ],
+     "d": [
+      "ću",
+      "će",
+      "radiš"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "Arman skal spise.",
+     "a": [
+      "Arman će jesti"
+     ],
+     "d": [
+      "ću",
+      "jede",
+      "ćete"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "Jeg skal vente på deg.",
+     "a": [
+      "čekat ću te",
+      "ja ću te čekati"
+     ],
+     "d": [
+      "ti",
+      "čekam",
+      "ćeš"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "Dere skal se filmen.",
+     "a": [
+      "gledat ćete film",
+      "vi ćete gledati film"
+     ],
+     "d": [
+      "ćemo",
+      "filma",
+      "gledate"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "Irma og Zina skal dra til Mostar.",
+     "a": [
+      "Irma i Zina će ići u Mostar"
+     ],
+     "d": [
+      "ću",
+      "Mostaru",
+      "idu"
+     ],
+     "f": "fut"
+    },
+    {
+     "no": "Jeg skal ikke glemme.",
+     "a": [
+      "neću zaboraviti",
+      "ja neću zaboraviti"
+     ],
+     "d": [
+      "nećeš",
+      "zaboravio",
+      "ne"
+     ],
+     "f": "fut"
+    }
+   ],
+   "case": null,
+   "ux": [
+    "fut-ci",
+    "pres-irr"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Genitiv",
+   "sub": "Nema vode. Ja sam iz Mostara.",
+   "gen": "gen",
+   "intro": "<p>Genitiv svarer på <b>koga? čega?</b> (av hvem? av hva?). Den brukes:</p><ul><li>etter <b>nema</b> (det finnes ikke): <b>Nema vode.</b> <b>Nema Aide</b> = Aida er ikke her.</li><li>etter mange preposisjoner: <b>od</b> (fra), <b>iz</b> (ut fra), <b>do</b> (til, bort til), <b>bez</b> (uten), <b>kod</b> (hos), <b>zbog</b> (på grunn av), <b>iza</b> (bak), <b>pored</b> (ved siden av).</li><li>for eie: <b>kuća mog brata</b> = huset til broren min.</li><li>etter mengdeord: <b>malo</b>, <b>mnogo</b>, <b>puno</b>: malo mlijeka.</li></ul><table><tr><th>Kjønn</th><th>Nominativ</th><th>Genitiv</th></tr><tr><td>M</td><td>grad</td><td>grad<b>a</b></td></tr><tr><td>S</td><td>selo</td><td>sel<b>a</b></td></tr><tr><td>Ž på -a</td><td>kuća</td><td>kuć<b>e</b></td></tr><tr><td>Ž på konsonant</td><td>noć</td><td>noć<b>i</b></td></tr></table><p><b>Tall:</b> etter 2, 3 og 4 står genitiv entall: <b>dva brata</b>, <b>tri grada</b>, <b>dvije sestre</b> (hunkjønn sier <b>dvije</b>). Etter 5 og mer står genitiv flertall: <b>pet minuta</b>, <b>deset dana</b>, <b>pet ljudi</b>.</p><p><b>Iz eller od?</b> <b>Iz</b> = ut av et sted (iz Mostara, iz kuće). <b>Od</b> = fra en person (pismo od mame).</p>",
+   "items": [
+    {
+     "no": "Det er ikke noe vann.",
+     "a": [
+      "nema vode"
+     ],
+     "d": [
+      "voda",
+      "vodu",
+      "vodi"
+     ],
+     "f": "gen"
+    },
+    {
+     "no": "Jeg er fra Mostar.",
+     "a": [
+      "ja sam iz Mostara",
+      "iz Mostara sam"
+     ],
+     "d": [
+      "Mostar",
+      "Mostaru",
+      "je"
+     ],
+     "f": "gen"
+    },
+    {
+     "no": "Aida er ikke her.",
+     "a": [
+      "nema Aide",
+      "Aida nije ovdje"
+     ],
+     "d": [
+      "Aida",
+      "Aidu",
+      "Aidi"
+     ],
+     "f": "gen",
+     "x": "Nema + genitiv betyr at noen eller noe ikke er der."
+    },
+    {
+     "no": "Et glass vann.",
+     "a": [
+      "čaša vode"
+     ],
+     "d": [
+      "voda",
+      "vodu",
+      "vodom"
+     ],
+     "f": "gen"
+    },
+    {
+     "no": "Jeg er hos Arman.",
+     "a": [
+      "ja sam kod Armana",
+      "kod Armana sam"
+     ],
+     "d": [
+      "Arman",
+      "Armanu",
+      "je"
+     ],
+     "f": "gen"
+    },
+    {
+     "no": "Kaffe uten sukker.",
+     "a": [
+      "kafa bez šećera"
+     ],
+     "d": [
+      "šećer",
+      "šećeru",
+      "šećerom"
+     ],
+     "f": "gen"
+    },
+    {
+     "no": "Et brev fra mamma.",
+     "a": [
+      "pismo od mame"
+     ],
+     "d": [
+      "mama",
+      "mami",
+      "mamu"
+     ],
+     "f": "gen"
+    },
+    {
+     "no": "Jeg har ikke tid.",
+     "a": [
+      "nemam vremena",
+      "ja nemam vremena"
+     ],
+     "d": [
+      "vrijeme",
+      "vremenu",
+      "nema"
+     ],
+     "f": "gen",
+     "x": "Vrijeme har lengre stamme: vremena."
+    },
+    {
+     "no": "To brødre.",
+     "a": [
+      "dva brata"
+     ],
+     "d": [
+      "brat",
+      "braća",
+      "dvije"
+     ],
+     "f": "num"
+    },
+    {
+     "no": "To søstre.",
+     "a": [
+      "dvije sestre"
+     ],
+     "d": [
+      "dva",
+      "sestra",
+      "sestri"
+     ],
+     "f": "num",
+     "x": "Hunkjønn: dvije."
+    },
+    {
+     "no": "Fem minutter.",
+     "a": [
+      "pet minuta"
+     ],
+     "d": [
+      "minute",
+      "minutu",
+      "minutom"
+     ],
+     "f": "num"
+    },
+    {
+     "no": "Ti dager.",
+     "a": [
+      "deset dana"
+     ],
+     "d": [
+      "dan",
+      "dani",
+      "danu"
+     ],
+     "f": "num"
+    },
+    {
+     "no": "Mange folk.",
+     "a": [
+      "mnogo ljudi",
+      "puno ljudi"
+     ],
+     "d": [
+      "čovjek",
+      "ljude",
+      "ljudima"
+     ],
+     "f": "num",
+     "x": "Ljudi er flertall av čovjek."
+    },
+    {
+     "no": "Litt melk.",
+     "a": [
+      "malo mlijeka"
+     ],
+     "d": [
+      "mlijeko",
+      "mlijeku",
+      "mlijekom"
+     ],
+     "f": "gen"
+    },
+    {
+     "no": "Jeg går bort til sykehuset.",
+     "a": [
+      "idem do bolnice",
+      "ja idem do bolnice"
+     ],
+     "d": [
+      "bolnica",
+      "bolnicu",
+      "bolnici"
+     ],
+     "f": "gen"
+    },
+    {
+     "no": "Han kom ut av huset.",
+     "a": [
+      "izašao je iz kuće",
+      "on je izašao iz kuće"
+     ],
+     "d": [
+      "kuća",
+      "kuću",
+      "kući"
+     ],
+     "f": "gen"
+    },
+    {
+     "no": "Jeg er redd for hunden.",
+     "a": [
+      "bojim se psa",
+      "ja se bojim psa"
+     ],
+     "d": [
+      "pas",
+      "psu",
+      "pasa"
+     ],
+     "f": "gen",
+     "x": "Bojati se styrer genitiv. Pas har flyktig a: psa."
+    },
+    {
+     "no": "Det er ikke noe problem.",
+     "a": [
+      "nema problema"
+     ],
+     "d": [
+      "problem",
+      "problemu",
+      "problemi"
+     ],
+     "f": "gen"
+    },
+    {
+     "no": "Bak huset.",
+     "a": [
+      "iza kuće"
+     ],
+     "d": [
+      "kuću",
+      "kući",
+      "kuća"
+     ],
+     "f": "gen"
+    },
+    {
+     "no": "Huset til broren min.",
+     "a": [
+      "kuća mog brata",
+      "kuća moga brata"
+     ],
+     "d": [
+      "brat",
+      "bratu",
+      "moj"
+     ],
+     "f": "gen"
+    }
+   ],
+   "case": "gen",
+   "ux": [
+    "tall",
+    "pl-irr",
+    "stem-s",
+    "pt"
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Instrumental",
+   "sub": "Idem s Armanom. Ključ je pod krevetom.",
+   "gen": "ins",
+   "intro": "<p>Instrumental svarer på <b>s kim? čim?</b> (med hvem? med hva?).</p><ul><li><b>s/sa</b> + instrumental = sammen med: <b>Idem s Armanom.</b> <b>Kafa s mlijekom.</b></li><li><b>uten s</b> = redskap eller transportmiddel: <b>Pišem olovkom</b> (jeg skriver med penn), <b>Idem autom</b> (jeg kjører bil).</li><li>etter <b>pod</b> (under), <b>pred</b> (foran), <b>nad</b> (over) og <b>među</b> (mellom) når det betyr <b>hvor</b>: <b>Ključ je pod krevetom.</b></li></ul><table><tr><th>Kjønn</th><th>Nominativ</th><th>Instrumental</th></tr><tr><td>M</td><td>grad</td><td>grad<b>om</b></td></tr><tr><td>M etter j, č, ć, š, ž</td><td>prijatelj</td><td>prijatelj<b>em</b></td></tr><tr><td>S</td><td>selo / more</td><td>sel<b>om</b> / mor<b>em</b></td></tr><tr><td>Ž på -a</td><td>kuća</td><td>kuć<b>om</b></td></tr><tr><td>Ž på konsonant</td><td>noć</td><td>noć<b>i</b> / noć<b>u</b></td></tr></table><p><b>S eller sa?</b> Foran ord som begynner på s, š, z, ž og foran <b>mnom</b> står <b>sa</b>: sa sestrom, sa Zinom, sa mnom. Ellers som regel <b>s</b>. I dagligtale hører du ofte <b>sa</b> overalt. Appen godtar begge.</p>",
+   "items": [
+    {
+     "no": "Jeg drar med Arman.",
+     "a": [
+      "idem s Armanom",
+      "ja idem s Armanom"
+     ],
+     "d": [
+      "Arman",
+      "Armana",
+      "Armanu"
+     ],
+     "f": "ins"
+    },
+    {
+     "no": "Kaffe med melk.",
+     "a": [
+      "kafa s mlijekom"
+     ],
+     "d": [
+      "mlijeko",
+      "mlijeka",
+      "mlijeku"
+     ],
+     "f": "ins"
+    },
+    {
+     "no": "Hun drar med søsteren sin.",
+     "a": [
+      "ona ide sa sestrom",
+      "ide sa sestrom"
+     ],
+     "d": [
+      "sestra",
+      "sestru",
+      "sestri"
+     ],
+     "f": "ins"
+    },
+    {
+     "no": "Jeg kjører bil.",
+     "a": [
+      "idem autom",
+      "ja idem autom"
+     ],
+     "d": [
+      "auto",
+      "auta",
+      "autu"
+     ],
+     "f": "ins",
+     "x": "Transportmiddel: instrumental uten s."
+    },
+    {
+     "no": "Vi drar med båt.",
+     "a": [
+      "idemo brodom",
+      "mi idemo brodom"
+     ],
+     "d": [
+      "brod",
+      "broda",
+      "brodu"
+     ],
+     "f": "ins",
+     "x": "Transportmiddel: instrumental uten s."
+    },
+    {
+     "no": "Nøkkelen er under senga.",
+     "a": [
+      "ključ je pod krevetom"
+     ],
+     "d": [
+      "krevet",
+      "kreveta",
+      "krevetu"
+     ],
+     "f": "ins"
+    },
+    {
+     "no": "Bilen står foran huset.",
+     "a": [
+      "auto je pred kućom",
+      "auto je ispred kuće"
+     ],
+     "d": [
+      "kuća",
+      "kuću",
+      "kući"
+     ],
+     "f": "ins",
+     "x": "Pred + instrumental eller ispred + genitiv betyr det samme."
+    },
+    {
+     "no": "Kom med meg!",
+     "a": [
+      "dođi sa mnom"
+     ],
+     "d": [
+      "ja",
+      "mene",
+      "meni"
+     ],
+     "f": "ins",
+     "x": "Foran mnom står alltid sa."
+    },
+    {
+     "no": "Jeg snakker med legen.",
+     "a": [
+      "razgovaram s doktorom",
+      "ja razgovaram s doktorom"
+     ],
+     "d": [
+      "doktor",
+      "doktora",
+      "doktoru"
+     ],
+     "f": "ins"
+    },
+    {
+     "no": "Peđa er sammen med Zina.",
+     "a": [
+      "Peđa je sa Zinom"
+     ],
+     "d": [
+      "Zina",
+      "Zinu",
+      "Zini"
+     ],
+     "f": "ins"
+    },
+    {
+     "no": "Jeg bor med vennen min.",
+     "a": [
+      "živim s prijateljem",
+      "ja živim s prijateljem"
+     ],
+     "d": [
+      "prijateljom",
+      "prijatelja",
+      "prijatelju"
+     ],
+     "f": "ins",
+     "x": "Etter j blir endelsen -em: prijateljem."
+    },
+    {
+     "no": "Brød med kjøtt.",
+     "a": [
+      "hljeb s mesom"
+     ],
+     "d": [
+      "meso",
+      "mesa",
+      "mesu"
+     ],
+     "f": "ins"
+    },
+    {
+     "no": "Hva er det med deg?",
+     "a": [
+      "šta je s tobom"
+     ],
+     "d": [
+      "ti",
+      "tebe",
+      "tebi"
+     ],
+     "f": "ins"
+    },
+    {
+     "no": "Oss imellom.",
+     "a": [
+      "među nama"
+     ],
+     "d": [
+      "mi",
+      "nas",
+      "nam"
+     ],
+     "f": "ins"
+    },
+    {
+     "no": "Han kom med faren sin.",
+     "a": [
+      "došao je s ocem",
+      "on je došao s ocem"
+     ],
+     "d": [
+      "otac",
+      "oca",
+      "ocu"
+     ],
+     "f": "ins",
+     "x": "Otac har flyktig a, og c gir -em: ocem."
+    },
+    {
+     "no": "Jeg skriver med penn.",
+     "a": [
+      "pišem olovkom",
+      "ja pišem olovkom"
+     ],
+     "d": [
+      "olovka",
+      "olovku",
+      "s"
+     ],
+     "f": "ins",
+     "x": "Redskap: instrumental uten s."
+    },
+    {
+     "no": "Aida reiser med fly.",
+     "a": [
+      "Aida putuje avionom",
+      "Aida ide avionom"
+     ],
+     "d": [
+      "avion",
+      "aviona",
+      "avionu"
+     ],
+     "f": "ins"
+    },
+    {
+     "no": "Vi spiser med Ingrid.",
+     "a": [
+      "jedemo s Ingrid",
+      "mi jedemo s Ingrid"
+     ],
+     "d": [
+      "Ingridom",
+      "Ingridu",
+      "Ingride"
+     ],
+     "f": "ins",
+     "x": "Kvinnenavn som ikke ender på -a, bøyes ikke."
+    },
+    {
+     "no": "Jeg går tur med hunden.",
+     "a": [
+      "šetam sa psom",
+      "ja šetam sa psom"
+     ],
+     "d": [
+      "pas",
+      "psa",
+      "psu"
+     ],
+     "f": "ins",
+     "x": "Pas → psom. Foran ps- står sa."
+    },
+    {
+     "no": "Han er ved sjøen med barna.",
+     "a": [
+      "on je na moru s djecom",
+      "na moru je s djecom"
+     ],
+     "d": [
+      "djeca",
+      "djece",
+      "djeci"
+     ],
+     "f": "ins",
+     "x": "Djeca bøyes som et hunkjønnsord i entall: s djecom."
+    }
+   ],
+   "case": "ins",
+   "ux": [
+    "em",
+    "ins-uten-s",
+    "sa",
+    "navn-ubøy"
+   ]
+  }
+ ],
+ "names": [
+  {
+   "b": "Peđa",
+   "g": "m",
+   "o": "Kortform av Predrag · serbisk"
+  },
+  {
+   "b": "Zina",
+   "g": "z",
+   "o": "Brukes blant annet i Bosnia. Opprinnelsen er usikker."
+  },
+  {
+   "b": "Mihajlo",
+   "g": "m",
+   "o": "Serbisk form av Mikael"
+  },
+  {
+   "b": "Stanko",
+   "g": "m",
+   "o": "Felles sørslavisk"
+  },
+  {
+   "b": "Arman",
+   "g": "m",
+   "o": "Bosnjakisk · persisk opprinnelse"
+  },
+  {
+   "b": "Aida",
+   "g": "z",
+   "o": "Bosnjakisk · arabisk opprinnelse"
+  },
+  {
+   "b": "Irma",
+   "g": "z",
+   "o": "Brukes i hele det tidligere Jugoslavia · germansk opprinnelse"
+  },
+  {
+   "b": "Nebojša",
+   "g": "m",
+   "o": "Serbisk · betyr «ikke redd»"
+  },
+  {
+   "b": "Daniela",
+   "g": "z",
+   "o": "Internasjonalt · brukes i Kroatia og Serbia"
+  },
+  {
+   "b": "Žarko",
+   "g": "m",
+   "o": "Serbisk og kroatisk · av žar, glød"
+  },
+  {
+   "b": "Zoran",
+   "g": "m",
+   "o": "Felles sørslavisk, vanligst i Serbia og Nord-Makedonia"
+  },
+  {
+   "b": "Nenad",
+   "g": "m",
+   "o": "Serbisk · betyr «uventet»"
+  },
+  {
+   "b": "Bekim",
+   "g": "m",
+   "o": "Albansk opprinnelse · brukes blant albanere og bosnjaker"
+  },
+  {
+   "b": "Korana",
+   "g": "z",
+   "o": "Kroatisk · etter elva Korana"
+  },
+  {
+   "b": "Snežana",
+   "g": "z",
+   "o": "Serbisk og makedonsk · av snijeg, snø"
+  },
+  {
+   "b": "Velizar",
+   "g": "m",
+   "o": "Serbisk og bulgarsk"
+  },
+  {
+   "b": "Predrag",
+   "g": "m",
+   "o": "Serbisk"
+  },
+  {
+   "b": "Aleksandar",
+   "g": "m",
+   "st": "Aleksandr",
+   "o": "Serbisk, også vanlig i Nord-Makedonia og Bulgaria"
+  },
+  {
+   "b": "Jelena",
+   "g": "z",
+   "o": "Serbisk, også kroatisk"
+  },
+  {
+   "b": "Dragan",
+   "g": "m",
+   "o": "Serbisk"
+  },
+  {
+   "b": "Milica",
+   "g": "z",
+   "o": "Serbisk"
+  },
+  {
+   "b": "Emir",
+   "g": "m",
+   "o": "Bosnjakisk · arabisk opprinnelse"
+  },
+  {
+   "b": "Amra",
+   "g": "z",
+   "o": "Bosnjakisk"
+  },
+  {
+   "b": "Lejla",
+   "g": "z",
+   "o": "Bosnjakisk · arabisk opprinnelse"
+  },
+  {
+   "b": "Mirsad",
+   "g": "m",
+   "o": "Bosnjakisk"
+  },
+  {
+   "b": "Edin",
+   "g": "m",
+   "o": "Bosnjakisk"
+  },
+  {
+   "b": "Selma",
+   "g": "z",
+   "o": "Bosnjakisk"
+  },
+  {
+   "b": "Ivana",
+   "g": "z",
+   "o": "Kroatisk, også serbisk"
+  },
+  {
+   "b": "Tomislav",
+   "g": "m",
+   "o": "Kroatisk"
+  },
+  {
+   "b": "Marko",
+   "g": "m",
+   "o": "Felles sørslavisk"
+  },
+  {
+   "b": "Ivan",
+   "g": "m",
+   "o": "Felles slavisk, vanligst i Kroatia"
+  },
+  {
+   "b": "Alexander",
+   "g": "m",
+   "o": "Norsk · gresk opprinnelse"
+  },
+  {
+   "b": "Anders",
+   "g": "m",
+   "o": "Norsk"
+  },
+  {
+   "b": "Andreas",
+   "g": "m",
+   "o": "Norsk · gresk opprinnelse"
+  },
+  {
+   "b": "Erlend",
+   "g": "m",
+   "o": "Norsk"
+  },
+  {
+   "b": "Ola",
+   "g": "m",
+   "o": "Norsk"
+  },
+  {
+   "b": "Håkon",
+   "g": "m",
+   "o": "Norsk"
+  },
+  {
+   "b": "Magnus",
+   "g": "m",
+   "o": "Norsk · latinsk opprinnelse"
+  },
+  {
+   "b": "Marlene",
+   "g": "z",
+   "ind": 1,
+   "o": "Norsk · tysk opprinnelse"
+  },
+  {
+   "b": "Tonje",
+   "g": "z",
+   "ind": 1,
+   "o": "Norsk"
+  },
+  {
+   "b": "Ingrid",
+   "g": "z",
+   "ind": 1,
+   "o": "Norsk"
+  },
+  {
+   "b": "Kari",
+   "g": "z",
+   "ind": 1,
+   "o": "Norsk"
+  },
+  {
+   "b": "Sigrid",
+   "g": "z",
+   "ind": 1,
+   "o": "Norsk"
+  },
+  {
+   "b": "Silje",
+   "g": "z",
+   "ind": 1,
+   "o": "Norsk"
+  },
+  {
+   "b": "James",
+   "g": "m",
+   "o": "Engelsk · skrives også Džejms på bosnisk"
+  },
+  {
+   "b": "Oliver",
+   "g": "m",
+   "o": "Engelsk"
+  },
+  {
+   "b": "Jack",
+   "g": "m",
+   "o": "Engelsk · skrives også Džek på bosnisk"
+  },
+  {
+   "b": "Emily",
+   "g": "z",
+   "ind": 1,
+   "o": "Engelsk"
+  },
+  {
+   "b": "Charlotte",
+   "g": "z",
+   "ind": 1,
+   "o": "Engelsk"
+  },
+  {
+   "b": "Sophie",
+   "g": "z",
+   "ind": 1,
+   "o": "Engelsk"
+  },
+  {
+   "b": "Linnea",
+   "g": "z",
+   "o": "Svensk"
+  },
+  {
+   "b": "Oskar",
+   "g": "m",
+   "o": "Svensk, også vanlig i Norge"
+  }
+ ],
+ "cities": [
+  {
+   "b": "Sarajevo",
+   "g": "s",
+   "no": "Sarajevo"
+  },
+  {
+   "b": "Mostar",
+   "g": "m",
+   "no": "Mostar"
+  },
+  {
+   "b": "Tuzla",
+   "g": "z",
+   "no": "Tuzla"
+  },
+  {
+   "b": "Zenica",
+   "g": "z",
+   "no": "Zenica"
+  },
+  {
+   "b": "Bihać",
+   "g": "m",
+   "no": "Bihać"
+  },
+  {
+   "b": "Oslo",
+   "g": "s",
+   "no": "Oslo"
+  },
+  {
+   "b": "Bergen",
+   "g": "m",
+   "no": "Bergen"
+  }
+ ],
+ "verbs": [
+  {
+   "inf": "raditi",
+   "ni": "jobbe",
+   "np": "jobber",
+   "npa": "jobbet",
+   "pr": [
+    "radim",
+    "radiš",
+    "radi",
+    "radimo",
+    "radite",
+    "rade"
+   ],
+   "pm": "radio",
+   "pf": "radila",
+   "pl": "radili",
+   "fs": "radit",
+   "npp": "jobbet"
+  },
+  {
+   "inf": "čitati",
+   "ni": "lese",
+   "np": "leser",
+   "npa": "leste",
+   "pr": [
+    "čitam",
+    "čitaš",
+    "čita",
+    "čitamo",
+    "čitate",
+    "čitaju"
+   ],
+   "pm": "čitao",
+   "pf": "čitala",
+   "pl": "čitali",
+   "fs": "čitat",
+   "obj": [
+    "knjiga",
+    "pismo",
+    "poruka"
+   ],
+   "npp": "lest"
+  },
+  {
+   "inf": "spavati",
+   "ni": "sove",
+   "np": "sover",
+   "npa": "sov",
+   "pr": [
+    "spavam",
+    "spavaš",
+    "spava",
+    "spavamo",
+    "spavate",
+    "spavaju"
+   ],
+   "pm": "spavao",
+   "pf": "spavala",
+   "pl": "spavali",
+   "fs": "spavat",
+   "npp": "sovet"
+  },
+  {
+   "inf": "učiti",
+   "ni": "lære",
+   "np": "lærer",
+   "npa": "lærte",
+   "pr": [
+    "učim",
+    "učiš",
+    "uči",
+    "učimo",
+    "učite",
+    "uče"
+   ],
+   "pm": "učio",
+   "pf": "učila",
+   "pl": "učili",
+   "fs": "učit",
+   "npp": "lært"
+  },
+  {
+   "inf": "čekati",
+   "ni": "vente",
+   "np": "venter",
+   "npa": "ventet",
+   "pr": [
+    "čekam",
+    "čekaš",
+    "čeka",
+    "čekamo",
+    "čekate",
+    "čekaju"
+   ],
+   "pm": "čekao",
+   "pf": "čekala",
+   "pl": "čekali",
+   "fs": "čekat",
+   "obj": [
+    "@pe"
+   ],
+   "op": "på",
+   "npp": "ventet"
+  },
+  {
+   "inf": "govoriti",
+   "ni": "snakke",
+   "np": "snakker",
+   "npa": "snakket",
+   "pr": [
+    "govorim",
+    "govoriš",
+    "govori",
+    "govorimo",
+    "govorite",
+    "govore"
+   ],
+   "pm": "govorio",
+   "pf": "govorila",
+   "pl": "govorili",
+   "fs": "govorit",
+   "npp": "snakket"
+  },
+  {
+   "inf": "razumjeti",
+   "ni": "forstå",
+   "np": "forstår",
+   "npa": "forsto",
+   "pr": [
+    "razumijem",
+    "razumiješ",
+    "razumije",
+    "razumijemo",
+    "razumijete",
+    "razumiju"
+   ],
+   "pm": "razumio",
+   "pf": "razumjela",
+   "pl": "razumjeli",
+   "fs": "razumjet",
+   "npp": "forstått"
+  },
+  {
+   "inf": "jesti",
+   "ni": "spise",
+   "np": "spiser",
+   "npa": "spiste",
+   "pr": [
+    "jedem",
+    "jedeš",
+    "jede",
+    "jedemo",
+    "jedete",
+    "jedu"
+   ],
+   "pm": "jeo",
+   "pf": "jela",
+   "pl": "jeli",
+   "fs": "jest",
+   "obj": [
+    "hrana",
+    "riba",
+    "meso",
+    "hljeb",
+    "jaje",
+    "doručak",
+    "ručak",
+    "večera"
+   ],
+   "npp": "spist"
+  },
+  {
+   "inf": "piti",
+   "ni": "drikke",
+   "np": "drikker",
+   "npa": "drakk",
+   "pr": [
+    "pijem",
+    "piješ",
+    "pije",
+    "pijemo",
+    "pijete",
+    "piju"
+   ],
+   "pm": "pio",
+   "pf": "pila",
+   "pl": "pili",
+   "fs": "pit",
+   "obj": [
+    "voda",
+    "pivo",
+    "kafa",
+    "vino",
+    "čaj",
+    "mlijeko"
+   ],
+   "npp": "drukket"
+  },
+  {
+   "inf": "ići",
+   "ni": "gå",
+   "np": "går",
+   "npa": "gikk",
+   "pr": [
+    "idem",
+    "ideš",
+    "ide",
+    "idemo",
+    "idete",
+    "idu"
+   ],
+   "pm": "išao",
+   "pf": "išla",
+   "pl": "išli",
+   "fs": "ići",
+   "npp": "gått"
+  },
+  {
+   "inf": "vidjeti",
+   "ni": "se",
+   "np": "ser",
+   "npa": "så",
+   "pr": [
+    "vidim",
+    "vidiš",
+    "vidi",
+    "vidimo",
+    "vidite",
+    "vide"
+   ],
+   "pm": "vidio",
+   "pf": "vidjela",
+   "pl": "vidjeli",
+   "fs": "vidjet",
+   "obj": [
+    "@pe",
+    "@th"
+   ],
+   "npp": "sett"
+  },
+  {
+   "inf": "imati",
+   "ni": "ha",
+   "np": "har",
+   "npa": "hadde",
+   "pr": [
+    "imam",
+    "imaš",
+    "ima",
+    "imamo",
+    "imate",
+    "imaju"
+   ],
+   "pm": "imao",
+   "pf": "imala",
+   "pl": "imali",
+   "fs": "imat",
+   "obj": [
+    "@th"
+   ],
+   "noneg": 1,
+   "npp": "hatt"
+  },
+  {
+   "inf": "voljeti",
+   "ni": "elske",
+   "np": "elsker",
+   "npa": "elsket",
+   "pr": [
+    "volim",
+    "voliš",
+    "voli",
+    "volimo",
+    "volite",
+    "vole"
+   ],
+   "pm": "volio",
+   "pf": "voljela",
+   "pl": "voljeli",
+   "fs": "voljet",
+   "obj": [
+    "@pe",
+    "@fd"
+   ],
+   "npp": "elsket"
+  },
+  {
+   "inf": "gledati",
+   "ni": "se på",
+   "np": "ser på",
+   "npa": "så på",
+   "pr": [
+    "gledam",
+    "gledaš",
+    "gleda",
+    "gledamo",
+    "gledate",
+    "gledaju"
+   ],
+   "pm": "gledao",
+   "pf": "gledala",
+   "pl": "gledali",
+   "fs": "gledat",
+   "obj": [
+    "film",
+    "slika"
+   ],
+   "npp": "sett på"
+  },
+  {
+   "inf": "tražiti",
+   "ni": "lete etter",
+   "np": "leter etter",
+   "npa": "lette etter",
+   "pr": [
+    "tražim",
+    "tražiš",
+    "traži",
+    "tražimo",
+    "tražite",
+    "traže"
+   ],
+   "pm": "tražio",
+   "pf": "tražila",
+   "pl": "tražili",
+   "fs": "tražit",
+   "obj": [
+    "@th",
+    "@pe"
+   ],
+   "npp": "lett etter"
+  },
+  {
+   "inf": "kupiti",
+   "ni": "kjøpe",
+   "np": "kjøper",
+   "npa": "kjøpte",
+   "pr": [
+    "kupujem",
+    "kupuješ",
+    "kupuje",
+    "kupujemo",
+    "kupujete",
+    "kupuju"
+   ],
+   "pm": "kupio",
+   "pf": "kupila",
+   "pl": "kupili",
+   "fs": "kupit",
+   "obj": [
+    "@th",
+    "@fd"
+   ],
+   "x": "Presens bruker den imperfektive formen kupovati (kupujem).",
+   "npp": "kjøpt"
+  }
+ ],
+ "adjs": [
+  {
+   "m": "umoran",
+   "f": "umorna",
+   "n": "trøtt",
+   "p": 1
+  },
+  {
+   "m": "gladan",
+   "f": "gladna",
+   "n": "sulten",
+   "p": 1
+  },
+  {
+   "m": "sretan",
+   "f": "sretna",
+   "n": "glad",
+   "p": 1,
+   "alt": "srećan|srećna"
+  },
+  {
+   "m": "spreman",
+   "f": "spremna",
+   "n": "klar",
+   "p": 1
+  },
+  {
+   "m": "ljut",
+   "f": "ljuta",
+   "n": "sint",
+   "p": 1
+  },
+  {
+   "m": "pametan",
+   "f": "pametna",
+   "n": "smart",
+   "p": 1
+  },
+  {
+   "m": "siguran",
+   "f": "sigurna",
+   "n": "sikker",
+   "p": 1
+  },
+  {
+   "m": "lud",
+   "f": "luda",
+   "n": "gal",
+   "p": 1
+  },
+  {
+   "m": "star",
+   "f": "stara",
+   "n": "gammel",
+   "p": 1
+  },
+  {
+   "m": "glup",
+   "f": "glupa",
+   "n": "dum",
+   "p": 1
+  }
+ ],
+ "cases": [
+  {
+   "id": "nom",
+   "n": "Nominativ",
+   "bs": "nominativ",
+   "lat": "av latin nomen, navn: «nevneformen»",
+   "q": "ko? šta? (hvem? hva?)",
+   "use": "Subjektet, og formen du finner i ordboka. Står etter je/su i setninger som «Kuća je velika».",
+   "ex": "Kuća je velika. Aida radi.",
+   "L": 1
+  },
+  {
+   "id": "gen",
+   "n": "Genitiv",
+   "bs": "genitiv",
+   "lat": "av latin genus, opphav",
+   "q": "koga? čega? (av hvem? av hva?)",
+   "use": "Eie, mengde, etter nema og etter preposisjoner som od, iz, do, bez, kod, zbog. Etter tallene 2–4 (entall) og 5+ (flertall).",
+   "ex": "Nema vode. Ja sam iz Mostara. Dva brata.",
+   "L": 6
+  },
+  {
+   "id": "dat",
+   "n": "Dativ",
+   "bs": "dativ",
+   "lat": "av latin dare, å gi",
+   "q": "kome? čemu? (til hvem? til hva?)",
+   "use": "Mottakeren, den noe gis eller sies til. Også etter prema og k(a). Samme endelser som lokativ i entall.",
+   "ex": "Dajem bratu knjigu. Pomozi mi!",
+   "L": 8
+  },
+  {
+   "id": "akk",
+   "n": "Akkusativ",
+   "bs": "akuzativ",
+   "lat": "av latin accusare, anklage: «den det går ut over»",
+   "q": "koga? šta? (hvem? hva?)",
+   "use": "Objektet, og hvorhen etter u og na. Levende hankjønn får -a, ting endres ikke.",
+   "ex": "Vidim kuću. Čekam Armana. Idem u grad.",
+   "L": 2
+  },
+  {
+   "id": "vok",
+   "n": "Vokativ",
+   "bs": "vokativ",
+   "lat": "av latin vocare, å rope",
+   "q": "(tiltale)",
+   "use": "Når du roper på eller snakker direkte til noen.",
+   "ex": "Zorane! Mama! Gospodine!",
+   "L": 10
+  },
+  {
+   "id": "lok",
+   "n": "Lokativ",
+   "bs": "lokativ",
+   "lat": "av latin locus, sted",
+   "q": "o kome? o čemu? gdje? (om hvem? hvor?)",
+   "use": "Sted (hvor) etter u og na, «om» etter o, «rundt i» etter po. Brukes alltid etter en preposisjon. Samme endelser som dativ i entall.",
+   "ex": "U kući sam. Govorimo o tebi.",
+   "L": 3
+  },
+  {
+   "id": "ins",
+   "n": "Instrumental",
+   "bs": "instrumental",
+   "lat": "av latin instrumentum, redskap",
+   "q": "s kim? čim? (med hvem? med hva?)",
+   "use": "Sammen med (s/sa), redskap og transportmiddel (uten s), og hvor etter pod, pred, nad, među.",
+   "ex": "Idem s Armanom. Idem autom. Ključ je pod krevetom.",
+   "L": 7
+  }
+ ],
+ "exceptions": [
+  {
+   "id": "m-a",
+   "t": "Hankjønn på -a",
+   "d": "Noen hankjønnsord ender på -a: tata, sudija og mannsnavn som Peđa, Nebojša og Ola. De bøyes som hunkjønnsord (tatu, o tati, s tatom), men adjektiv og verb står i hankjønn: Peđa je bio umoran.",
+   "L": 1
+  },
+  {
+   "id": "z-kons",
+   "t": "Hunkjønn på konsonant",
+   "d": "Noen hunkjønnsord ender på konsonant: stvar, noć, pomoć, ljubav, smrt, krv, riječ. De har -i i genitiv, dativ og lokativ (noći, o ljubavi) og er like i nominativ og akkusativ.",
+   "L": 1
+  },
+  {
+   "id": "m-o",
+   "t": "Hankjønn på -o",
+   "d": "Auto og mannsnavn som Žarko, Stanko, Mihajlo og Marko er hankjønn selv om de ender på -o. De bøyes som hankjønnsord: auta, Žarka, s Markom.",
+   "L": 1
+  },
+  {
+   "id": "pt",
+   "t": "Bare flertall",
+   "d": "Noen ord finnes bare i flertall: vrata (dør), kola (bil), usta (munn), leđa (rygg) er intetkjønn flertall; pare (penger) og vijesti (nyheter) er hunkjønn flertall; roditelji (foreldre) er hankjønn. Verbet står i flertall: Vrata su otvorena.",
+   "L": 6
+  },
+  {
+   "id": "stem-s",
+   "t": "Intetkjønn med lengre stamme",
+   "d": "Ime, vrijeme og dijete får en lengre stamme i alle andre kasus: imena, vremena, djeteta. Flertallet av dijete er djeca.",
+   "L": 6
+  },
+  {
+   "id": "osoba",
+   "t": "Osoba er alltid hunkjønn",
+   "d": "Osoba (person) er hunkjønn også når det handler om en mann: On je dobra osoba.",
+   "L": 1
+  },
+  {
+   "id": "flykt",
+   "t": "Flyktig a",
+   "d": "En a i siste stavelse forsvinner når ordet får endelse: pas → psa, otac → oca, posao → posla, san → sna, momak → momka. Det samme skjer i adjektiv: umoran → umorna, dobar → dobra.",
+   "L": 1
+  },
+  {
+   "id": "sib",
+   "t": "k, g, h blir c, z, s",
+   "d": "Foran -i i dativ og lokativ blir k til c, g til z og h til s: ruka → u ruci, knjiga → u knjizi, majka → majci, noga → nozi. Dette skjer ikke i navn og ord som mama og beba: o Peđi, mami.",
+   "L": 3
+  },
+  {
+   "id": "em",
+   "t": "-em i stedet for -om",
+   "d": "Hankjønns- og intetkjønnsord som ender på j, lj, nj, č, ć, š, ž, đ, dž eller c får -em i instrumental: prijateljem, ključem, mužem, ocem, morem.",
+   "L": 7
+  },
+  {
+   "id": "an-akk",
+   "t": "Levende eller ting i akkusativ",
+   "d": "Hankjønnsord for mennesker og dyr får -a i akkusativ (vidim brata, čekam Armana, vidim psa). Hankjønnsord for ting er like i nominativ og akkusativ (vidim grad, imam telefon).",
+   "L": 2
+  },
+  {
+   "id": "pl-irr",
+   "t": "Uregelmessig flertall",
+   "d": "čovjek → ljudi, brat → braća, dijete → djeca, oko → oči. Braća og djeca bøyes som et hunkjønnsord i entall, men verbet står i flertall: Djeca su u školi.",
+   "L": 6
+  },
+  {
+   "id": "tall",
+   "t": "Tall og genitiv",
+   "d": "Etter 2, 3 og 4 står genitiv entall: dva brata, tri grada. Hunkjønn sier dvije: dvije sestre. Etter 5 og oppover står genitiv flertall: pet minuta, deset dana, pet ljudi.",
+   "L": 6
+  },
+  {
+   "id": "ins-uten-s",
+   "t": "Instrumental med og uten s",
+   "d": "Med s/sa betyr instrumental «sammen med»: s prijateljem. Uten s betyr det redskap eller transportmiddel: pišem olovkom, idem autom.",
+   "L": 7
+  },
+  {
+   "id": "sa",
+   "t": "S eller sa",
+   "d": "Foran ord som begynner på s, š, z, ž, og foran mnom, står sa: sa sestrom, sa Zinom, sa mnom. Ellers s. I dagligtale brukes sa ofte overalt.",
+   "L": 7
+  },
+  {
+   "id": "navn-ubøy",
+   "t": "Utenlandske kvinnenavn bøyes ikke",
+   "d": "Kvinnenavn som ikke ender på -a står i samme form i alle kasus: vidim Ingrid, s Tonje, o Emily. Kvinnenavn på -a bøyes: vidim Aidu. Mannsnavn på konsonant bøyes alltid: vidim Andersa, s Jamesom.",
+   "L": 2
+  },
+  {
+   "id": "pres-irr",
+   "t": "Uregelmessig presens",
+   "d": "moći → mogu, možeš, može; htjeti → hoću, hoćeš, hoće; ići → idem; jesti → jedem; pisati → pišem; reći → kažem.",
+   "L": 0
+  },
+  {
+   "id": "past-irr",
+   "t": "Uregelmessig fortid",
+   "d": "ići → išao, išla; doći → došao, došla; reći → rekao, rekla; moći → mogao, mogla; umrijeti → umro, umrla; početi → počeo, počela.",
+   "L": 4
+  },
+  {
+   "id": "ijek",
+   "t": "Ijekavisk i fortid",
+   "d": "Verb på -jeti har -io i hankjønn, men -jela i hunkjønn: vidio / vidjela, živio / živjela, volio / voljela. Ekavisk (serbisk): video / videla.",
+   "L": 4
+  },
+  {
+   "id": "fut-ci",
+   "t": "Futurum av verb på -ći",
+   "d": "Når verbet står først, faller -i bort: radit ću. Men verb på -ći beholder formen: ići ću, doći ću.",
+   "L": 5
+  }
+ ],
+ "counts": [
+  {
+   "b": "brat",
+   "g": "m",
+   "s": "bror",
+   "p": "brødre",
+   "g4": "brata",
+   "g5": "braće"
+  },
+  {
+   "b": "sestra",
+   "g": "z",
+   "s": "søster",
+   "p": "søstre",
+   "g4": "sestre",
+   "g5": "sestara"
+  },
+  {
+   "b": "grad",
+   "g": "m",
+   "s": "by",
+   "p": "byer",
+   "g4": "grada",
+   "g5": "gradova"
+  },
+  {
+   "b": "dan",
+   "g": "m",
+   "s": "dag",
+   "p": "dager",
+   "g4": "dana",
+   "g5": "dana"
+  },
+  {
+   "b": "sat",
+   "g": "m",
+   "s": "time",
+   "p": "timer",
+   "g4": "sata",
+   "g5": "sati"
+  },
+  {
+   "b": "godina",
+   "g": "z",
+   "s": "år",
+   "p": "år",
+   "g4": "godine",
+   "g5": "godina"
+  },
+  {
+   "b": "minuta",
+   "g": "z",
+   "s": "minutt",
+   "p": "minutter",
+   "g4": "minute",
+   "g5": "minuta"
+  },
+  {
+   "b": "čovjek",
+   "g": "m",
+   "s": "mann",
+   "p": "mennesker",
+   "g4": "čovjeka",
+   "g5": "ljudi"
+  },
+  {
+   "b": "kuća",
+   "g": "z",
+   "s": "hus",
+   "p": "hus",
+   "g4": "kuće",
+   "g5": "kuća"
+  },
+  {
+   "b": "pivo",
+   "g": "s",
+   "s": "øl",
+   "p": "øl",
+   "g4": "piva",
+   "g5": "piva"
+  },
+  {
+   "b": "knjiga",
+   "g": "z",
+   "s": "bok",
+   "p": "bøker",
+   "g4": "knjige",
+   "g5": "knjiga"
+  }
+ ],
+ "nums": [
+  [
+   "dva",
+   "dvije",
+   "to",
+   2
+  ],
+  [
+   "tri",
+   "tri",
+   "tre",
+   3
+  ],
+  [
+   "četiri",
+   "četiri",
+   "fire",
+   4
+  ],
+  [
+   "pet",
+   "pet",
+   "fem",
+   5
+  ],
+  [
+   "šest",
+   "šest",
+   "seks",
+   6
+  ],
+  [
+   "sedam",
+   "sedam",
+   "sju",
+   7
+  ],
+  [
+   "osam",
+   "osam",
+   "åtte",
+   8
+  ],
+  [
+   "deset",
+   "deset",
+   "ti",
+   10
+  ]
+ ],
+ "transport": [
+  {
+   "b": "auto",
+   "no": "med bil"
+  },
+  {
+   "b": "brod",
+   "no": "med båt"
+  },
+  {
+   "b": "avion",
+   "no": "med fly"
+  }
+ ],
+ "under": [
+  {
+   "b": "krevet",
+   "p": "pod",
+   "no": "under senga",
+   "t": "ključ"
+  },
+  {
+   "b": "sto",
+   "p": "pod",
+   "no": "under bordet",
+   "t": "torba"
+  },
+  {
+   "b": "kuća",
+   "p": "pred",
+   "no": "foran huset",
+   "t": "auto"
+  },
+  {
+   "b": "hotel",
+   "p": "pred",
+   "no": "foran hotellet",
+   "t": "auto"
+  }
+ ],
+ "dialogs": [
+  {
+   "id": "d0",
+   "L": 0,
+   "title": "Na kafi",
+   "sub": "Hvordan går det?",
+   "lines": [
+    [
+     "Aida",
+     "Zdravo, Velizare! Kako si?",
+     "Hei, Velizar! Hvordan går det?"
+    ],
+    [
+     "Velizar",
+     "Dobro sam, hvala. A ti?",
+     "Jeg har det bra, takk. Og du?"
+    ],
+    [
+     "Aida",
+     "I ja sam dobro. Šta radiš danas?",
+     "Jeg har det også bra. Hva gjør du i dag?"
+    ],
+    [
+     "Velizar",
+     "Radim do pet. Poslije učim bosanski.",
+     "Jeg jobber til fem. Etterpå lærer jeg bosnisk."
+    ],
+    [
+     "Aida",
+     "Stvarno? Govoriš li bosanski?",
+     "Virkelig? Snakker du bosnisk?"
+    ],
+    [
+     "Velizar",
+     "Malo. Razumijem više nego što govorim.",
+     "Litt. Jeg forstår mer enn jeg snakker."
+    ],
+    [
+     "Aida",
+     "Bravo! Hajde, pijemo kafu.",
+     "Bra! Kom, vi tar en kaffe."
+    ]
+   ],
+   "q": [
+    {
+     "q": "Hva gjør Velizar etter jobb?",
+     "o": [
+      "Han lærer bosnisk",
+      "Han drikker kaffe",
+      "Han sover"
+     ]
+    },
+    {
+     "q": "Hvor godt snakker Velizar bosnisk?",
+     "o": [
+      "Litt",
+      "Flytende",
+      "Ikke i det hele tatt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "L": 1,
+   "title": "Umoran sam",
+   "sub": "Trøtt og sulten",
+   "lines": [
+    [
+     "Zoran",
+     "Ingrid, jesi li umorna?",
+     "Ingrid, er du trøtt?"
+    ],
+    [
+     "Ingrid",
+     "Jesam, malo. A ti?",
+     "Ja, litt. Og du?"
+    ],
+    [
+     "Zoran",
+     "Nisam umoran, ali sam gladan.",
+     "Jeg er ikke trøtt, men jeg er sulten."
+    ],
+    [
+     "Ingrid",
+     "Ovaj restoran je dobar i nije skup.",
+     "Denne restauranten er god og ikke dyr."
+    ],
+    [
+     "Zoran",
+     "Je li hrana dobra?",
+     "Er maten god?"
+    ],
+    [
+     "Ingrid",
+     "Hrana je odlična, a kafa je jako dobra.",
+     "Maten er utmerket, og kaffen er veldig god."
+    ],
+    [
+     "Zoran",
+     "Super, idemo!",
+     "Supert, da går vi!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "Hvordan har Zoran det?",
+     "o": [
+      "Han er sulten",
+      "Han er trøtt",
+      "Han er sint"
+     ]
+    },
+    {
+     "q": "Hva sier Ingrid om restauranten?",
+     "o": [
+      "Den er god og ikke dyr",
+      "Den er dyr",
+      "Den er stengt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "L": 2,
+   "title": "U prodavnici",
+   "sub": "I butikken",
+   "lines": [
+    [
+     "Amra",
+     "Šta kupuješ?",
+     "Hva kjøper du?"
+    ],
+    [
+     "Anders",
+     "Kupujem hljeb i mlijeko.",
+     "Jeg kjøper brød og melk."
+    ],
+    [
+     "Amra",
+     "Imaš li kafu kod kuće?",
+     "Har du kaffe hjemme?"
+    ],
+    [
+     "Anders",
+     "Nemam. Trebam i kafu.",
+     "Nei. Jeg trenger kaffe også."
+    ],
+    [
+     "Amra",
+     "Vidiš li Marka? On čeka brata vani.",
+     "Ser du Marko? Han venter på broren sin ute."
+    ],
+    [
+     "Anders",
+     "Vidim ga. Idemo u grad zajedno?",
+     "Jeg ser ham. Skal vi dra til byen sammen?"
+    ],
+    [
+     "Amra",
+     "Može!",
+     "Gjerne!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "Hva kjøper Anders?",
+     "o": [
+      "Brød og melk",
+      "Kaffe og øl",
+      "Fisk"
+     ]
+    },
+    {
+     "q": "Hvem venter Marko på?",
+     "o": [
+      "Broren sin",
+      "Amra",
+      "Anders"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "L": 3,
+   "title": "Gdje si?",
+   "sub": "En telefonsamtale",
+   "lines": [
+    [
+     "Peđa",
+     "Halo, Tonje, gdje si?",
+     "Hallo, Tonje, hvor er du?"
+    ],
+    [
+     "Tonje",
+     "U gradu sam, u kafani.",
+     "Jeg er i byen, på kafeen."
+    ],
+    [
+     "Peđa",
+     "Ja sam još na poslu.",
+     "Jeg er fortsatt på jobb."
+    ],
+    [
+     "Tonje",
+     "Šta radiš na poslu tako kasno?",
+     "Hva gjør du på jobb så sent?"
+    ],
+    [
+     "Peđa",
+     "Pišem pismo. Poslije idem kući.",
+     "Jeg skriver et brev. Etterpå går jeg hjem."
+    ],
+    [
+     "Tonje",
+     "Pričamo o tebi! Svi su ovdje.",
+     "Vi snakker om deg! Alle er her."
+    ],
+    [
+     "Peđa",
+     "Dobro, dolazim za pola sata.",
+     "Ok, jeg kommer om en halvtime."
+    ]
+   ],
+   "q": [
+    {
+     "q": "Hvor er Tonje?",
+     "o": [
+      "På kafé i byen",
+      "Hjemme",
+      "På jobb"
+     ]
+    },
+    {
+     "q": "Hvor er Peđa?",
+     "o": [
+      "På jobb",
+      "På kafeen",
+      "Hjemme"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "L": 4,
+   "title": "Vikend",
+   "sub": "Hva gjorde du i helgen?",
+   "lines": [
+    [
+     "Lejla",
+     "Šta si radio za vikend?",
+     "Hva gjorde du i helgen?"
+    ],
+    [
+     "Erlend",
+     "Bio sam u Mostaru.",
+     "Jeg var i Mostar."
+    ],
+    [
+     "Lejla",
+     "Lijepo! Jesi li vidio Stari most?",
+     "Fint! Så du Den gamle brua?"
+    ],
+    [
+     "Erlend",
+     "Jesam. Jeli smo ćevape i pili kafu.",
+     "Ja. Vi spiste ćevapi og drakk kaffe."
+    ],
+    [
+     "Lejla",
+     "A ja sam cijeli vikend radila.",
+     "Og jeg jobbet hele helgen."
+    ],
+    [
+     "Erlend",
+     "Jadna! Nisi nigdje išla?",
+     "Stakkars! Dro du ingen steder?"
+    ],
+    [
+     "Lejla",
+     "Nisam. Ali sam juče gledala dobar film.",
+     "Nei. Men i går så jeg en god film."
+    ]
+   ],
+   "q": [
+    {
+     "q": "Hvor var Erlend?",
+     "o": [
+      "I Mostar",
+      "I Sarajevo",
+      "Hjemme"
+     ]
+    },
+    {
+     "q": "Hva gjorde Lejla i går?",
+     "o": [
+      "Så en god film",
+      "Var i Mostar",
+      "Spiste ćevapi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d5",
+   "L": 5,
+   "title": "Sutra",
+   "sub": "Planer for i morgen",
+   "lines": [
+    [
+     "Snežana",
+     "Šta ćeš raditi sutra?",
+     "Hva skal du gjøre i morgen?"
+    ],
+    [
+     "Oliver",
+     "Ujutro ću raditi, a poslije ću ići u grad.",
+     "Om morgenen skal jeg jobbe, og etterpå skal jeg dra til byen."
+    ],
+    [
+     "Snežana",
+     "Hoćeš li doći kod nas na večeru?",
+     "Vil du komme til oss på middag?"
+    ],
+    [
+     "Oliver",
+     "Hoću, hvala! Šta ćemo jesti?",
+     "Ja takk! Hva skal vi spise?"
+    ],
+    [
+     "Snežana",
+     "Mama će napraviti ribu.",
+     "Mamma skal lage fisk."
+    ],
+    [
+     "Oliver",
+     "Super. Kupit ću vino.",
+     "Supert. Jeg kjøper vin."
+    ],
+    [
+     "Snežana",
+     "Vidimo se sutra!",
+     "Vi ses i morgen!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "Hva skal Oliver gjøre om morgenen?",
+     "o": [
+      "Jobbe",
+      "Dra til byen",
+      "Kjøpe vin"
+     ]
+    },
+    {
+     "q": "Hva skal de spise?",
+     "o": [
+      "Fisk",
+      "Kjøtt",
+      "Suppe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d6",
+   "L": 6,
+   "title": "Nema mlijeka",
+   "sub": "Tomt i kjøleskapet",
+   "lines": [
+    [
+     "Irma",
+     "Magnuse, nema mlijeka!",
+     "Magnus, det er ikke noe melk!"
+    ],
+    [
+     "Magnus",
+     "Znam. Nema ni hljeba.",
+     "Jeg vet. Det er ikke noe brød heller."
+    ],
+    [
+     "Irma",
+     "Idem do prodavnice. Treba nam pet jaja i malo kafe.",
+     "Jeg går bort til butikken. Vi trenger fem egg og litt kaffe."
+    ],
+    [
+     "Magnus",
+     "Uzmi i dva piva.",
+     "Ta med to øl også."
+    ],
+    [
+     "Irma",
+     "Imaš li novca? Nemam ni marke.",
+     "Har du penger? Jeg har ikke en eneste mark."
+    ],
+    [
+     "Magnus",
+     "Evo, novčanik je pored telefona.",
+     "Her, lommeboka ligger ved siden av telefonen."
+    ],
+    [
+     "Irma",
+     "Hvala. Vraćam se za deset minuta.",
+     "Takk. Jeg er tilbake om ti minutter."
+    ]
+   ],
+   "q": [
+    {
+     "q": "Hva trenger de?",
+     "o": [
+      "Fem egg og litt kaffe",
+      "Fisk og vin",
+      "Bare melk"
+     ]
+    },
+    {
+     "q": "Hvor er lommeboka?",
+     "o": [
+      "Ved siden av telefonen",
+      "I bilen",
+      "På bordet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d7",
+   "L": 7,
+   "title": "Putovanje",
+   "sub": "På reise",
+   "lines": [
+    [
+     "Edin",
+     "Kako ideš u Sarajevo, autom ili avionom?",
+     "Hvordan drar du til Sarajevo, med bil eller fly?"
+    ],
+    [
+     "Linnea",
+     "Idem avionom, s mamom i sestrom.",
+     "Jeg tar fly, sammen med mamma og søsteren min."
+    ],
+    [
+     "Edin",
+     "A gdje ćete spavati?",
+     "Og hvor skal dere sove?"
+    ],
+    [
+     "Linnea",
+     "Kod prijateljice. Ona živi s mužem u centru.",
+     "Hos en venninne. Hun bor med mannen sin i sentrum."
+    ],
+    [
+     "Edin",
+     "Lijepo. Ja idem u Mostar autom, s Armanom.",
+     "Fint. Jeg kjører til Mostar, sammen med Arman."
+    ],
+    [
+     "Linnea",
+     "S Armanom? Pozdravi ga!",
+     "Med Arman? Hils ham!"
+    ],
+    [
+     "Edin",
+     "Hoću. Sretan put!",
+     "Det skal jeg. God tur!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "Hvordan reiser Linnea?",
+     "o": [
+      "Med fly",
+      "Med bil",
+      "Med båt"
+     ]
+    },
+    {
+     "q": "Hvem bor venninnen sammen med?",
+     "o": [
+      "Mannen sin",
+      "Søsteren sin",
+      "Arman"
+     ]
+    }
+   ]
+  }
+ ],
+ "irr": [
+  {
+   "inf": "moći",
+   "no": "kunne",
+   "pr": [
+    "mogu",
+    "možeš",
+    "može",
+    "možemo",
+    "možete",
+    "mogu"
+   ],
+   "pm": "mogao",
+   "pf": "mogla",
+   "pl": "mogli"
+  },
+  {
+   "inf": "htjeti",
+   "no": "ville",
+   "pr": [
+    "hoću",
+    "hoćeš",
+    "hoće",
+    "hoćemo",
+    "hoćete",
+    "hoće"
+   ],
+   "pm": "htio",
+   "pf": "htjela",
+   "pl": "htjeli"
+  },
+  {
+   "inf": "reći",
+   "no": "si",
+   "pr": [
+    "kažem",
+    "kažeš",
+    "kaže",
+    "kažemo",
+    "kažete",
+    "kažu"
+   ],
+   "pm": "rekao",
+   "pf": "rekla",
+   "pl": "rekli"
+  },
+  {
+   "inf": "pisati",
+   "no": "skrive",
+   "pr": [
+    "pišem",
+    "pišeš",
+    "piše",
+    "pišemo",
+    "pišete",
+    "pišu"
+   ],
+   "pm": "pisao",
+   "pf": "pisala",
+   "pl": "pisali"
+  },
+  {
+   "inf": "doći",
+   "no": "komme",
+   "pr": [
+    "dođem",
+    "dođeš",
+    "dođe",
+    "dođemo",
+    "dođete",
+    "dođu"
+   ],
+   "pm": "došao",
+   "pf": "došla",
+   "pl": "došli"
+  },
+  {
+   "inf": "uzeti",
+   "no": "ta",
+   "pr": [
+    "uzmem",
+    "uzmeš",
+    "uzme",
+    "uzmemo",
+    "uzmete",
+    "uzmu"
+   ],
+   "pm": "uzeo",
+   "pf": "uzela",
+   "pl": "uzeli"
+  },
+  {
+   "inf": "znati",
+   "no": "vite",
+   "pr": [
+    "znam",
+    "znaš",
+    "zna",
+    "znamo",
+    "znate",
+    "znaju"
+   ],
+   "pm": "znao",
+   "pf": "znala",
+   "pl": "znali"
+  },
+  {
+   "inf": "biti",
+   "no": "være (trykklett)",
+   "pr": [
+    "sam",
+    "si",
+    "je",
+    "smo",
+    "ste",
+    "su"
+   ],
+   "pm": "bio",
+   "pf": "bila",
+   "pl": "bili"
+  }
+ ],
+ "pron": [
+  {
+   "b": "ja",
+   "no": "jeg",
+   "f": {
+    "gen": "mene",
+    "akk": "mene / me",
+    "dat": "meni / mi",
+    "lok": "meni",
+    "ins": "mnom"
+   }
+  },
+  {
+   "b": "ti",
+   "no": "du",
+   "f": {
+    "gen": "tebe",
+    "akk": "tebe / te",
+    "dat": "tebi / ti",
+    "lok": "tebi",
+    "ins": "tobom"
+   }
+  },
+  {
+   "b": "on",
+   "no": "han",
+   "f": {
+    "gen": "njega",
+    "akk": "njega / ga",
+    "dat": "njemu / mu",
+    "lok": "njemu",
+    "ins": "njim"
+   }
+  },
+  {
+   "b": "ona",
+   "no": "hun",
+   "f": {
+    "gen": "nje",
+    "akk": "nju / je",
+    "dat": "njoj / joj",
+    "lok": "njoj",
+    "ins": "njom"
+   }
+  },
+  {
+   "b": "mi",
+   "no": "vi",
+   "f": {
+    "gen": "nas",
+    "akk": "nas",
+    "dat": "nama / nam",
+    "lok": "nama",
+    "ins": "nama"
+   }
+  },
+  {
+   "b": "vi",
+   "no": "dere",
+   "f": {
+    "gen": "vas",
+    "akk": "vas",
+    "dat": "vama / vam",
+    "lok": "vama",
+    "ins": "vama"
+   }
+  },
+  {
+   "b": "oni",
+   "no": "de",
+   "f": {
+    "gen": "njih",
+    "akk": "njih / ih",
+    "dat": "njima / im",
+    "lok": "njima",
+    "ins": "njima"
+   }
+  }
+ ],
+ "ownPrompts": {
+  "0": [
+   "Skriv tre setninger om hva du gjør på en vanlig dag.",
+   "Skriv to spørsmål du kunne stilt en ny venn."
+  ],
+  "1": [
+   "Beskriv deg selv med tre adjektiv.",
+   "Beskriv huset eller leiligheten din."
+  ],
+  "2": [
+   "Hva kjøper du i butikken? Skriv tre setninger.",
+   "Hvem venter du på, og hvem ser du ofte?"
+  ],
+  "3": [
+   "Hvor bor du, og hvor jobber du?",
+   "Hvor er du nå, og hva snakker dere om?"
+  ],
+  "4": [
+   "Hva gjorde du i går?",
+   "Hvor har du vært på ferie?"
+  ],
+  "5": [
+   "Hva skal du gjøre i helgen?",
+   "Hva skal du gjøre neste sommer?"
+  ],
+  "6": [
+   "Hva er det ikke noe av hjemme hos deg akkurat nå?",
+   "Hvor kommer familien din fra?"
+  ],
+  "7": [
+   "Hvem bor du sammen med, og hvordan reiser du til jobb?",
+   "Hva liker du å drikke kaffe eller te med?"
+  ]
+ }
+}

@@ -1105,6 +1105,7 @@ function vOral() {
 
 /* Claude */
 var HAS = { sample: null, downloads: null };
+var OFFLINE = !(window.claude && window.claude.use); // kjører utenfor Claude, f.eks. som installert app
 function askClaude(meaning) {
   var ss = UI.ss, it = ss.items[ss.i];
   var user = ss.mode === "w" ? ss.typedText : ss.mode === "t" ? ss.picked.map(function (k) { return ss.pool[k]; }).join(" ") : null;
@@ -1267,14 +1268,19 @@ function vSettings() {
   $("sf").onsubmit = function (e) { e.preventDefault(); s.newPerDay = Math.max(1, Math.min(100, +$("s-new").value || 15)); s.leech = Math.max(3, Math.min(20, +$("s-leech").value || 8)); s.tipBase = Math.max(300, Math.min(5000, +$("s-tb").value || 800)); s.tipChar = Math.max(0, Math.min(200, +$("s-tc").value || 0)); s.ts = now(); changed(); toast("Lagret"); };
 }
 function vBackup() {
-  view.innerHTML = '<button class="linkbtn" id="back">← Mer</button><h1>Sikkerhetskopi</h1><div class="panel"><p>Fremgangen lagres på telefonen og synkroniseres til Claude-kontoen din. En sikkerhetskopi er en fil du kan ta vare på i tillegg, og den kan flyttes til offline-versjonen senere.</p>' + (HAS.downloads ? '<button class="btn primary" id="dl">Last ned sikkerhetskopi</button>' : '<p class="small muted">Nedlasting er ikke tilgjengelig her. Kopier teksten under og lagre den et trygt sted.</p><textarea id="dump" readonly style="min-height:120px"></textarea><button class="btn" id="copy">Kopier</button>') + '</div><div class="panel"><h2>Gjenopprett</h2><p class="small muted">Velg en sikkerhetskopi. Den slås sammen med det som er her, og den nyeste vurderingen av hvert kort vinner.</p><input type="file" id="up" accept="application/json,.json"></div>';
+  view.innerHTML = '<button class="linkbtn" id="back">← Mer</button><h1>Sikkerhetskopi</h1><div class="panel"><p>' + (OFFLINE ? 'Fremgangen lagres bare på denne enheten. Ta en sikkerhetskopi av og til, så mister du ingenting om nettleserdata slettes. Filen kan også flyttes mellom offline-versjonen og Claude-versjonen.' : 'Fremgangen lagres på telefonen og synkroniseres til Claude-kontoen din. En sikkerhetskopi er en fil du kan ta vare på i tillegg, og den kan flyttes til offline-versjonen.') + '</p>' + (HAS.downloads || OFFLINE ? '<button class="btn primary" id="dl">Last ned sikkerhetskopi</button>' : '<p class="small muted">Nedlasting er ikke tilgjengelig her. Kopier teksten under og lagre den et trygt sted.</p><textarea id="dump" readonly style="min-height:120px"></textarea><button class="btn" id="copy">Kopier</button>') + '</div><div class="panel"><h2>Gjenopprett</h2><p class="small muted">Velg en sikkerhetskopi. Den slås sammen med det som er her, og den nyeste vurderingen av hvert kort vinner.</p><input type="file" id="up" accept="application/json,.json"></div>';
   $("back").onclick = function () { go("more"); };
-  if ($("dl")) $("dl").onclick = function () { HAS.downloads.save({ filename: "bosnisk-" + today() + ".json", data: JSON.stringify(S) }).then(function (r) { if (r && r.status === "saved") toast("Lagret"); }).catch(function () { toast("Nedlastingen ble avbrutt"); }); };
+  if ($("dl") && !HAS.downloads) $("dl").onclick = function () { var url = URL.createObjectURL(new Blob([JSON.stringify(S)], { type: "application/json" })), a = document.createElement("a"); a.href = url; a.download = "bosnisk-" + today() + ".json"; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(url); }, 2000); toast("Sikkerhetskopien er lastet ned"); };
+  else if ($("dl")) $("dl").onclick = function () { HAS.downloads.save({ filename: "bosnisk-" + today() + ".json", data: JSON.stringify(S) }).then(function (r) { if (r && r.status === "saved") toast("Lagret"); }).catch(function () { toast("Nedlastingen ble avbrutt"); }); };
   if ($("dump")) $("dump").value = JSON.stringify(S);
   if ($("copy")) $("copy").onclick = function () { var t = $("dump"); navigator.clipboard.writeText(t.value).then(function () { toast("Kopiert"); }).catch(function () { t.select(); toast("Marker teksten og kopier"); }); };
   $("up").onchange = function () { var f = this.files[0]; if (!f) return; var rd = new FileReader(); rd.onload = function () { try { mergeAll(JSON.parse(rd.result)); indexCustom(); changed(); toast("Gjenopprettet"); go("home"); } catch (e) { toast("Filen kunne ikke leses. Velg en sikkerhetskopi fra Bosnisk."); } }; rd.readAsText(f); };
 }
 function vHomescreen() {
+  if (OFFLINE) {
+    view.innerHTML = '<button class="linkbtn" id="back">← Mer</button><h1>Installer appen</h1><div class="panel"><p>I Chrome på Android:</p><ol style="margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px"><li>Trykk på de tre prikkene øverst til høyre.</li><li>Velg <b>Installer app</b> (eller <b>Legg til på startsiden</b>).</li><li>Trykk <b>Installer</b>.</li></ol><p class="small muted">Appen åpnes da i eget vindu og virker uten nett. Når det kommer en ny versjon, lastes den ned automatisk neste gang du er på nett.</p></div>';
+    $("back").onclick = function () { go("more"); }; return;
+  }
   view.innerHTML = '<button class="linkbtn" id="back">← Mer</button><h1>Legg appen på hjemskjermen</h1><div class="panel"><p>I Chrome på Android:</p><ol style="margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px"><li>Åpne lenken til appen i Chrome.</li><li>Trykk på de tre prikkene øverst til høyre.</li><li>Velg <b>Legg til på startsiden</b>.</li><li>Gi snarveien navnet <b>Bosnisk</b> og trykk <b>Legg til</b>.</li></ol><p class="small muted">Du må være logget inn på claude.ai i Chrome. Chrome husker innloggingen.</p></div>';
   $("back").onclick = function () { go("more"); };
 }
@@ -1504,6 +1510,7 @@ Promise.all([fetch("words.json").then(function (r) { return r.json(); }), fetch(
   LES.names.forEach(function (n) { NAMES[n.b] = n; }); LES.exceptions.forEach(function (e) { UXBY[e.id] = e; });
   buildIndex();
   render(); startSync();
+  if (OFFLINE && navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
 }).catch(function (e) { view.innerHTML = '<div class="panel"><p>Ordlisten kunne ikke lastes. Sjekk nettforbindelsen og last inn siden på nytt.</p></div>'; if (window.console) console.error(e); });
 })();
 </script>

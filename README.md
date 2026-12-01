@@ -21,12 +21,27 @@ En mobilapp for å lære bosnisk (ijekavisk standard), med forklaringer på nors
 | `tools/convert.py` | Lager `words.json` fra `data-src/words.src` |
 | `tools/tag.py` | Merker småord og unntak i ordlisten |
 | `tools/assemble.py` | Setter sammen `index.html` fra kildekoden |
+| `tools/build_offline.py` | Bygger offline-versjonen i `docs/` |
+| `docs/` | Offline-versjonen (installerbar nettapp) |
 
-## Kjøre appen
+## To versjoner
 
-Appen er i dag laget for å kjøre som en Claude-artifact. Der får den synkronisering til Claude-kontoen og Claude-funksjonene (retting og forklaringer).
+**Claude-versjonen** (`index.html` i roten) kjører som en Claude-artifact. Den synkroniserer fremgangen til Claude-kontoen og har Claude-funksjonene (retting og forklaringer).
 
-Den kan også åpnes fra en vanlig webserver, for eksempel GitHub Pages. Da lagres fremgangen bare i nettleseren, og Claude-funksjonene er skjult. En egen offline-versjon (installerbar app) kommer senere.
+**Offline-versjonen** (`docs/`) er en installerbar nettapp. Den virker uten nett og uten innlogging, men fremgangen lagres bare på enheten, og Claude-funksjonene er skjult. Fremgang flyttes mellom versjonene med en sikkerhetskopi (Mer → Sikkerhetskopi).
+
+### Bygge
+
+Kjør fra roten av repoet etter endringer i `tools/script.js` eller `tools/extra.css`:
+
+```
+python3 tools/assemble.py        # lager index.html
+python3 tools/build_offline.py   # lager docs/ med service worker, manifest og ikoner
+```
+
+### Publisere offline-versjonen
+
+`docs/` kan publiseres med GitHub Pages (Settings → Pages → Deploy from a branch → `main` og `/docs`) eller en annen statisk vert som Netlify eller Cloudflare Pages. Åpne adressen i Chrome på telefonen og velg **Installer app**.
 
 ## Ingen hemmeligheter i repoet
 
