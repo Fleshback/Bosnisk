@@ -358,6 +358,7 @@ function pickNext(n, recent) {
 
 /* ---------- Ord-hjelpere ---------- */
 var ORDINALS = ["prvi", "drugi", "treći", "četvrti", "peti"];
+var FIRST10 = "jedan dva dvije tri četiri pet šest sedam osam devet deset".split(" ");
 var NUMORDER = "jedan dva dvije tri četiri pet šest sedam osam devet deset jedanaest dvanaest trinaest četrnaest petnaest šesnaest sedamnaest osamnaest devetnaest dvadeset trideset četrdeset pedeset šezdeset sedamdeset osamdeset devedeset sto dvjesto prvi drugi treći četvrti peti".split(" ");
 function isSmallNumber(w) { return (w.t === "t" && w.b !== "hiljada" && w.b !== "milion") || ORDINALS.indexOf(w.b) >= 0; }
 var TYPE = { n: "substantiv", v: "verb", a: "adjektiv", d: "adverb", p: "pronomen", r: "preposisjon", c: "konjunksjon", x: "uttrykk", q: "småord", t: "tall" };
@@ -910,6 +911,9 @@ function rate(g) {
   if (fc.gok === false) c.gm = (c.gm || 0) + 1;
   if (c.lapses >= S.settings.leech && !(c0 && c0.lapses >= S.settings.leech)) { c.le = 1; toast("Merket som vanskelig ord. Se «Vanskelige ord» under Mer."); }
   if (c.gm === 4 && fc.gok === false) toast("Du har bommet på kjønnet fire ganger. Ordet er lagt i «Vanskelige ord».");
+  // De første ti tallene settes på pause når kortet har sittet i 21 dager
+  var wNum = W(isNaN(+id.slice(0, -2)) ? id.slice(0, -2) : +id.slice(0, -2));
+  if (wNum && FIRST10.indexOf(wNum.b) >= 0 && c.st === 2 && c.iv >= 21) { c.su = 1; c.np = 1; toast("«" + wNum.b + "» sitter nå og er satt på pause."); }
   S.cards[id] = c;
   fc.recent = (fc.recent || []).concat([id]).slice(-3);
   var entry = [t, id, g, Math.round(fc.ms || 0), fc.gok == null ? -1 : fc.gok ? 1 : 0];
