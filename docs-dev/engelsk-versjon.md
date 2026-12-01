@@ -148,7 +148,7 @@ Brukeren sender et portrett. Lag ansiktet slik de andre ble laget:
 4. Sjekk med et skjermbilde rundt 14–20 sekunder etter at forsiden er åpnet,
    da gjesten er i bildet.
 
-**Ny avslutning (ønsket av brukeren):** I stedet for at gjesten går ut selv,
+**Avslutning med kroken (ferdig laget, `guest()` og `drawHook()` i `tools/fight.js`):** I stedet for at gjesten går ut selv,
 blir han «huket ut» med vaudeville-kroken fra 30- og 40-tallets tegnefilmer:
 
 1. Gjesten går inn og drikker av koppen som i dag (`guest()` i `tools/fight.js`).

@@ -69,13 +69,30 @@ function startFight(canvas) {
   }
   var HOLD = { lean: 0.02, hf: 0.05, kf: 0, hb: -0.05, kb: 0, sf: 0.40, ef: 1.85, sb: -0.10, eb: 0.15, head: 0 };
   var SIP = { lean: -0.05, hf: 0.05, kf: 0, hb: -0.05, kb: 0, sf: 1.30, ef: 1.90, sb: -0.10, eb: 0.15, head: -0.3 };
-  function guest(c, W) { // c: sekunder inn i besøket (0–8). Kommer inn fra høyre.
-    var spot = W * 0.84, G = { x: 0, y: 0, rot: 0, p: Object.assign({}, HOLD), facing: -1, scale: 0.88, cup: 1, cupTilt: 0, dizzy: 0 };
+  function guest(c, W) { // c: sekunder inn i besøket (0–7.5). Kommer inn fra høyre, huket ut til høyre.
+    var spot = W * 0.84, G = { x: 0, y: 0, rot: 0, p: Object.assign({}, HOLD), facing: -1, scale: 0.88, cup: 1, cupTilt: 0, dizzy: 0, hook: null, q: false, dust: 0 };
     function walk(ph) { G.p.hf = 0.4 * Math.sin(ph); G.p.hb = -0.4 * Math.sin(ph); G.p.kf = -0.3 * Math.max(0, -Math.sin(ph)); G.p.kb = -0.3 * Math.max(0, Math.sin(ph)); G.y = -Math.abs(Math.cos(ph)) * 2; }
-    if (c < 2.2) { G.x = W + 50 - (W + 50 - spot) * (c / 2.2); walk(c * 8); }
-    else if (c < 5.6) { G.x = spot; var s = Math.min(1, Math.max(0, (c - 2.4) / 0.6)) * (1 - Math.min(1, Math.max(0, (c - 4.8) / 0.6))); G.p = mix(G.p, SIP, s); G.cupTilt = 0.9 * s; }
-    else { G.facing = 1; G.x = spot + (W + 60 - spot) * ((c - 5.6) / 2.4); walk(c * 8); }
+    if (c < 2.2) { G.x = W + 50 - (W + 50 - spot) * (c / 2.2); walk(c * 8); return G; }
+    G.x = spot;
+    var s = Math.min(1, Math.max(0, (c - 2.4) / 0.6)) * (1 - Math.min(1, Math.max(0, (c - 4.8) / 0.6))); G.p = mix(G.p, SIP, s); G.cupTilt = 0.9 * s;
+    if (c >= 5.4) G.hook = { k: ease(seg(c, 5.4, 5.9)) };          // kroken kommer inn fra høyre kant
+    if (c >= 5.9 && c < 6.4) G.q = true;                            // «?» over hodet
+    if (c >= 6.3) {                                                 // rykket ut til høyre
+      var y = ease(seg(c, 6.3, 6.8));
+      G.x = spot + (W + 90 - spot) * y; G.y = -10 * Math.sin(Math.min(1, y * 1.4) * Math.PI);
+      G.p = mix(G.p, { lean: -0.65, hf: 1.0, kf: -0.2, hb: 0.6, kb: -0.3, sf: -0.4, ef: 0.9, sb: -0.9, eb: 0.6, head: -0.35 }, Math.min(1, y * 3));
+      G.dust = seg(c, 6.3, 7.3);
+    }
     return G;
+  }
+  function drawHook(neck, k, W) { // stokk med krok rundt halsen
+    var S = dpr, startX = (W + 30) * S, hx = startX + (neck.x - startX) * k, hy = neck.y + 2 * S, r = 7 * S;
+    ctx.save(); ctx.lineCap = "round";
+    ctx.strokeStyle = "#5C3A1E"; ctx.lineWidth = 4.5 * S;
+    ctx.beginPath(); ctx.moveTo(startX + 200 * S, hy - r); ctx.lineTo(hx, hy - r); ctx.arc(hx, hy, r, -Math.PI / 2, Math.PI / 2, true); ctx.stroke();
+    ctx.strokeStyle = "#C9963C"; ctx.lineWidth = 1.4 * S;
+    ctx.beginPath(); ctx.moveTo(startX + 200 * S, hy - r - 1 * S); ctx.lineTo(hx, hy - r - 1 * S); ctx.stroke();
+    ctx.restore();
   }
   function pt(o, a, len) { return { x: o.x + Math.sin(a) * len, y: o.y + Math.cos(a) * len }; }
   function limb(a, b, w0, w1, col, dark) { // tykk strek med avrundede ender og skygge på tvers
@@ -126,7 +143,7 @@ function startFight(canvas) {
     if (F.dizzy > 0.3) { ctx.fillStyle = "#F2C230"; for (var i = 0; i < 3; i++) { var an = performance.now() / 280 + i * 2.1; star(hc.x + Math.cos(an) * 24, hc.y - 22 + Math.sin(an) * 6, 4.5); } }
     var top = { x: hc.x, y: hc.y - 26 }, mt = ctx.getTransform();
     ctx.restore();
-    return { x: mt.a * top.x + mt.c * top.y + mt.e, y: mt.b * top.x + mt.d * top.y + mt.f };
+    return { x: mt.a * top.x + mt.c * top.y + mt.e, y: mt.b * top.x + mt.d * top.y + mt.f, nx: mt.a * nk.x + mt.c * nk.y + mt.e, ny: mt.b * nk.x + mt.d * nk.y + mt.f };
   }
   function bubble(x, y, text, side) { // side -1: boblen strekker seg mot venstre, 1: mot høyre
     ctx.font = (11 * dpr) + "px system-ui, sans-serif";
@@ -143,7 +160,13 @@ function startFight(canvas) {
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, canvas.width, canvas.height); ctx.globalAlpha = S.alpha;
     ctx.strokeStyle = C.line; ctx.lineWidth = 1.5 * dpr; ctx.beginPath(); ctx.moveTo(0, canvas.height - 14 * dpr); ctx.lineTo(canvas.width, canvas.height - 14 * dpr); ctx.stroke();
     var tc = reduce ? -1 : ((now - t0) / 1000) % 30;
-    if (tc >= 13 && tc < 21) { var G = guest(tc - 13, W); fighter(G, "c", G.facing); }
+    if (tc >= 13 && tc < 20.5) {
+      var G = guest(tc - 13, W);
+      if (G.dust > 0 && G.dust < 1) { ctx.save(); ctx.fillStyle = "rgba(170,160,150," + (0.55 * (1 - G.dust)) + ")"; for (var d = 0; d < 5; d++) { ctx.beginPath(); ctx.arc((W * 0.84 + (d - 2) * 9) * dpr, (canvas.height / dpr - 18 - (d % 2) * 6) * dpr, (5 + G.dust * 10 + d) * dpr, 0, 7); ctx.fill(); } ctx.restore(); }
+      var gp = fighter(G, "c", G.facing);
+      if (G.hook) drawHook({ x: gp.nx, y: gp.ny }, G.hook.k, W);
+      if (G.q) { ctx.save(); ctx.font = "900 " + (20 * dpr) + "px system-ui, sans-serif"; ctx.textAlign = "center"; ctx.lineWidth = 4 * dpr; ctx.strokeStyle = C.bg; ctx.fillStyle = C.fg; ctx.strokeText("?", gp.x, gp.y - 2 * dpr); ctx.fillText("?", gp.x, gp.y - 2 * dpr); ctx.restore(); }
+    }
     var pa = fighter(S.A, "a", 1), pb = fighter(S.B, "b", -1);
     if (S.A.say) bubble(pa.x, pa.y - 4 * dpr, S.A.say, -1); if (S.B.say) bubble(pb.x, pb.y - 4 * dpr, S.B.say, 1);
     S.fx.forEach(function (f) { var p = f.who === "a" ? pa : pb; ctx.save(); ctx.font = "900 " + (18 * dpr) + "px system-ui, sans-serif"; ctx.textAlign = "center"; ctx.lineWidth = 4 * dpr; ctx.strokeStyle = C.bg; ctx.fillStyle = "#E8A317"; ctx.translate(p.x, p.y + 48 * dpr); ctx.rotate(-0.15); ctx.strokeText(f.text, 0, 0); ctx.fillText(f.text, 0, 0); ctx.restore(); });
