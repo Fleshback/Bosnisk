@@ -1,6 +1,6 @@
 nav.bottom .in { grid-template-columns: repeat(5, 1fr); }
 nav.bottom button { font-size: .72rem; }
-mark.hl { background: var(--accent-soft); color: var(--fg); border-radius: 4px; padding: 0 3px; font-weight: 600; }
+mark.hl { background: none; color: inherit; font-weight: 700; padding: 0; }
 .ctx { font-family: var(--font-word); font-size: 1.55rem; line-height: 1.35; text-align: center; padding-block: 22px 4px; overflow-wrap: anywhere; }
 .gap { display: inline-block; min-width: 2.4em; border-bottom: 2px solid var(--accent); }
 .reveal { background: none; border: 1px dashed var(--line); color: var(--muted); border-radius: 8px; padding: 3px 10px; font: 500 .82rem var(--font-ui); cursor: pointer; }
