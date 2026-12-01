@@ -25,6 +25,9 @@ En mobilapp for å lære bosnisk (ijekavisk standard), med forklaringer på nors
 | `tools/build_offline.py` | Bygger offline-versjonen i `docs/` |
 | `docs/` | Offline-versjonen (installerbar nettapp) |
 | `assets/icon-source.png` | Kildebildet til app-ikonet |
+| `tools/tests/smoke.js` | Røyktest med Playwright: kjør `node tools/tests/smoke.js` etter bygg |
+| `CLAUDE.md` | Notater for Claude: beslutninger, arbeidsmåte og ting som ikke skal lages |
+| `docs-dev/` | Planer for videre arbeid |
 
 ## To versjoner
 
