@@ -17,6 +17,7 @@ for f in ("words.json", "lessons.json"):
 
 h = hashlib.sha256()
 h.update(page.encode("utf8"))
+h.update(open(os.path.abspath(__file__), "rb").read())  # ikonendringer gir ny versjon
 for f in ("words.json", "lessons.json"):
     h.update(open(os.path.join(DOCS, f), "rb").read())
 version = h.hexdigest()[:10]
@@ -123,31 +124,42 @@ self.addEventListener("fetch", (e) => {
 """ % version
 open(os.path.join(DOCS, "sw.js"), "w", encoding="utf8").write(sw)
 
-# Ikoner
-from PIL import Image, ImageDraw, ImageFont
+# Ikoner: en burek (snurret paibakst) som ser ut som en bæsj
+from PIL import Image, ImageDraw
+
+TEAL = (22, 105, 96, 255)
 
 def icon(size, maskable=False):
-    img = Image.new("RGBA", (size, size), (22, 105, 96, 255))
+    S = 1024  # tegn stort og skaler ned for jevne kanter
+    img = Image.new("RGBA", (S, S), TEAL if maskable else (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     if not maskable:
-        img = Image.new("RGBA", (size, size), (0, 0, 0, 0))
-        d = ImageDraw.Draw(img)
-        d.rounded_rectangle([0, 0, size - 1, size - 1], radius=int(size * 0.22), fill=(22, 105, 96, 255))
-    font = None
-    for cand in ("/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf", "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf"):
-        if os.path.exists(cand):
-            font = ImageFont.truetype(cand, int(size * (0.40 if maskable else 0.48)))
-            break
-    if font is None:
-        font = ImageFont.load_default()
-    text = "Bs"
-    box = d.textbbox((0, 0), text, font=font)
-    w, h = box[2] - box[0], box[3] - box[1]
-    d.text(((size - w) / 2 - box[0], (size - h) / 2 - box[1] - size * 0.02), text, font=font, fill=(252, 251, 248, 255))
-    # liten strek under, som brua i Mostar
-    y = size * 0.70 if not maskable else size * 0.66
-    d.arc([size * 0.30, y - size * 0.06, size * 0.70, y + size * 0.10], start=200, end=340, fill=(205, 228, 221, 255), width=max(2, size // 40))
-    return img
+        d.rounded_rectangle([0, 0, S - 1, S - 1], radius=int(S * 0.22), fill=TEAL)
+    k = 0.78 if maskable else 0.92          # maskerbare ikoner må holde seg innenfor midten
+    o = S * (1 - k) / 2
+    def X(v): return o + v * S * k
+    def box(x0, y0, x1, y1): return [X(x0), X(y0), X(x1), X(y1)]
+    # tallerken
+    d.ellipse(box(0.10, 0.74, 0.90, 0.90), fill=(236, 233, 224, 255))
+    d.ellipse(box(0.16, 0.76, 0.84, 0.87), fill=(214, 209, 196, 255))
+    dark, mid, light, flake = (122, 74, 26, 255), (184, 120, 44, 255), (226, 170, 82, 255), (150, 92, 30, 255)
+    tiers = [(0.18, 0.56, 0.82, 0.80), (0.26, 0.42, 0.74, 0.62), (0.34, 0.30, 0.66, 0.47)]
+    for (x0, y0, x1, y1) in tiers:
+        d.ellipse(box(x0, y0 + 0.025, x1, y1 + 0.025), fill=dark)   # skygge
+        d.ellipse(box(x0, y0, x1, y1), fill=mid)
+        d.ellipse(box(x0 + 0.05, y0 + 0.02, x1 - 0.12, y1 - 0.09), fill=light)  # glans
+        w = (x1 - x0)
+        for i in range(3):  # flak i deigen
+            yy = y0 + (y1 - y0) * (0.45 + i * 0.15)
+            d.arc(box(x0 + w * 0.08, yy - 0.05, x1 - w * 0.08, yy + 0.05), start=20, end=160, fill=flake, width=int(S * 0.008))
+    # krøllete tupp på toppen
+    d.ellipse(box(0.40, 0.215, 0.62, 0.355), fill=dark)
+    d.ellipse(box(0.40, 0.19, 0.62, 0.33), fill=mid)
+    d.ellipse(box(0.43, 0.20, 0.54, 0.27), fill=light)
+    d.polygon([(X(0.43), X(0.25)), (X(0.60), X(0.25)), (X(0.55), X(0.13))], fill=mid)
+    d.arc(box(0.47, 0.07, 0.61, 0.19), start=150, end=330, fill=mid, width=int(S * 0.045))
+    d.ellipse(box(0.465, 0.115, 0.505, 0.155), fill=mid)
+    return img.resize((size, size), Image.LANCZOS)
 
 icon(192).save(os.path.join(DOCS, "icon-192.png"))
 icon(512).save(os.path.join(DOCS, "icon-512.png"))
