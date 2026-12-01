@@ -1,0 +1,514 @@
+da ; ja; at; som ; q ; nt=Brukes også i «da li» (spørsmål) og «da + presens» (å + verb): Želim da idem. ; ex=Da, razumijem.|Ja, jeg forstår. ; lk=0 ; cx=Da, idem.|Ja, jeg går.
+biti ; å være ; v ; nt=Presens (trykklett): sam, si, je, smo, ste, su. Trykksterk: jesam, jesi, jest(e)… Nektet: nisam, nisi, nije, nismo, niste, nisu. Fortid: bio/bila sam. ; ex=Ja sam umoran.|Jeg er trøtt.
+ne ; nei; ikke ; q ; ex=Ne znam.|Jeg vet ikke. ; lk=0 ; cx=Ne razumijem.|Jeg forstår ikke.
+se ; seg (refleksiv) ; p ; nt=Står på plass nummer to i setningen, som de andre småordene. ; ex=Kako se zoveš?|Hva heter du? ; lk=0 ; cx=Kako se zoveš?|Hva heter du?
+i ; og; også ; c ; ex=Ja i ti.|Jeg og du. ; lk=0 ; cx=Aida i Irma su ovdje.|Aida og Irma er her.
+u ; i ; r ; k=lokativ (hvor?) / akkusativ (hvorhen?) ; ex=U kući sam. Idem u grad.|Jeg er i huset. Jeg går til byen. ; lk=3 ; cx=Idem u grad.|Jeg går til byen.
+to ; det; den ; p ; ex=To je dobro.|Det er bra. ; lk=1
+na ; på ; r ; k=lokativ (hvor?) / akkusativ (hvorhen?) ; ex=Na poslu sam. Idem na posao.|Jeg er på jobb. Jeg drar på jobb. ; lk=3 ; cx=Na poslu sam.|Jeg er på jobb.
+ti ; du ; p ; nt=Bøyning: tebe/te (gen/akk), tebi/ti (dat), tobom (instr). ; ex=Ti si moj prijatelj.|Du er vennen min. ; lk=0
+ja ; jeg ; p ; nt=Bøyning: mene/me (gen/akk), meni/mi (dat), mnom (instr). Droppes ofte: Radim = Jeg jobber. ; ex=Ja sam Velizar.|Jeg er Velizar. ; lk=0
+za ; for; til ; r ; k=akkusativ ; ex=Ovo je za tebe.|Dette er til deg. ; lk=2 ; cx=Ovo je za tebe.|Dette er til deg.
+li ; spørrepartikkel ; q ; nt=Står etter første ord: Znaš li? / Da li znaš? (Vet du?) ; ex=Imaš li vremena?|Har du tid? ; lk=0 ; cx=Znaš li?|Vet du?
+šta ; hva ; p ; nt=Også «što» (mer kroatisk/litterært, og «hvorfor» i dagligtale). ; ex=Šta radiš?|Hva gjør du? ; lk=0 ; cx=Šta radiš?|Hva gjør du?
+ali ; men ; c ; ex=Volim te, ali moram ići.|Jeg elsker deg, men jeg må gå. ; lk=0
+sa ; med ; r ; k=instrumental ; nt=Også «s» foran de fleste ord: s prijateljem. ; ex=Idem sa sestrom.|Jeg går med søsteren min. ; lk=7 ; cx=Idem sa sestrom.|Jeg går med søsteren min.
+ovaj ; denne; dette ; p ; nt=ovaj (m), ova (ž), ovo (s). ; ex=Ovaj grad je lijep.|Denne byen er fin. ; lk=1 ; cx=Ovaj grad je lijep.|Denne byen er fin.
+samo ; bare ; d ; ex=Samo malo.|Bare litt.
+od ; fra; av ; r ; k=genitiv ; ex=Pismo od mame.|Et brev fra mamma. ; lk=6
+a ; og; men (kontrast) ; c ; ex=Ja sam ovdje, a ti si tamo.|Jeg er her, og du er der. ; lk=0
+on ; han ; p ; nt=Bøyning: njega/ga (gen/akk), njemu/mu (dat), njim (instr). ; ex=On je moj brat.|Han er broren min. ; lk=0
+kako ; hvordan ; d ; ex=Kako si?|Hvordan har du det?
+o ; om ; r ; k=lokativ ; ex=Govorimo o tebi.|Vi snakker om deg. ; lk=3 ; cx=Govorimo o tebi.|Vi snakker om deg.
+dobro ; bra; godt ; d ; ex=Dobro sam, hvala.|Jeg har det bra, takk.
+ako ; hvis ; c ; ex=Ako hoćeš, idemo.|Hvis du vil, drar vi. ; lk=3
+sve ; alt ; p ; ex=Sve je u redu.|Alt er i orden. ; lk=2 ; cx=Sve je u redu.|Alt er i orden.
+kao ; som; liksom ; c ; ex=Ti si kao brat.|Du er som en bror. ; lk=3
+tako ; slik; så ; d ; ex=Nije tako.|Det er ikke slik.
+znati ; å vite; å kunne ; v ; nt=Presens: znam, znaš, zna, znamo, znate, znaju. Bare imperfektiv. ; ex=Ne znam gdje je.|Jeg vet ikke hvor han er.
+moći ; å kunne ; v ; nt=Presens: mogu, možeš, može, možemo, možete, mogu. Fortid: mogao/mogla. ; ex=Mogu li ući?|Kan jeg komme inn? ; ux=pres-irr,past-irr
+pa ; så; og så ; c ; ex=Pa šta?|Så hva? ; lk=3
+u redu ; i orden; greit ; x ; ex=Je li sve u redu?|Er alt i orden?
+koji ; hvilken; som ; p ; nt=koji (m), koja (ž), koje (s). ; ex=Koji je ovo grad?|Hvilken by er dette? ; lk=1 ; cx=Koji grad?|Hvilken by?
+još ; fortsatt; enda; mer ; d ; ex=Još malo.|Litt til.
+nešto ; noe ; p ; ex=Imam nešto za tebe.|Jeg har noe til deg. ; lk=2
+vi ; dere; De (høflig) ; p ; nt=Bøyning: vas (gen/akk), vam (dat), vama. ; ex=Odakle ste vi?|Hvor er dere fra? ; lk=0
+kad ; når ; d ; nt=Også «kada». ; ex=Kad dolaziš?|Når kommer du?
+hvala ; takk ; x ; ex=Hvala lijepa!|Tusen takk!
+iz ; fra; ut av ; r ; k=genitiv ; ex=Ja sam iz Norveške.|Jeg er fra Norge. ; lk=6
+misliti ; å tenke; å mene ; v ; ex=Mislim da je tako.|Jeg tror det er slik.
+imati ; å ha ; v ; nt=Nektet: nemam, nemaš, nema… «Nema» betyr også «det finnes ikke» (+genitiv). ; ex=Imam brata i sestru.|Jeg har en bror og en søster.
+ovdje ; her ; d ; ek=ovde ; ex=Ovdje živim.|Her bor jeg.
+ili ; eller ; c ; ex=Kafa ili čaj?|Kaffe eller te? ; lk=0
+sada ; nå ; d ; nt=Også «sad». ; ex=Moram ići sada.|Jeg må gå nå.
+onda ; da; så ; d ; ex=Onda idemo.|Da drar vi.
+moj ; min ; p ; nt=moj (m), moja (ž), moje (s). ; ex=Ovo je moja kuća.|Dette er huset mitt. ; lk=1 ; cx=Moj brat je ovdje.|Broren min er her.
+do ; til; inntil ; r ; k=genitiv ; ex=Vidimo se do sutra.|Vi ses i morgen. ; lk=6
+možda ; kanskje ; d ; ex=Možda sutra.|Kanskje i morgen.
+više ; mer; flere ; d ; ex=Ne mogu više.|Jeg klarer ikke mer.
+zar ; virkelig? (forundret spørsmål) ; q ; ex=Zar ne?|Ikke sant? ; lk=4
+reći ; å si ; v ; asp=pf; ipf: govoriti ; nt=Presens: kažem, kažeš, kaže… Fortid: rekao/rekla. ; ex=Šta si rekao?|Hva sa du? ; ux=pres-irr,past-irr
+ona ; hun ; p ; nt=Bøyning: nje/je (gen/akk), njoj/joj (dat), njom (instr). ; ex=Ona je moja sestra.|Hun er søsteren min. ; lk=0
+mi ; vi ; p ; nt=Bøyning: nas (gen/akk), nama/nam (dat). Merk: «mi» er også trykklett dativ av «ja»: Daj mi (Gi meg). ; ex=Mi smo prijatelji.|Vi er venner. ; lk=0
+nema ; det finnes ikke; det er ingen ; x ; k=genitiv ; ex=Nema vode.|Det er ikke noe vann. ; lk=6 ; cx=Nema vode.|Det er ikke noe vann.
+malo ; litt ; d ; ex=Govorim malo bosanski.|Jeg snakker litt bosnisk.
+trebati ; å trenge; burde ; v ; nt=Ofte upersonlig: Treba mi pomoć (Jeg trenger hjelp). ; ex=Šta ti treba?|Hva trenger du?
+molim ; vær så snill; vær så god; hæ? ; x ; ex=Kafu, molim.|Kaffe, takk.
+ništa ; ingenting ; p ; nt=Dobbel nekting: Ne znam ništa (Jeg vet ingenting). ; ex=Nije ništa.|Det er ingenting. ; lk=2
+hajde ; kom igjen; la oss ; x ; nt=Også «ajde», «hajdemo». ; ex=Hajde, idemo!|Kom igjen, vi går!
+hej ; hei ; x ; ex=Hej, kako si?|Hei, hvordan går det?
+tamo ; der ; d ; ex=Ko je tamo?|Hvem er der?
+ni ; heller ikke; ikke en gang ; q ; ex=Ni ja ne znam.|Jeg vet ikke heller. ; lk=4
+gdje ; hvor ; d ; ek=gde ; ex=Gdje si?|Hvor er du?
+ko ; hvem ; p ; nt=Kroatisk: tko. Bøyning: koga, kome, kim. ; ex=Ko je to?|Hvem er det? ; lk=0 ; cx=Ko je to?|Hvem er det?
+tu ; her; der ; d ; ex=Tu sam.|Jeg er her.
+zbog ; på grunn av ; r ; k=genitiv ; ex=Zbog tebe.|På grunn av deg. ; lk=6
+željeti ; å ønske ; v ; ek=želeti ; nt=Presens: želim, želiš, želi… Fortid: želio/željela. ; ex=Želim kafu.|Jeg vil ha kaffe. ; ux=ijek
+jer ; fordi ; c ; ex=Umoran sam jer sam radio.|Jeg er trøtt fordi jeg har jobbet. ; lk=3
+čovjek ; menneske; mann ; n:m ; pl=ljudi (uregelmessig) ; an ; ek=čovek ; ex=On je dobar čovjek.|Han er et godt menneske. ; ux=pl-irr
+svi ; alle ; p ; nt=svi (m), sve (ž), sva (s). ; ex=Svi su ovdje.|Alle er her. ; lk=2 ; cx=Svi su ovdje.|Alle er her.
+stvarno ; virkelig ; d ; ex=Stvarno?|Virkelig?
+po ; etter; rundt i; per ; r ; k=lokativ (også akkusativ: «hente») ; ex=Šetam po gradu.|Jeg rusler rundt i byen. ; lk=3 ; cx=Šetam po gradu.|Jeg rusler rundt i byen.
+morati ; å måtte ; v ; ex=Moram raditi.|Jeg må jobbe.
+zato ; derfor ; d ; nt=«Zato što» = fordi. ; ex=Zato sam ovdje.|Derfor er jeg her.
+koliko ; hvor mye; hvor mange ; d ; ex=Koliko košta?|Hvor mye koster det?
+jedan ; en; ett ; t ; nt=jedan (m), jedna (ž), jedno (s). ; ex=Jedan dan.|En dag.
+ići ; å gå; å dra ; v ; nt=Presens: idem, ideš, ide, idemo, idete, idu. Fortid: išao/išla. ; ex=Idem kući.|Jeg går hjem. ; ux=pres-irr,past-irr,fut-ci
+stvar ; ting ; n:z ; cat=th ; nd=tingen ; nt=Hunkjønn selv om ordet ender på konsonant. ; ex=To je dobra stvar.|Det er en god ting. ; ux=z-kons
+baš ; akkurat; virkelig ; d ; ex=Baš lijepo!|Så fint!
+nego ; enn; men (heller) ; c ; ex=Bolje nego juče.|Bedre enn i går. ; lk=4
+dok ; mens ; c ; ex=Čekaj dok ne dođem.|Vent til jeg kommer. ; lk=4
+bez ; uten ; r ; k=genitiv ; ex=Kafa bez šećera.|Kaffe uten sukker. ; lk=6
+oni ; de ; p ; nt=oni (m/blandet), one (ž), ona (s). Bøyning: njih/ih, njima/im. ; ex=Oni su iz Tuzle.|De er fra Tuzla. ; lk=0
+već ; allerede ; d ; ex=Već je kasno.|Det er allerede sent.
+naravno ; selvfølgelig ; d ; ex=Naravno da hoću.|Selvfølgelig vil jeg.
+sto ; hundre ; t ; ex=Sto maraka.|Hundre mark.
+gospodin ; herre; herr ; n:m ; pl=gospoda ; an ; nt=Vokativ: gospodine! ; ex=Dobar dan, gospodine.|God dag, min herre.
+tvoj ; din ; p ; nt=tvoj (m), tvoja (ž), tvoje (s). ; ex=Je li ovo tvoj telefon?|Er dette telefonen din? ; lk=1
+taj ; den; det (der) ; p ; nt=taj (m), ta (ž), to (s). ; ex=Taj čovjek je moj otac.|Den mannen er faren min. ; lk=1 ; cx=Taj čovjek je moj otac.|Den mannen er faren min.
+prije ; før ; d ; ek=pre ; k=genitiv (som preposisjon) ; ex=Prije ručka.|Før lunsj.
+posao ; jobb; arbeid ; n:m ; st=posl ; prep=na ; cat=pl ; nd=på jobb ; ndir=på jobb ; nt=Flyktig a: posao, posla, poslu. ; ex=Idem na posao.|Jeg drar på jobb. ; ux=flykt
+dan ; dag ; n:m ; pl=dani ; cat=ti ; ex=Dobar dan!|God dag!
+raditi ; å jobbe; å gjøre ; v ; asp=ipf; pf: uraditi ; ex=Šta radiš?|Hva gjør du?
+žao ; lei for det ; x ; nt=Žao mi je = Jeg er lei for det. ; ex=Žao mi je.|Jeg beklager.
+nikad ; aldri ; d ; nt=Også «nikada». Dobbel nekting: Nikad ne pijem. ; ex=Nikad nisam bio tamo.|Jeg har aldri vært der.
+kod ; hos; ved ; r ; k=genitiv ; ex=Kod kuće sam.|Jeg er hjemme. ; lk=6 ; cx=Ja sam kod Aide.|Jeg er hos Aida.
+zdravo ; hei; ha det ; x ; ex=Zdravo, Aida!|Hei, Aida!
+godina ; år ; n:z ; cat=ti ; nt=Imam trideset godina = Jeg er tretti år. ; ex=Sretna nova godina!|Godt nytt år!
+mama ; mamma ; n:z ; an ; ns ; cat=pe ; nd=mamma ; ex=Mama je kod kuće.|Mamma er hjemme.
+put ; vei; gang; reise ; n:m ; pl=putevi ; nt=Prvi put = første gang. ; ex=Sretan put!|God tur!
+bolje ; bedre ; d ; ex=Sad je bolje.|Nå er det bedre.
+neko ; noen ; p ; nt=Kroatisk: netko. Bøyning: nekoga, nekome. ; ex=Neko je tu.|Det er noen her. ; lk=4
+dati ; å gi ; v ; asp=pf; ipf: davati ; nt=Presens: dam, daš, da… Imperativ: daj! ; ex=Daj mi to.|Gi meg det.
+mnogo ; mye; mange ; d ; ex=Hvala mnogo.|Tusen takk.
+značiti ; å bety ; v ; ex=Šta to znači?|Hva betyr det?
+izgledati ; å se ut ; v ; ex=Izgledaš umorno.|Du ser trøtt ut.
+vidjeti ; å se ; v ; ek=videti ; asp=pf/ipf (vidjeti); ipf: gledati (se på) ; nt=Fortid: vidio/vidjela. ; ex=Vidimo se sutra.|Vi ses i morgen. ; ux=ijek
+bog ; gud ; n:m ; pl=bogovi ; an ; nt=Vokativ: Bože! ; ex=Bože moj!|Herregud!
+uvijek ; alltid ; d ; ek=uvek ; ex=Uvijek kasniš.|Du kommer alltid for sent.
+tata ; pappa ; n:m ; an ; ns ; cat=pe ; nd=pappa ; nt=Hankjønn, men bøyes som hunkjønnsord på -a. ; ex=Tata radi.|Pappa jobber. ; ux=m-a
+voljeti ; å elske; å like ; v ; ek=voleti ; nt=Presens: volim, voliš… Fortid: volio/voljela. ; ex=Volim te.|Jeg elsker deg. ; ux=ijek
+dobar ; god; snill ; a ; nt=dobar (m), dobra (ž), dobro (s). ; ex=Dobar dan!|God dag! ; ux=flykt
+svoj ; sin; egen ; p ; nt=Refleksivt eiendomsord for alle personer: Volim svoju kuću. ; ex=On voli svoju ženu.|Han elsker kona si. ; lk=1 ; cx=Volim svoj grad.|Jeg er glad i byen min.
+dva ; to ; t ; nt=dva (m/s), dvije (ž). Etter 2–4: genitiv entall: dva brata. ; ex=Dva piva, molim.|To øl, takk.
+vrijeme ; tid; vær ; n:s ; st=vremen ; ek=vreme ; nt=Gen: vremena. ; ex=Nemam vremena.|Jeg har ikke tid. ; ux=stem-s
+evo ; her er; se her ; x ; ex=Evo kafe.|Her er kaffen.
+danas ; i dag ; d ; ex=Danas radim.|I dag jobber jeg.
+život ; liv ; n:m ; ex=Takav je život.|Sånn er livet.
+kuća ; hus; hjem ; n:z ; cat=pl ; nd=i huset ; ndir=til huset ; nt=Kući = hjem (hvorhen), kod kuće = hjemme. ; ex=Moja kuća je velika.|Huset mitt er stort.
+puno ; mye ; d ; ex=Puno hvala.|Tusen takk.
+ime ; navn ; n:s ; st=imen ; pl=imena ; ex=Kako ti je ime?|Hva heter du? ; ux=stem-s
+tri ; tre ; t ; ex=Tri dana.|Tre dager.
+upravo ; akkurat (nå) ; d ; ex=Upravo sam došao.|Jeg kom akkurat.
+toliko ; så mye; så mange ; d ; ex=Toliko o tome.|Nok om det.
+neki ; noen; en eller annen ; p ; ex=Neki ljudi.|Noen folk. ; lk=2
+oko ; rundt; omkring ; r ; k=genitiv ; ex=Oko pet sati.|Rundt klokka fem. ; lk=6
+opet ; igjen ; d ; ex=Opet ti!|Du igjen!
+sranje ; dritt ; n:s ; nt=Vulgært. ; ex=Kakvo sranje!|For noe dritt!
+jednom ; en gang ; d ; ex=Bio sam tamo jednom.|Jeg har vært der én gang.
+čak ; til og med ; d ; ex=Čak i ja.|Til og med jeg.
+sigurno ; sikkert ; d ; ex=Sigurno je kod kuće.|Han er sikkert hjemme.
+žena ; kvinne; kone ; n:z ; an ; cat=pe ; nd=kvinnen ; ex=Ovo je moja žena.|Dette er kona mi.
+postojati ; å eksistere; å finnes ; v ; ex=Postoji problem.|Det finnes et problem.
+novac ; penger ; n:m ; st=novc ; nt=Entall! Gen: novca. Dagligtale: pare. ; ex=Nemam novca.|Jeg har ikke penger. ; ux=flykt
+jako ; veldig; sterkt ; d ; ex=Jako je hladno.|Det er veldig kaldt.
+otac ; far ; n:m ; st=oc ; an ; pl=očevi ; cat=pe ; nd=faren ; nt=Flyktig a: otac, oca, ocu. ; ex=Moj otac je doktor.|Faren min er lege. ; ux=flykt
+prvi ; første ; a ; ex=Prvi put.|Første gang.
+dovoljno ; nok ; d ; ex=Dosta je, dovoljno je.|Det er nok.
+veoma ; veldig ; d ; ex=Veoma dobro.|Veldig bra.
+ovamo ; hit ; d ; ex=Dođi ovamo!|Kom hit!
+drugi ; andre; annen ; a ; ex=Drugi put.|En annen gang.
+prema ; mot; ifølge ; r ; k=dativ ; ex=Idem prema kući.|Jeg går mot huset. ; lk=8
+dalje ; videre; lenger ; d ; ex=Idemo dalje.|Vi går videre.
+sutra ; i morgen ; d ; ex=Vidimo se sutra.|Vi ses i morgen.
+problem ; problem ; n:m ; ex=Nema problema.|Ikke noe problem.
+pomoći ; å hjelpe ; v ; asp=pf; ipf: pomagati ; nt=Presens: pomognem, pomogneš… + dativ: Pomozi mi! ; ex=Možeš li mi pomoći?|Kan du hjelpe meg?
+vrlo ; veldig ; d ; ex=Vrlo lijepo.|Veldig fint.
+nakon ; etter ; r ; k=genitiv ; ex=Nakon posla.|Etter jobb. ; lk=6
+zajedno ; sammen ; d ; ex=Idemo zajedno.|Vi går sammen.
+niko ; ingen ; p ; nt=Kroatisk: nitko. Dobbel nekting: Niko ne zna. ; ex=Niko nije došao.|Ingen kom. ; lk=4
+duša ; sjel; kjære ; n:z ; nt=Dušo! = Kjære! (vokativ) ; ex=Hvala, dušo.|Takk, kjære.
+sebe ; seg selv ; p ; ex=Misli na sebe.|Han tenker på seg selv. ; lk=2
+čekati ; å vente ; v ; asp=ipf; pf: sačekati ; ex=Čekam te.|Jeg venter på deg.
+slušati ; å lytte; å høre på ; v ; asp=ipf; pf: poslušati ; ex=Slušaj me!|Hør på meg!
+dosta ; nok; ganske mye ; d ; ex=Dosta je!|Nå er det nok!
+odavde ; herfra ; d ; ex=Idemo odavde.|La oss komme oss vekk herfra.
+drago ; kjært; hyggelig ; x ; nt=Drago mi je = Hyggelig å treffe deg. ; ex=Drago mi je.|Hyggelig å hilse på deg.
+vrata ; dør ; n:s ; pt ; nt=Finnes bare i flertall (intetkjønn): vrata su otvorena. ; ex=Zatvori vrata.|Lukk døra. ; ux=pt
+pogledati ; å se på; å ta en titt ; v ; asp=pf; ipf: gledati ; ex=Pogledaj ovo!|Se på dette!
+nekoliko ; noen få ; d ; k=genitiv flertall ; ex=Nekoliko dana.|Noen dager.
+siguran ; sikker ; a ; nt=siguran (m), sigurna (ž), sigurno (s). ; ex=Jesi li siguran?|Er du sikker? ; ux=flykt
+doći ; å komme ; v ; asp=pf; ipf: dolaziti ; nt=Presens: dođem, dođeš… Fortid: došao/došla. ; ex=Dođi ovamo!|Kom hit! ; ux=past-irr,fut-ci
+brzo ; fort ; d ; ex=Dođi brzo!|Kom fort!
+način ; måte ; n:m ; ex=Na ovaj način.|På denne måten.
+pod ; under ; r ; k=instrumental (hvor?) / akkusativ (hvorhen?) ; ex=Pod stolom.|Under bordet. ; lk=7 ; cx=Ključ je pod krevetom.|Nøkkelen er under senga.
+zaista ; virkelig ; d ; ex=Zaista?|Virkelig?
+svaki ; hver ; p ; ex=Svaki dan.|Hver dag. ; lk=2
+uraditi ; å gjøre (ferdig) ; v ; asp=pf; ipf: raditi ; ex=Šta si uradio?|Hva har du gjort?
+gore ; oppe; opp ; d ; ex=On je gore.|Han er oppe.
+unutra ; inne; inn ; d ; ex=Uđi unutra.|Kom inn.
+izviniti ; å unnskylde ; v ; asp=pf; ipf: izvinjavati ; nt=Izvini! / Izvinite! = Unnskyld! ; ex=Izvini, kasnim.|Unnskyld, jeg er sen.
+dugo ; lenge ; d ; ex=Dugo te nisam vidio.|Jeg har ikke sett deg på lenge.
+desiti se ; å skje ; v ; asp=pf; ipf: dešavati se ; ex=Šta se desilo?|Hva har skjedd?
+ponovo ; igjen; på nytt ; d ; ex=Reci ponovo.|Si det igjen.
+mali ; liten ; a ; nt=mali (m), mala (ž), malo (s). ; ex=Mali grad.|En liten by.
+minuta ; minutt ; n:z ; nt=Også «minut» (m). ; ex=Samo minutu.|Bare et minutt.
+protiv ; mot ; r ; k=genitiv ; ex=Ja sam protiv.|Jeg er imot. ; lk=6
+pravo ; rett; rett fram ; d ; ex=Idi pravo.|Gå rett fram.
+isto ; det samme ; d ; ex=Isto kao juče.|Det samme som i går.
+previše ; for mye ; d ; ex=Previše piješ.|Du drikker for mye.
+naš ; vår ; p ; nt=naš (m), naša (ž), naše (s). ; ex=Naša kuća.|Huset vårt. ; lk=1 ; cx=Naš grad je lijep.|Byen vår er fin.
+ovako ; slik; på denne måten ; d ; ex=Radi ovako.|Gjør det slik.
+dogoditi se ; å skje ; v ; asp=pf; ipf: događati se ; ex=Šta se dogodilo?|Hva skjedde?
+noć ; natt ; n:z ; cat=ti ; nt=Hunkjønn selv om ordet ender på konsonant. ; ex=Laku noć!|God natt! ; ux=z-kons
+loše ; dårlig ; d ; ex=Osjećam se loše.|Jeg føler meg dårlig.
+pustiti ; å slippe; å la ; v ; asp=pf; ipf: puštati ; ex=Pusti me!|Slipp meg!
+preko ; over; via ; r ; k=genitiv ; ex=Preko mosta.|Over brua. ; lk=6
+osim ; unntatt ; r ; k=genitiv ; ex=Svi osim mene.|Alle unntatt meg. ; lk=6
+vaš ; deres; Deres ; p ; nt=vaš (m), vaša (ž), vaše (s). ; ex=Vaša kafa.|Kaffen deres. ; lk=1 ; cx=Vaš auto je ovdje.|Bilen deres står her.
+ubiti ; å drepe ; v ; asp=pf; ipf: ubijati ; ex=Ubit ću te!|Jeg dreper deg!
+mjesto ; sted; plass ; n:s ; ek=mesto ; ex=Lijepo mjesto.|Et fint sted.
+kasnije ; senere ; d ; ex=Vidimo se kasnije.|Vi ses senere.
+majka ; mor ; n:z ; an ; cat=pe ; nd=moren ; nt=Dat/lok: majci. ; ex=Moja majka je iz Mostara.|Moren min er fra Mostar. ; ux=sib
+nadati se ; å håpe ; v ; ex=Nadam se da.|Jeg håper det.
+naći ; å finne ; v ; asp=pf; ipf: nalaziti ; nt=Presens: nađem… Fortid: našao/našla. ; ex=Našao sam ključ.|Jeg fant nøkkelen. ; ux=past-irr
+večeras ; i kveld ; d ; ex=Šta radiš večeras?|Hva gjør du i kveld?
+momak ; gutt; kjæreste (gutt) ; n:m ; st=momk ; an ; pl=momci ; cat=pe ; nd=gutten ; ex=Ona ima momka.|Hun har kjæreste. ; ux=flykt
+dakle ; altså ; c ; ex=Dakle, idemo.|Altså, vi drar. ; lk=5
+pravi ; ekte; riktig ; a ; ex=Pravi prijatelj.|En ekte venn.
+auto ; bil ; n:m ; cat=pl ; nd=i bilen ; ndir=inn i bilen ; nt=Hankjønn selv om det ender på -o. ; ex=Auto je nov.|Bilen er ny. ; ux=m-o
+vratiti ; å gi tilbake; å returnere ; v ; asp=pf; ipf: vraćati ; nt=Vratiti se = å komme tilbake. ; ex=Vratit ću se.|Jeg kommer tilbake.
+broj ; nummer; tall ; n:m ; ex=Koji je tvoj broj?|Hva er nummeret ditt? ; ux=em
+čuti ; å høre ; v ; asp=pf/ipf ; nt=Presens: čujem, čuješ… Fortid: čuo/čula. ; ex=Čuješ li me?|Hører du meg?
+istina ; sannhet ; n:z ; ex=To je istina.|Det er sant.
+zapravo ; egentlig ; d ; ex=Zapravo, ne znam.|Egentlig vet jeg ikke.
+zvati ; å kalle; å ringe ; v ; nt=Presens: zovem, zoveš… Zvati se = å hete: Zovem se Velizar. ; ex=Kako se zoveš?|Hva heter du?
+sviđati se ; å like ; v ; asp=ipf; pf: svidjeti se ; nt=Bygges som «behage»: Sviđa mi se = jeg liker det. ; ex=Sviđa mi se ovaj grad.|Jeg liker denne byen.
+veliki ; stor ; a ; nt=velik/veliki (m), velika (ž), veliko (s). ; ex=Veliki grad.|En stor by.
+pomoć ; hjelp ; n:z ; nt=Hunkjønn selv om ordet ender på konsonant. Upomoć! = Hjelp! ; ex=Treba mi pomoć.|Jeg trenger hjelp. ; ux=z-kons
+ruka ; hånd; arm ; n:z ; pl=ruke ; nt=Dat/lok: ruci. ; ex=Daj mi ruku.|Gi meg hånden. ; ux=sib
+tip ; type; fyr ; n:m ; an ; ex=Ko je taj tip?|Hvem er den fyren?
+stati ; å stoppe; å stille seg ; v ; asp=pf; ipf: stajati ; nt=Stani! = Stopp! ; ex=Stani!|Stopp!
+pet ; fem ; t ; k=genitiv flertall etter 5+ ; ex=Pet minuta.|Fem minutter.
+dobiti ; å få ; v ; asp=pf; ipf: dobivati / dobijati ; ex=Dobio sam pismo.|Jeg fikk et brev.
+uz ; langs; ved; med ; r ; k=akkusativ ; ex=Kafa uz cigaretu.|Kaffe med en sigarett. ; lk=2
+onaj ; den der ; p ; nt=onaj (m), ona (ž), ono (s). ; ex=Onaj čovjek.|Den mannen der. ; lk=1
+činiti ; å gjøre ; v ; asp=ipf; pf: učiniti ; nt=Čini mi se = det virker for meg. ; ex=Čini mi se da pada kiša.|Jeg tror det regner.
+mrtav ; død ; a ; nt=mrtav (m), mrtva (ž), mrtvo (s). ; ex=Mrtav sam umoran.|Jeg er dødstrøtt. ; ux=flykt
+veza ; forbindelse; forhold ; n:z ; nt=U vezi s = angående. ; ex=Nema veze.|Det gjør ingenting.
+oprostiti ; å tilgi ; v ; asp=pf; ipf: opraštati ; nt=Oprosti! = Unnskyld! ; ex=Oprosti mi.|Tilgi meg.
+prijatelj ; venn ; n:m ; an ; pl=prijatelji ; cat=pe ; nd=vennen ; nt=Instr: prijateljem (-em etter j). Hunkjønn: prijateljica. ; ex=On je moj prijatelj.|Han er vennen min. ; ux=em
+nov ; ny ; a ; nt=nov/novi (m), nova (ž), novo (s). ; ex=Nova kuća.|Et nytt hus.
+iza ; bak ; r ; k=genitiv ; ex=Iza kuće.|Bak huset. ; lk=6
+prestati ; å slutte ; v ; asp=pf; ipf: prestajati ; ex=Prestani!|Slutt!
+lijepo ; fint; pent ; d ; ek=lepo ; ex=Lijepo je ovdje.|Det er fint her.
+dolar ; dollar ; n:m ; ex=Deset dolara.|Ti dollar.
+otići ; å dra (bort) ; v ; asp=pf; ipf: odlaziti ; nt=Fortid: otišao/otišla. ; ex=Otišao je kući.|Han dro hjem. ; ux=past-irr,fut-ci
+jednostavno ; enkelt; rett og slett ; d ; ex=Jednostavno ne znam.|Jeg vet rett og slett ikke.
+sin ; sønn ; n:m ; an ; pl=sinovi ; cat=pe ; nd=sønnen ; ex=Moj sin ima pet godina.|Sønnen min er fem år.
+sam ; alene; selv ; a ; nt=sam (m), sama (ž), samo (s). Ikke forveksle med «sam» (jeg er). ; ex=Sam sam kod kuće.|Jeg er alene hjemme.
+poput ; som; lik ; r ; k=genitiv ; ex=Poput tebe.|Som deg. ; lk=6
+ipak ; likevel ; d ; ex=Ipak idem.|Jeg drar likevel.
+pitanje ; spørsmål ; n:s ; ex=Imam pitanje.|Jeg har et spørsmål.
+srce ; hjerte ; n:s ; ex=Moje srce.|Hjertet mitt.
+skoro ; nesten; snart ; d ; ex=Skoro sam gotov.|Jeg er nesten ferdig.
+nazad ; tilbake ; d ; ex=Dođi nazad!|Kom tilbake!
+priča ; historie; prat ; n:z ; ex=To je duga priča.|Det er en lang historie.
+halo ; hallo (i telefonen) ; x ; ex=Halo, ko je?|Hallo, hvem er det?
+gotovo ; nesten; ferdig ; d ; ex=Gotovo je.|Det er over.
+briga ; bekymring ; n:z ; nt=Nije me briga = Jeg bryr meg ikke. ; ex=Nije me briga.|Det bryr jeg meg ikke om.
+van ; ut; utenfor ; d ; ex=Idi van!|Gå ut!
+sat ; time; klokke ; n:m ; pl=sati ; cat=ti ; nt=Koliko je sati? = Hva er klokka? ; ex=Koliko je sati?|Hva er klokka?
+dio ; del ; n:m ; st=dijel ; ek=deo ; nt=Gen: dijela. ; ex=Dio mene.|En del av meg.
+barem ; i det minste ; d ; nt=Også «bar». ; ex=Barem pokušaj.|Prøv i det minste.
+razgovarati ; å snakke (sammen) ; v ; ex=Moramo razgovarati.|Vi må snakke sammen.
+sjajno ; strålende; flott ; d ; ex=Sjajno!|Flott!
+poslije ; etter; senere ; d ; ek=posle ; k=genitiv (som preposisjon) ; ex=Poslije posla.|Etter jobb.
+gledati ; å se på ; v ; asp=ipf; pf: pogledati ; ex=Gledam film.|Jeg ser på film.
+najbolje ; best ; d ; ex=Najbolje je da odeš.|Det er best at du drar.
+jutro ; morgen ; n:s ; cat=ti ; ex=Dobro jutro!|God morgen!
+spreman ; klar; forberedt ; a ; nt=spreman (m), spremna (ž), spremno (s). ; ex=Jesi li spreman?|Er du klar? ; ux=flykt
+jedini ; eneste ; a ; ex=Ti si jedini.|Du er den eneste.
+strana ; side ; n:z ; ex=S druge strane.|På den andre siden.
+dvije ; to (hunkjønn) ; t ; ex=Dvije kafe.|To kaffe.
+držati ; å holde ; v ; nt=Presens: držim, držiš… ; ex=Drži ovo.|Hold denne.
+brinuti ; å bekymre seg; å ta vare på ; v ; nt=Ne brini! = Ikke tenk på det! ; ex=Ne brini.|Ikke bekymre deg.
+uskoro ; snart ; d ; ex=Vidimo se uskoro.|Vi ses snart.
+tačno ; nøyaktig; riktig ; d ; nt=Kroatisk: točno. ; ex=Tačno tako.|Akkurat.
+dijete ; barn ; n:s ; st=djetet ; pl=djeca (hunkjønn entall i form!) ; an ; ek=dete (fl. deca) ; ex=Imam jedno dijete.|Jeg har ett barn. ; ux=stem-s,pl-irr
+potpuno ; helt ; d ; ex=Potpuno sam siguran.|Jeg er helt sikker.
+dolje ; nede; ned ; d ; ek=dole ; ex=Dođi dolje.|Kom ned.
+trenutak ; øyeblikk ; n:m ; st=trenutk ; ex=Samo trenutak.|Et øyeblikk. ; ux=flykt
+star ; gammel ; a ; nt=star (m), stara (ž), staro (s). ; ex=Stari grad.|Gamlebyen.
+važno ; viktig ; d ; ex=Nije važno.|Det er ikke viktig.
+pitati ; å spørre ; v ; asp=ipf; pf: upitati ; ex=Mogu li nešto pitati?|Kan jeg spørre om noe?
+ostati ; å bli (værende) ; v ; asp=pf; ipf: ostajati ; nt=Presens: ostanem… ; ex=Ostani ovdje.|Bli her.
+stalno ; hele tiden ; d ; ex=Stalno kasni.|Han er alltid sen.
+ozbiljno ; seriøst ; d ; ex=Ozbiljno?|Seriøst?
+ideja ; idé ; n:z ; ex=Dobra ideja!|God idé!
+vjerovati ; å tro ; v ; ek=verovati ; nt=Presens: vjerujem, vjeruješ… ; ex=Vjerujem ti.|Jeg tror på deg.
+tek ; først; bare ; d ; ex=Tek sam došao.|Jeg har nettopp kommet.
+ljubav ; kjærlighet ; n:z ; nt=Hunkjønn selv om ordet ender på konsonant. ; ex=Ljubav je slijepa.|Kjærlighet er blind. ; ux=z-kons
+ranije ; tidligere ; d ; ex=Dođi ranije.|Kom tidligere.
+grad ; by ; n:m ; pl=gradovi ; cat=pl ; nd=i byen ; ndir=til byen ; ex=Sarajevo je lijep grad.|Sarajevo er en fin by.
+glava ; hode ; n:z ; ex=Boli me glava.|Jeg har hodepine.
+ponekad ; noen ganger ; d ; ex=Ponekad pijem kafu.|Noen ganger drikker jeg kaffe.
+kakav ; hva slags; hvordan ; p ; nt=kakav (m), kakva (ž), kakvo (s). ; ex=Kakav je grad?|Hvordan er byen? ; lk=1
+odlično ; utmerket ; d ; ex=Odlično!|Kjempebra!
+pretpostavljati ; å anta ; v ; asp=ipf; pf: pretpostaviti ; ex=Pretpostavljam da da.|Jeg antar det.
+pola ; halv; halvparten ; d ; ex=Pola sata.|En halvtime.
+lako ; lett ; d ; ex=Nije lako.|Det er ikke lett.
+napraviti ; å lage ; v ; asp=pf; ipf: praviti ; ex=Napravio sam ručak.|Jeg har laget lunsj.
+između ; mellom ; r ; k=genitiv ; ex=Između nas.|Mellom oss. ; lk=6
+osoba ; person ; n:z ; an ; nt=Alltid hunkjønn, også om menn. ; ex=Dobra osoba.|En god person. ; ux=osoba
+paziti ; å passe på ; v ; nt=Pazi! = Pass på! ; ex=Pazi na sebe.|Pass på deg selv.
+jasno ; klart ; d ; ex=Jasno mi je.|Det er klart for meg.
+valjda ; vel; antagelig ; d ; ex=Valjda je tako.|Det er vel slik.
+pred ; foran ; r ; k=instrumental (hvor?) / akkusativ (hvorhen?) ; ex=Pred kućom.|Foran huset. ; lk=7 ; cx=Auto je pred kućom.|Bilen står foran huset.
+ikada ; noensinne ; d ; nt=Også «ikad». ; ex=Jesi li ikada bio u Mostaru?|Har du noen gang vært i Mostar?
+blizu ; nær ; d ; k=genitiv (som preposisjon) ; ex=Blizu kuće.|Nær huset.
+brat ; bror ; n:m ; an ; pl=braća (bøyes som hunkjønn entall) ; cat=pe ; nd=broren ; ex=Imam dva brata.|Jeg har to brødre. ; ux=pl-irr
+kraj ; slutt; nærhet ; n:m ; nt=Instr: krajem. Kraj kuće = ved huset. ; ex=Kraj filma.|Slutten på filmen. ; ux=em
+policija ; politi ; n:z ; ex=Zovi policiju!|Ring politiet!
+plan ; plan ; n:m ; ex=Imam plan.|Jeg har en plan.
+polako ; sakte; rolig ; d ; ex=Polako!|Rolig!
+drag ; kjær ; a ; nt=drag (m), draga (ž), drago (s). ; ex=Dragi prijatelju!|Kjære venn!
+slučaj ; tilfelle; sak ; n:m ; ex=U svakom slučaju.|I alle fall.
+lice ; ansikt ; n:s ; ex=Lijepo lice.|Et pent ansikt.
+pojam ; begrep; anelse ; n:m ; st=pojm ; nt=Nemam pojma = Jeg aner ikke. ; ex=Nemam pojma.|Jeg aner ikke. ; ux=flykt
+pored ; ved siden av ; r ; k=genitiv ; ex=Pored mene.|Ved siden av meg. ; lk=6
+živjeti ; å leve; å bo ; v ; ek=živeti ; nt=Presens: živim… Fortid: živio/živjela. ; ex=Živim u Oslu.|Jeg bor i Oslo. ; ux=ijek
+četiri ; fire ; t ; ex=Četiri godine.|Fire år.
+oko ; øye ; n:s ; pl=oči (hunkjønn flertall) ; ex=Plave oči.|Blå øyne. ; ux=pl-irr
+brod ; skip; båt ; n:m ; pl=brodovi ; ex=Brod je velik.|Skipet er stort.
+odakle ; hvor fra ; d ; ex=Odakle si?|Hvor er du fra?
+razumjeti ; å forstå ; v ; ek=razumeti ; nt=Presens: razumijem, razumiješ… Fortid: razumio/razumjela. ; ex=Ne razumijem.|Jeg forstår ikke. ; ux=ijek
+voditi ; å lede; å ta med ; v ; ex=Vodi me kući.|Ta meg med hjem.
+pričati ; å prate; å fortelle ; v ; asp=ipf; pf: ispričati ; ex=O čemu pričaš?|Hva snakker du om?
+soba ; rom ; n:z ; cat=pl ; nd=på rommet ; ndir=til rommet ; ex=Moja soba.|Rommet mitt.
+zvučati ; å høres ut ; v ; ex=Zvuči dobro.|Det høres bra ut.
+čudno ; rart ; d ; ex=To je čudno.|Det er rart.
+laku noć ; god natt ; x ; ex=Laku noć, mama.|God natt, mamma.
+manje ; mindre ; d ; ex=Više ili manje.|Mer eller mindre.
+prilično ; ganske ; d ; ex=Prilično dobro.|Ganske bra.
+uzeti ; å ta ; v ; asp=pf; ipf: uzimati ; nt=Presens: uzmem… Imperativ: uzmi! ; ex=Uzmi ovo.|Ta denne.
+oružje ; våpen ; n:s ; ex=Spusti oružje!|Legg ned våpenet!
+razlog ; grunn ; n:m ; ex=Nema razloga.|Det er ingen grunn.
+daleko ; langt (borte) ; d ; ex=Daleko je.|Det er langt unna.
+pištolj ; pistol ; n:m ; cat=th ; nd=pistolen ; ex=Ima pištolj!|Han har en pistol!
+smrt ; død ; n:z ; nt=Hunkjønn selv om ordet ender på konsonant. ; ex=Život i smrt.|Liv og død. ; ux=z-kons
+takođe ; også ; d ; nt=Kroatisk: također. ; ex=I ja takođe.|Jeg også.
+voda ; vann ; n:z ; cat=fd ; nd=vann ; ex=Čaša vode.|Et glass vann.
+šansa ; sjanse ; n:z ; ex=Nema šanse!|Ikke sjans!
+gospođa ; frue; fru ; n:z ; an ; nt=Vokativ: gospođo! ; ex=Dobar dan, gospođo.|God dag, frue.
+ispod ; under ; r ; k=genitiv ; ex=Ispod kreveta.|Under senga. ; lk=6
+telefon ; telefon ; n:m ; cat=th ; nd=telefonen ; ex=Gdje mi je telefon?|Hvor er telefonen min?
+izgubiti ; å miste; å tape ; v ; asp=pf; ipf: gubiti ; ex=Izgubio sam ključ.|Jeg har mistet nøkkelen.
+potrebno ; nødvendig ; d ; ex=Nije potrebno.|Det er ikke nødvendig.
+moguće ; mulig ; d ; ex=Moguće je.|Det er mulig.
+poruka ; beskjed; melding ; n:z ; cat=th ; nd=meldingen ; nt=Dat/lok: poruci. ; ex=Poslao sam ti poruku.|Jeg sendte deg en melding. ; ux=sib
+cijeli ; hel ; a ; ek=ceo / celi ; ex=Cijeli dan.|Hele dagen.
+šest ; seks ; t ; ex=Šest sati.|Seks timer.
+sinoć ; i går kveld ; d ; ex=Gdje si bio sinoć?|Hvor var du i går kveld?
+rat ; krig ; n:m ; pl=ratovi ; ex=Poslije rata.|Etter krigen.
+sastanak ; møte ; n:m ; st=sastank ; ex=Imam sastanak.|Jeg har et møte. ; ux=flykt
+ispred ; foran ; r ; k=genitiv ; ex=Ispred kuće.|Foran huset. ; lk=6
+umrijeti ; å dø ; v ; asp=pf; ipf: umirati ; ek=umreti ; nt=Fortid: umro/umrla. ; ex=Umro je prošle godine.|Han døde i fjor. ; ux=past-irr,ijek
+sestra ; søster ; n:z ; an ; cat=pe ; nd=søsteren ; ex=Moja sestra živi u Tuzli.|Søsteren min bor i Tuzla.
+svijet ; verden ; n:m ; ek=svet ; ex=Cijeli svijet.|Hele verden.
+zaboraviti ; å glemme ; v ; asp=pf; ipf: zaboravljati ; ex=Zaboravio sam.|Jeg har glemt det.
+mrziti ; å hate ; v ; ex=Mrzim ponedjeljak.|Jeg hater mandager.
+kola ; bil ; n:s ; pt ; nt=Bare flertall (intetkjønn). Også «auto». ; ex=Kola su ispred kuće.|Bilen står foran huset. ; ux=pt
+jedino ; bare; det eneste ; d ; ex=Jedino ti.|Bare du.
+igra ; spill; lek ; n:z ; ex=To je samo igra.|Det er bare et spill.
+uopšte ; i det hele tatt ; d ; nt=Kroatisk: uopće. ; ex=Uopšte ne znam.|Jeg vet ikke i det hele tatt.
+iako ; selv om ; c ; ex=Iako je kasno.|Selv om det er sent. ; lk=5
+djevojka ; jente; kjæreste (jente) ; n:z ; an ; ek=devojka ; cat=pe ; nd=jenta ; nt=Dat/lok: djevojci. ; ex=Ima djevojku.|Han har kjæreste. ; ux=sib
+krv ; blod ; n:z ; nt=Hunkjønn selv om ordet ender på konsonant. ; ex=Ima krvi.|Det er blod. ; ux=z-kons
+kapetan ; kaptein ; n:m ; an ; ex=Da, kapetane!|Ja, kaptein!
+zemlja ; jord; land ; n:z ; ex=Moja zemlja.|Landet mitt.
+tražiti ; å lete etter; å be om ; v ; ex=Šta tražiš?|Hva leter du etter?
+ostaviti ; å forlate; å la ligge ; v ; asp=pf; ipf: ostavljati ; ex=Ostavi me na miru.|La meg være i fred.
+isti ; samme ; a ; ex=Isti čovjek.|Den samme mannen.
+boljeti ; å gjøre vondt ; v ; ek=boleti ; nt=Boli me glava = jeg har vondt i hodet. ; ex=Boli me.|Det gjør vondt. ; ux=ijek
+deset ; ti ; t ; ex=Deset minuta.|Ti minutter.
+san ; søvn; drøm ; n:m ; st=sn ; nt=Flyktig a: san, sna. ; ex=Lijep san.|En fin drøm. ; ux=flykt
+bojati se ; å være redd ; v ; nt=Presens: bojim se… + genitiv. ; ex=Bojim se psa.|Jeg er redd for hunden.
+jebati ; å knulle ; v ; nt=Vulgært. Jebi ga! = Faen heller! ; ex=Jebi ga!|Faen også!
+jebeni ; jævla; forbanna ; a ; nt=Vulgært. ; ex=Jebeni auto!|Jævla bil!
+divno ; nydelig ; d ; ex=Divno je!|Det er nydelig!
+piće ; drikke; drink ; n:s ; cat=fd ; nd=en drink ; ex=Hoćeš li piće?|Vil du ha noe å drikke?
+otvoriti ; å åpne ; v ; asp=pf; ipf: otvarati ; ex=Otvori vrata!|Åpne døra!
+takav ; slik ; p ; nt=takav (m), takva (ž), takvo (s). ; ex=Takav je on.|Sånn er han. ; lk=1
+poziv ; samtale; invitasjon ; n:m ; ex=Hvala na pozivu.|Takk for invitasjonen.
+film ; film ; n:m ; cat=th ; nd=filmen ; ex=Dobar film.|En god film.
+osjećati ; å føle ; v ; ek=osećati ; ex=Kako se osjećaš?|Hvordan føler du deg?
+smiriti se ; å roe seg ; v ; asp=pf; ipf: smirivati se ; ex=Smiri se!|Ro deg ned!
+pronaći ; å finne ; v ; asp=pf; ipf: pronalaziti ; ex=Pronašli smo ga.|Vi fant ham. ; ux=past-irr
+niti ; heller ikke ; c ; ex=Niti ja.|Ikke jeg heller. ; lk=4
+negdje ; et sted ; d ; ek=negde ; ex=Negdje je ovdje.|Det er her et sted.
+sretan ; glad; lykkelig ; a ; nt=sretan/srećan (m), sretna/srećna (ž). ; ex=Sretan rođendan!|Gratulerer med dagen! ; ux=flykt
+muž ; ektemann ; n:m ; an ; cat=pe ; nd=mannen hennes ; nt=Instr: mužem. ; ex=Njen muž je doktor.|Mannen hennes er lege. ; ux=em
+nastaviti ; å fortsette ; v ; asp=pf; ipf: nastavljati ; ex=Nastavi!|Fortsett!
+lud ; gal ; a ; ex=Jesi li lud?|Er du gal?
+krevet ; seng ; n:m ; cat=th ; nd=senga ; ex=Idem u krevet.|Jeg går og legger meg.
+koristiti ; å bruke ; v ; ex=Mogu li koristiti telefon?|Kan jeg bruke telefonen?
+doktor ; lege ; n:m ; an ; cat=pe ; nd=legen ; ex=Moram ići doktoru.|Jeg må til legen.
+natrag ; tilbake ; d ; ex=Vrati se natrag.|Kom tilbake.
+škola ; skole ; n:z ; cat=pl ; nd=på skolen ; ndir=til skolen ; ex=Djeca su u školi.|Barna er på skolen.
+napolje ; ut ; d ; ex=Idemo napolje.|Vi går ut.
+stan ; leilighet ; n:m ; cat=pl ; nd=i leiligheten ; ndir=til leiligheten ; ex=Imam mali stan.|Jeg har en liten leilighet.
+pošto ; siden; ettersom ; c ; ex=Pošto si tu, ostani.|Siden du er her, bli. ; lk=5
+jedva ; knapt ; d ; ex=Jedva čekam!|Jeg gleder meg veldig!
+vani ; ute ; d ; ex=Hladno je vani.|Det er kaldt ute.
+jutros ; i morges ; d ; ex=Jutros sam radio.|I morges jobbet jeg.
+shvatiti ; å forstå; å innse ; v ; asp=pf; ipf: shvaćati / shvatati ; ex=Shvatio sam.|Jeg skjønte det.
+posebno ; spesielt ; d ; ex=Ništa posebno.|Ikke noe spesielt.
+ujutro ; om morgenen ; d ; ex=Ujutro pijem kafu.|Om morgenen drikker jeg kaffe.
+roditelji ; foreldre ; n:m ; pt ; an ; nt=Flertall (hankjønn). ; ex=Moji roditelji žive u Bihaću.|Foreldrene mine bor i Bihać. ; ux=pt
+odgovor ; svar ; n:m ; ex=Nemam odgovor.|Jeg har ikke noe svar.
+riječ ; ord ; n:z ; ek=reč ; nt=Hunkjønn selv om ordet ender på konsonant. ; ex=Jedna riječ.|Ett ord. ; ux=z-kons
+noga ; fot; bein ; n:z ; nt=Dat/lok: nozi. Fl: noge. ; ex=Boli me noga.|Jeg har vondt i beinet. ; ux=sib
+zanimati ; å interessere ; v ; nt=Zanima me = jeg er interessert. ; ex=Ne zanima me.|Det interesserer meg ikke.
+red ; rekkefølge; kø ; n:m ; nt=U redu = i orden. ; ex=Čekam u redu.|Jeg står i kø.
+porodica ; familie ; n:z ; ex=Moja porodica.|Familien min.
+tijelo ; kropp ; n:s ; ek=telo ; ex=Cijelo tijelo me boli.|Hele kroppen gjør vondt.
+prilika ; anledning; mulighet ; n:z ; ex=Dobra prilika.|En god mulighet.
+živ ; levende ; a ; ex=Još sam živ.|Jeg lever fortsatt.
+sedmica ; uke ; n:z ; cat=ti ; nt=Også «hefta» (bosnisk), «nedjelja», kroatisk «tjedan». ; ex=Sljedeće sedmice.|Neste uke.
+pravilo ; regel ; n:s ; ex=To je pravilo.|Det er regelen.
+staviti ; å sette; å legge ; v ; asp=pf; ipf: stavljati ; ex=Stavi to ovdje.|Legg det her.
+bitno ; viktig ; d ; ex=Nije bitno.|Det spiller ingen rolle.
+obitelj ; familie ; n:z ; nt=Kroatisk ord. Bosnisk: porodica. Hunkjønn på konsonant. ; ex=Moja obitelj.|Familien min. ; ux=z-kons
+nositi ; å bære; å ha på seg ; v ; ex=Šta nosiš?|Hva har du på deg?
+pisati ; å skrive ; v ; asp=ipf; pf: napisati ; nt=Presens: pišem, pišeš… ; ex=Pišem pismo.|Jeg skriver et brev. ; ux=pres-irr
+zadnji ; siste ; a ; ex=Zadnji put.|Siste gang.
+zabavno ; morsomt ; d ; ex=Bilo je zabavno.|Det var gøy.
+bolji ; bedre ; a ; ex=Ti si bolji.|Du er bedre.
+sedam ; sju ; t ; ex=Sedam dana.|Sju dager.
+sjećati se ; å huske ; v ; ek=sećati se ; nt=+ genitiv: Sjećaš li se mene? ; ex=Sjećam se.|Jeg husker.
+zbogom ; farvel ; x ; ex=Zbogom!|Farvel!
+hrana ; mat ; n:z ; cat=fd ; nd=mat ; ex=Hrana je dobra.|Maten er god.
+vrsta ; sort; slag ; n:z ; ex=Kakva vrsta?|Hva slags?
+policajac ; politimann ; n:m ; st=policajc ; an ; cat=pe ; nd=politimannen ; ex=Policajac je ovdje.|Politimannen er her. ; ux=flykt
+večera ; middag (kveldsmat) ; n:z ; cat=fd ; nd=middag ; ex=Večera je gotova.|Middagen er klar.
+napad ; angrep ; n:m ; ex=Napad!|Angrep!
+obično ; vanligvis ; d ; ex=Obično radim do pet.|Vanligvis jobber jeg til fem.
+konačno ; endelig ; d ; ex=Konačno!|Endelig!
+trenutno ; for øyeblikket ; d ; ex=Trenutno nemam vremena.|Akkurat nå har jeg ikke tid.
+svakako ; absolutt; uansett ; d ; ex=Svakako dođi.|Kom for all del.
+iskreno ; ærlig talt ; d ; ex=Iskreno, ne znam.|Ærlig talt vet jeg ikke.
+kasno ; sent ; d ; ex=Kasno je.|Det er sent.
+među ; blant; mellom ; r ; k=instrumental (også akkusativ) ; ex=Među nama.|Oss imellom. ; lk=7 ; cx=To je među nama.|Det er oss imellom.
+kriv ; skyldig ; a ; ex=Nisam ja kriv.|Det er ikke min skyld.
+dovraga ; faen; pokker ; x ; nt=Banneord, mildt. ; ex=Idi dovraga!|Dra til helvete!
+kurac ; pikk ; n:m ; st=kurc ; nt=Vulgært. Brukes som sterkt banneord. ; ex=Boli me kurac.|Jeg driter i det. ; ux=flykt
+zatvor ; fengsel ; n:m ; cat=pl ; nd=i fengsel ; ndir=i fengsel ; ex=Bio je u zatvoru.|Han satt i fengsel.
+početi ; å begynne ; v ; asp=pf; ipf: počinjati ; nt=Presens: počnem… Fortid: počeo/počela. ; ex=Film je počeo.|Filmen har begynt. ; ux=past-irr
+slika ; bilde ; n:z ; cat=th ; nd=bildet ; nt=Dat/lok: slici. ; ex=Lijepa slika.|Et fint bilde. ; ux=sib
+dom ; hjem ; n:m ; ex=Moj dom.|Hjemmet mitt.
+usta ; munn ; n:s ; pt ; nt=Bare flertall (intetkjønn). ; ex=Zatvori usta!|Hold munn! ; ux=pt
+strašno ; forferdelig ; d ; ex=Strašno!|Forferdelig!
+kralj ; konge ; n:m ; an ; ex=Kralj je mrtav.|Kongen er død.
+glas ; stemme ; n:m ; ex=Lijep glas.|En fin stemme.
+seks ; sex ; n:m ; ex=Seks i grad.|Sex og byen.
+loš ; dårlig ; a ; nt=loš (m), loša (ž), loše (s). ; ex=Loš dan.|En dårlig dag.
+šef ; sjef ; n:m ; an ; cat=pe ; nd=sjefen ; ex=Šef je ljut.|Sjefen er sint.
+društvo ; selskap; samfunn ; n:s ; ex=Hvala na društvu.|Takk for selskapet.
+pas ; hund ; n:m ; st=ps ; an ; cat=pe ; nd=hunden ; nt=Flyktig a: pas, psa, psu. ; ex=Imam psa.|Jeg har hund. ; ux=flykt
+inače ; ellers; vanligvis ; d ; ex=Inače je dobro.|Ellers er det bra.
+sreća ; lykke; flaks ; n:z ; ex=Sretno! Sreća je na tvojoj strani.|Lykke til! Flaksen er på din side.
+greška ; feil ; n:z ; nt=Dat/lok: grešci. ; ex=Moja greška.|Min feil. ; ux=sib
+mjesec ; måned; måne ; n:m ; ek=mesec ; cat=ti ; ex=Sljedeći mjesec.|Neste måned.
+smiješno ; morsomt ; d ; ek=smešno ; ex=Nije smiješno.|Det er ikke morsomt.
+sjediti ; å sitte ; v ; ek=sedeti ; nt=Presens: sjedim… Sjedi! = Sitt! ; ex=Sjedi ovdje.|Sitt her. ; ux=ijek
+pare ; penger ; n:z ; pt ; nt=Dagligtale, bare flertall (hunkjønn). ; ex=Nemam para.|Jeg har ikke penger. ; ux=pt
+rad ; arbeid ; n:m ; ex=Dobar rad.|Godt arbeid.
+rođendan ; bursdag ; n:m ; ex=Sretan rođendan!|Gratulerer med dagen!
+izbor ; valg ; n:m ; ex=Nemam izbora.|Jeg har ikke noe valg.
+izaći ; å gå ut ; v ; asp=pf; ipf: izlaziti ; nt=Fortid: izašao/izašla. ; ex=Izašao je.|Han gikk ut. ; ux=past-irr,fut-ci
+često ; ofte ; d ; ex=Često idem u Mostar.|Jeg drar ofte til Mostar.
+usluga ; tjeneste ; n:z ; nt=Dat/lok: usluzi. ; ex=Trebam uslugu.|Jeg trenger en tjeneste. ; ux=sib
+obećati ; å love ; v ; asp=pf; ipf: obećavati ; ex=Obećavam.|Jeg lover.
+poklon ; gave ; n:m ; cat=th ; nd=gaven ; ex=Ovo je poklon za tebe.|Dette er en gave til deg.
+leđa ; rygg ; n:s ; pt ; nt=Bare flertall (intetkjønn). ; ex=Bole me leđa.|Jeg har vondt i ryggen. ; ux=pt
+dupe ; rumpe ; n:s ; nt=Vulgært. ; ex=Diži dupe!|Få ræva i gir!
+osam ; åtte ; t ; ex=Osam sati.|Åtte timer.
+nemoguće ; umulig ; d ; ex=To je nemoguće.|Det er umulig.
+pismo ; brev ; n:s ; cat=th ; nd=brevet ; ex=Pišem pismo.|Jeg skriver et brev.
+kupiti ; å kjøpe ; v ; asp=pf; ipf: kupovati (kupujem) ; ex=Kupio sam kruh.|Jeg kjøpte brød.
+nestati ; å forsvinne ; v ; asp=pf; ipf: nestajati ; ex=Nestao je.|Han forsvant.
+pokazati ; å vise ; v ; asp=pf; ipf: pokazivati ; nt=Presens: pokažem… ; ex=Pokaži mi.|Vis meg.
+beba ; baby ; n:z ; an ; ns ; ex=Beba spava.|Babyen sover.
+knjiga ; bok ; n:z ; cat=th ; nd=boka ; nt=Dat/lok: knjizi. ; ex=Čitam knjigu.|Jeg leser en bok. ; ux=sib
+mozak ; hjerne ; n:m ; st=mozg ; ex=Koristi mozak!|Bruk hodet! ; ux=flykt
+zakon ; lov ; n:m ; ex=To je zakon.|Det er loven.
+naprijed ; fremover ; d ; ek=napred ; ex=Idi naprijed.|Gå framover.
+pivo ; øl ; n:s ; cat=fd ; nd=øl ; ex=Jedno pivo, molim.|En øl, takk.
+glup ; dum ; a ; ex=Nisam glup.|Jeg er ikke dum.
+vijesti ; nyheter ; n:z ; pt ; ek=vesti ; nt=Flertall (hunkjønn). ; ex=Gledam vijesti.|Jeg ser på nyhetene. ; ux=pt
+platiti ; å betale ; v ; asp=pf; ipf: plaćati ; ex=Ja ću platiti.|Jeg betaler.
+ulica ; gate ; n:z ; prep=na ; cat=pl ; nd=på gata ; ndir=ut på gata ; ex=Na ulici.|På gata.
+avion ; fly ; n:m ; ex=Avion kasni.|Flyet er forsinket.
+ključ ; nøkkel ; n:m ; cat=th ; nd=nøkkelen ; nt=Instr: ključem. ; ex=Gdje je ključ?|Hvor er nøkkelen? ; ux=em
+jaje ; egg ; n:s ; pl=jaja ; cat=fd ; nd=et egg ; ex=Jedem jaje.|Jeg spiser et egg.
+bolnica ; sykehus ; n:z ; cat=pl ; nd=på sykehuset ; ndir=til sykehuset ; ex=On je u bolnici.|Han er på sykehuset.
+jezik ; språk; tunge ; n:m ; ex=Bosanski jezik.|Det bosniske språket.
+kafa ; kaffe ; n:z ; cat=fd ; nd=kaffe ; nt=Kroatisk: kava. ; ex=Hoćeš li kafu?|Vil du ha kaffe?
+cipela ; sko ; n:z ; ex=Nove cipele.|Nye sko.
+Božić ; jul ; n:m ; ex=Sretan Božić!|God jul!
+sunce ; sol ; n:s ; ex=Sunce sija.|Sola skinner.
+doručak ; frokost ; n:m ; st=doručk ; cat=fd ; nd=frokost ; ex=Doručak je spreman.|Frokosten er klar. ; ux=flykt
+ručak ; lunsj; middag ; n:m ; st=ručk ; cat=fd ; nd=lunsj ; ex=Idemo na ručak.|Vi går og spiser lunsj. ; ux=flykt
+petak ; fredag ; n:m ; st=petk ; nt=U petak = på fredag. ; ex=Vidimo se u petak.|Vi ses på fredag. ; ux=flykt
+hladno ; kaldt ; d ; ex=Hladno mi je.|Jeg fryser.
+pametan ; smart ; a ; nt=pametan (m), pametna (ž), pametno (s). ; ex=Ti si pametan.|Du er smart. ; ux=flykt
+spavati ; å sove ; v ; ex=Idem spavati.|Jeg skal legge meg.
+jesti ; å spise ; v ; nt=Presens: jedem, jedeš… Fortid: jeo/jela. ; ex=Šta jedeš?|Hva spiser du? ; ux=pres-irr
+piti ; å drikke ; v ; nt=Presens: pijem, piješ… Fortid: pio/pila. ; ex=Ne pijem alkohol.|Jeg drikker ikke alkohol.
+učiti ; å lære; å studere ; v ; asp=ipf; pf: naučiti ; ex=Učim bosanski.|Jeg lærer bosnisk.
+hotel ; hotell ; n:m ; cat=pl ; nd=på hotellet ; ndir=til hotellet ; ex=Hotel je blizu.|Hotellet er nær.
+restoran ; restaurant ; n:m ; cat=pl ; nd=på restauranten ; ndir=til restauranten ; ex=Idemo u restoran.|Vi går på restaurant.
+devet ; ni ; t ; ex=Devet sati.|Ni timer.
+hiljada ; tusen ; t ; nt=Kroatisk: tisuća. ; ex=Hiljadu maraka.|Tusen mark.
+govoriti ; å snakke; å si ; v ; asp=ipf; pf: reći ; ex=Govoriš li bosanski?|Snakker du bosnisk?
+htjeti ; å ville ; v ; ek=hteti ; nt=Presens: hoću, hoćeš, hoće… Trykklett: ću, ćeš, će (futurum). Nektet: neću. Fortid: htio/htjela. ; ex=Hoću kafu.|Jeg vil ha kaffe. ; ux=pres-irr
+igrati ; å spille; å leke ; v ; ex=Djeca se igraju.|Barna leker.
+riba ; fisk ; n:z ; cat=fd ; nd=fisk ; ex=Volim ribu.|Jeg liker fisk.
+meso ; kjøtt ; n:s ; cat=fd ; nd=kjøtt ; ex=Ne jedem meso.|Jeg spiser ikke kjøtt.
+vino ; vin ; n:s ; cat=fd ; nd=vin ; ex=Crno vino.|Rødvin.
+čaj ; te ; n:m ; cat=fd ; nd=te ; nt=Instr: čajem. ; ex=Čaj s limunom.|Te med sitron. ; ux=em
+hljeb ; brød ; n:m ; cat=fd ; nd=brød ; ek=hleb ; nt=Kroatisk: kruh. ; ex=Kupi hljeb.|Kjøp brød.
+mlijeko ; melk ; n:s ; cat=fd ; nd=melk ; ek=mleko ; ex=Nema mlijeka.|Det er ikke noe melk.
+juče ; i går ; d ; nt=Kroatisk: jučer. ; ex=Juče sam bio u Sarajevu.|I går var jeg i Sarajevo.
+umoran ; trøtt ; a ; nt=umoran (m), umorna (ž), umorno (s). ; ex=Umoran sam.|Jeg er trøtt. ; ux=flykt
+gladan ; sulten ; a ; nt=gladan (m), gladna (ž), gladno (s). ; ex=Gladan sam.|Jeg er sulten. ; ux=flykt
+ljut ; sint; sterk (krydret) ; a ; ex=Zašto si ljut?|Hvorfor er du sint?
+zašto ; hvorfor ; d ; ex=Zašto?|Hvorfor?
+kafana ; kafé; vertshus ; n:z ; cat=pl ; nd=på kafeen ; ndir=til kafeen ; ex=Sjedimo u kafani.|Vi sitter på kafeen.
+prijateljica ; venninne ; n:z ; an ; cat=pe ; nd=venninnen ; ex=Ona je moja prijateljica.|Hun er venninnen min.
+sto ; bord ; n:m ; st=stol ; nt=Gen: stola. Kroatisk: stol. ; ex=Ključ je na stolu.|Nøkkelen ligger på bordet.
+čaša ; glass ; n:z ; cat=th ; nd=glasset ; ex=Čaša vode.|Et glass vann.
+torba ; veske; bag ; n:z ; cat=th ; nd=veska ; ex=Gdje je moja torba?|Hvor er veska mi?
+selo ; landsby ; n:s ; cat=pl ; nd=i landsbyen ; ndir=til landsbyen ; ex=Živim na selu.|Jeg bor på landet.
+more ; hav; sjø ; n:s ; prep=na ; cat=pl ; nd=ved sjøen ; ndir=til sjøen ; nt=Na moru = ved sjøen (på ferie). ; ex=Idemo na more.|Vi drar til sjøen.

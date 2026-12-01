@@ -1,0 +1,30 @@
+# Hemmeligheter og miljøvariabler
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets.*
+credentials*.json
+.claude/settings.local.json
+
+# Sikkerhetskopier av fremgang (personlige data)
+bosnisk-*.json
+backup*.json
+
+# Systemfiler og redigeringsverktøy
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Avhengigheter, bygg og testfiler
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.log
+test*.js
+shot-*.png
