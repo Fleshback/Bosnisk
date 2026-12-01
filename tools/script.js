@@ -708,11 +708,13 @@ function vHome() {
   if (q.remainingNew) h += '<button class="btn" id="more-new">Lær 10 nye ord til</button>';
   h += '<p class="small muted">Nye ord i dag: ' + q.introduced + ' av ' + (S.settings.newPerDay + d.extra * 10) + '. ' + (q.waiting ? q.waiting + ' småord venter på leksjonen sin.' : '') + '</p></div>';
   h += '<div class="tiles3"><div class="stat"><b>' + tt.learned + '</b><span>ord lært</span></div><div class="stat"><b>' + tt.utenat + '</b><span>ord utenat</span></div><div class="stat"><b>' + st + '</b><span>' + (st === 1 ? "dag" : "dager") + ' på rad</span></div></div>';
+  h += '<canvas id="fight" class="fight" role="img" aria-label="Tegnefilm: Tito og Vučić slåss"></canvas>';
   view.innerHTML = h;
   if ($("start-cards")) $("start-cards").onclick = function () { UI.plan = null; startCards(); };
   if ($("more-new")) $("more-new").onclick = function () { UI.plan = null; daily().extra++; changed(); startCards(); };
   $("plan").onclick = startPlan;
   if ($("gr-tr")) $("gr-tr").onclick = function () { UI.greetTr = true; render(); };
+  if ($("fight")) startFight($("fight"));
 }
 function startPlan() { UI.plan = { cur: "c", res: {} }; var q = collect(); if (q.learnNow.length + q.reviews.length + q.news.length + q.learnAhead.length) startCards(); else nextPlan(); }
 function currentLesson() { for (var i = 0; i < LES.lessons.length; i++) if (!S.done[i]) return i; return "m"; }

@@ -1,0 +1,141 @@
+/* ---------- Slåsskamp på forsiden (loop, 12 sekunder) ----------
+   2D-rigg med ledd: hver figur har hofte, overkropp, lår/legg og overarm/underarm.
+   Vinkler måles fra loddrett ned, positivt = framover (mot motstanderen). */
+var FIGHT = { raf: 0 };
+var RIG = { thigh: 31, shin: 30, torso: 48, upper: 23, fore: 22, neck: 7, hrx: 17, hry: 21 };
+var POSES = {
+  guard: { lean: 0.10, hf: 0.28, kf: -0.22, hb: -0.22, kb: -0.05, sf: -1.25, ef: -1.95, sb: -0.95, eb: -2.25, head: 0.05 },
+  jab:   { lean: 0.24, hf: 0.32, kf: -0.18, hb: -0.35, kb: -0.02, sf: -1.55, ef: -1.58, sb: -0.90, eb: -2.30, head: 0.10 },
+  upper: { lean: 0.05, hf: 0.40, kf: -0.45, hb: -0.30, kb: -0.20, sf: -0.80, ef: -2.70, sb: -0.70, eb: -2.30, head: -0.15 },
+  duck:  { lean: 0.55, hf: 0.65, kf: -1.10, hb: -0.10, kb: -0.80, sf: -1.10, ef: -2.30, sb: -0.80, eb: -2.40, head: 0.25 },
+  kick:  { lean: -0.25, hf: 1.45, kf: -0.15, hb: -0.10, kb: 0.00, sf: -0.50, ef: -1.30, sb: 0.60, eb: -0.80, head: -0.10 },
+  hit:   { lean: -0.40, hf: 0.10, kf: -0.10, hb: -0.45, kb: -0.10, sf: 0.60, ef: -0.40, sb: 0.90, eb: -0.30, head: -0.50 },
+  down:  { lean: -0.10, hf: 0.15, kf: -0.30, hb: -0.10, kb: -0.20, sf: 1.60, ef: -0.20, sb: 1.20, eb: -0.40, head: -0.30 }
+};
+function startFight(canvas) {
+  cancelAnimationFrame(FIGHT.raf);
+  var ctx = canvas.getContext("2d"), dpr = Math.min(2, window.devicePixelRatio || 1), T = 12, t0 = performance.now();
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var css = getComputedStyle(document.documentElement), tok = function (n) { return css.getPropertyValue(n).trim() || "#888"; };
+  var C = { fg: tok("--fg"), bg: tok("--surface"), line: tok("--line") };
+  var faces = {};
+  function featherFace(src, key) { // ansiktet i en myk oval, laget én gang
+    var img = new Image(); img.onload = function () {
+      var w = 120, h = 140, c = document.createElement("canvas"); c.width = w; c.height = h; var g = c.getContext("2d");
+      g.drawImage(img, -10, 0, 140, 140);
+      g.globalCompositeOperation = "destination-in";
+      var rg = g.createRadialGradient(w / 2, h / 2, 30, w / 2, h / 2, 62); rg.addColorStop(0, "rgba(0,0,0,1)"); rg.addColorStop(0.75, "rgba(0,0,0,1)"); rg.addColorStop(1, "rgba(0,0,0,0)");
+      g.save(); g.translate(w / 2, h / 2); g.scale(1, h / w); g.translate(-w / 2, -h / 2); g.fillStyle = rg; g.fillRect(0, 0, w, h); g.restore();
+      faces[key] = c; if (reduce) frame(performance.now());
+    }; img.src = src;
+  }
+  featherFace(FIGHT_HEADS.tito, "a"); featherFace(FIGHT_HEADS.vucic, "b");
+  var LOOK = {
+    a: { jacket: "#C9C5B6", jacketDark: "#9E9A8B", pants: "#8C887A", pantsDark: "#6F6B5E", glove: "#C8261E", gloveDark: "#8F160F", shoe: "#2A2622", skin: "#C9A88E", tito: 1 },
+    b: { jacket: "#1F2C4D", jacketDark: "#141D35", pants: "#1A2542", pantsDark: "#111933", glove: "#2650B8", gloveDark: "#173478", shoe: "#141414", skin: "#D9B9A2", tito: 0 }
+  };
+  function size() { var r = canvas.getBoundingClientRect(); canvas.width = Math.round(r.width * dpr); canvas.height = Math.round(r.height * dpr); }
+  size();
+  function seg(t, a, b) { return Math.max(0, Math.min(1, (t - a) / (b - a))); }
+  function ease(x) { return x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; }
+  function bump(t, a, b) { var x = seg(t, a, b); return Math.sin(x * Math.PI); }
+  function mix(p, q, w) { if (w <= 0) return p; var o = {}; for (var k in p) o[k] = p[k] + (q[k] - p[k]) * Math.min(1, w); return o; }
+  function scene(t, W) {
+    var A = { x: 0, y: 0, rot: 0, p: Object.assign({}, POSES.guard), dizzy: 0, say: null }, B = { x: 0, y: 0, rot: 0, p: Object.assign({}, POSES.guard), dizzy: 0, say: null }, fx = [];
+    var walk = ease(seg(t, 0, 1.3)), ax = W / 2 - 40, bx = W / 2 + 40;
+    A.x = -70 + (ax + 70) * walk; B.x = W + 70 - (W + 70 - bx) * walk;
+    if (t < 1.3) [A, B].forEach(function (F, i) { var ph = t * 9 + i; F.p.hf = 0.45 * Math.sin(ph); F.p.hb = -0.45 * Math.sin(ph); F.p.kf = -0.35 * Math.max(0, -Math.sin(ph)); F.p.kb = -0.35 * Math.max(0, Math.sin(ph)); F.y = -Math.abs(Math.cos(ph)) * 2.5; });
+    if (t > 1.3 && t < 2.6) { A.say = "Bratstvo i jedinstvo!"; B.say = "Beograd na vodi!"; }
+    var idle = Math.sin(t * 6) * 1.5; if (t > 1.3) { A.y += idle; B.y -= idle; }
+    A.p = mix(A.p, POSES.jab, bump(t, 2.6, 3.15) * 1.6);
+    var h1 = bump(t, 2.9, 3.9); B.p = mix(B.p, POSES.hit, h1); B.x += h1 * 26; if (t > 2.9 && t < 3.45) fx.push({ text: "BUM!", who: "b" });
+    B.p = mix(B.p, POSES.jab, bump(t, 4.15, 4.75) * 1.6); A.p = mix(A.p, POSES.duck, bump(t, 4.15, 4.95) * 1.4); A.y += bump(t, 4.15, 4.95) * 10;
+    if (t > 4.4 && t < 4.85) fx.push({ text: "VUŠ!", who: "a" });
+    A.p = mix(A.p, POSES.upper, bump(t, 4.95, 5.45) * 1.6); var up = bump(t, 5.15, 6.0); B.p = mix(B.p, POSES.hit, up); B.y -= up * 30; B.rot -= up * 0.2;
+    if (t > 5.15 && t < 5.75) fx.push({ text: "TRAS!", who: "b" });
+    for (var k = 0; k < 6; k++) {
+      var s0 = 6.15 + k * 0.26, ab = k % 2 === 0, w = bump(t, s0, s0 + 0.24) * 1.5, h = bump(t, s0 + 0.08, s0 + 0.34);
+      if (ab) { A.p = mix(A.p, POSES.jab, w); B.p = mix(B.p, POSES.hit, h * 0.5); B.x += h * 7; } else { B.p = mix(B.p, POSES.jab, w); A.p = mix(A.p, POSES.hit, h * 0.5); A.x -= h * 7; }
+      if (t > s0 + 0.08 && t < s0 + 0.25) fx.push({ text: "PAF!", who: ab ? "b" : "a" });
+    }
+    B.p = mix(B.p, POSES.kick, bump(t, 7.7, 8.4) * 1.5);
+    var fly = ease(seg(t, 7.98, 8.5)) * (1 - ease(seg(t, 9.1, 9.8))); A.p = mix(A.p, POSES.hit, fly); A.x -= fly * 40; A.rot -= fly * 0.25;
+    if (t > 7.98 && t < 8.6) fx.push({ text: "AU!", who: "a" });
+    var down = ease(seg(t, 9.9, 10.5)) * (1 - ease(seg(t, 11.3, 11.9)));
+    A.p = mix(A.p, POSES.down, down); B.p = mix(B.p, POSES.down, down); A.rot -= down * 1.45; B.rot -= down * 1.45; A.x += down * 8; B.x -= down * 18; A.dizzy = B.dizzy = down;
+    if (t > 10.5 && t < 11.3) { A.say = "Druže…"; B.say = "Brate…"; }
+    return { A: A, B: B, fx: fx, alpha: 1 - bump(t, 11.6, 12) * 0.9 };
+  }
+  function pt(o, a, len) { return { x: o.x + Math.sin(a) * len, y: o.y + Math.cos(a) * len }; }
+  function limb(a, b, w0, w1, col, dark) { // tykk strek med avrundede ender og skygge på tvers
+    var dx = b.x - a.x, dy = b.y - a.y, L = Math.hypot(dx, dy) || 1, nx = -dy / L, ny = dx / L, w = (w0 + w1);
+    var g = ctx.createLinearGradient(a.x + nx * w0, a.y + ny * w0, a.x - nx * w0, a.y - ny * w0); g.addColorStop(0, col); g.addColorStop(1, dark);
+    ctx.strokeStyle = g; ctx.lineWidth = w; ctx.lineCap = "round"; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+  }
+  function glove(p, r, L) { var g = ctx.createRadialGradient(p.x - r * 0.35, p.y - r * 0.4, r * 0.2, p.x, p.y, r); g.addColorStop(0, L.glove); g.addColorStop(1, L.gloveDark); ctx.fillStyle = g; ctx.beginPath(); ctx.ellipse(p.x, p.y, r * 1.1, r, 0, 0, 7); ctx.fill(); ctx.fillStyle = "rgba(255,255,255,0.85)"; ctx.fillRect(p.x - r * 0.9, p.y + r * 0.45, r * 1.2, r * 0.35); }
+  function shoe(p, L) { ctx.fillStyle = L.shoe; ctx.beginPath(); ctx.ellipse(p.x + 5, p.y - 2, 9, 4.5, 0, 0, 7); ctx.fill(); }
+  function star(x, y, R) { ctx.beginPath(); for (var j = 0; j < 10; j++) { var a = -Math.PI / 2 + j * Math.PI / 5, rr = j % 2 ? R / 2.3 : R; ctx.lineTo(x + rr * Math.cos(a), y + rr * Math.sin(a)); } ctx.closePath(); ctx.fill(); }
+  function fighter(F, key, facing) {
+    var L = LOOK[key], P = F.p, R = RIG, g = canvas.height / dpr - 16;
+    ctx.save(); ctx.scale(dpr, dpr);
+    ctx.fillStyle = "rgba(0,0,0,0.25)"; ctx.beginPath(); ctx.ellipse(F.x, g + 2, 26 * (1 - Math.min(0.5, -F.y / 80)), 5, 0, 0, 7); ctx.fill();
+    ctx.translate(F.x, g + F.y); ctx.scale(facing, 1); ctx.rotate(F.rot);
+    var hip = { x: 0, y: -(R.thigh + R.shin) + 4 };
+    var kb = pt(hip, P.hb, R.thigh), ab = pt(kb, P.hb + P.kb, R.shin);
+    limb(hip, kb, 7, 6, L.pantsDark, L.pantsDark); limb(kb, ab, 6, 5, L.pantsDark, L.pantsDark); shoe(ab, L);
+    var neckBase = pt(hip, Math.PI + P.lean, R.torso), shB = { x: neckBase.x - 6, y: neckBase.y + 4 }, shF = { x: neckBase.x + 6, y: neckBase.y + 4 };
+    var eB = pt(shB, P.sb, R.upper), hB = pt(eB, P.sb + P.eb, R.fore);
+    limb(shB, eB, 6, 5, L.jacketDark, L.jacketDark); limb(eB, hB, 5, 4.5, L.jacketDark, L.jacketDark); glove(hB, 7, L);
+    var kf = pt(hip, P.hf, R.thigh), af = pt(kf, P.hf + P.kf, R.shin);
+    limb(hip, kf, 7.5, 6.5, L.pants, L.pantsDark); limb(kf, af, 6.5, 5, L.pants, L.pantsDark); shoe(af, L);
+    if (L.tito) { ctx.strokeStyle = "#B3261E"; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(kf.x, kf.y); ctx.lineTo(af.x, af.y); ctx.stroke(); }
+    var ux = Math.sin(Math.PI + P.lean), uy = Math.cos(Math.PI + P.lean), nx = -uy, ny = ux;
+    var tg = ctx.createLinearGradient(hip.x - 14, 0, hip.x + 14, 0); tg.addColorStop(0, L.jacketDark); tg.addColorStop(0.55, L.jacket); tg.addColorStop(1, L.jacketDark);
+    ctx.fillStyle = tg; ctx.beginPath();
+    ctx.moveTo(hip.x + nx * 11, hip.y + ny * 11); ctx.lineTo(neckBase.x + nx * 15, neckBase.y + ny * 15 + 3);
+    ctx.quadraticCurveTo(neckBase.x, neckBase.y - 2, neckBase.x - nx * 15, neckBase.y - ny * 15 + 3); ctx.lineTo(hip.x - nx * 11, hip.y - ny * 11); ctx.closePath(); ctx.fill();
+    var mid = function (f) { return { x: hip.x + (neckBase.x - hip.x) * f, y: hip.y + (neckBase.y - hip.y) * f }; };
+    if (L.tito) {
+      var b1 = mid(0.12); ctx.strokeStyle = "#5A4630"; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(b1.x + nx * 11, b1.y + ny * 11); ctx.lineTo(b1.x - nx * 11, b1.y - ny * 11); ctx.stroke();
+      var m = mid(0.68); ["#C8261E", "#2B57C4", "#E8B53A", "#3E8E4F"].forEach(function (c, i) { ctx.fillStyle = c; ctx.fillRect(m.x - 9 + (i % 2) * 5, m.y - 3 + Math.floor(i / 2) * 4, 4, 3); });
+      ctx.fillStyle = "#E3B441"; [shF, shB].forEach(function (s) { ctx.beginPath(); ctx.ellipse(s.x, s.y - 1, 7, 2.6, P.lean, 0, 7); ctx.fill(); });
+    } else {
+      var c1 = mid(1), c2 = mid(0.55); ctx.fillStyle = "#EEF0F3"; ctx.beginPath(); ctx.moveTo(c1.x - 5, c1.y + 2); ctx.lineTo(c1.x + 5, c1.y + 2); ctx.lineTo(c2.x, c2.y); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = "#B5232A"; ctx.beginPath(); ctx.moveTo(c1.x - 1.6, c1.y + 3); ctx.lineTo(c1.x + 1.6, c1.y + 3); ctx.lineTo(c2.x + 2.2, c2.y + 4); ctx.lineTo(c2.x, c2.y + 7); ctx.lineTo(c2.x - 2.2, c2.y + 4); ctx.closePath(); ctx.fill();
+    }
+    var nk = pt(neckBase, Math.PI + P.lean + P.head * 0.5, R.neck); ctx.strokeStyle = L.skin; ctx.lineWidth = 9; ctx.lineCap = "round"; ctx.beginPath(); ctx.moveTo(neckBase.x, neckBase.y); ctx.lineTo(nk.x, nk.y); ctx.stroke();
+    var hc = pt(nk, Math.PI + P.lean + P.head, R.hry - 3);
+    ctx.save(); ctx.translate(hc.x, hc.y); ctx.rotate(-(P.lean + P.head) * 0.9);
+    if (faces[key]) { if (facing < 0) ctx.scale(-1, 1); ctx.drawImage(faces[key], -R.hrx * 1.35, -R.hry * 1.3, R.hrx * 2.7, R.hry * 2.6); } else { ctx.fillStyle = L.skin; ctx.beginPath(); ctx.ellipse(0, 0, R.hrx, R.hry, 0, 0, 7); ctx.fill(); }
+    ctx.restore();
+    var eF = pt(shF, P.sf, R.upper), hF = pt(eF, P.sf + P.ef, R.fore);
+    limb(shF, eF, 6.5, 5.5, L.jacket, L.jacketDark); limb(eF, hF, 5.5, 4.8, L.jacket, L.jacketDark); glove(hF, 7.5, L);
+    if (F.dizzy > 0.3) { ctx.fillStyle = "#F2C230"; for (var i = 0; i < 3; i++) { var an = performance.now() / 280 + i * 2.1; star(hc.x + Math.cos(an) * 24, hc.y - 22 + Math.sin(an) * 6, 4.5); } }
+    var top = { x: hc.x, y: hc.y - 26 }, mt = ctx.getTransform();
+    ctx.restore();
+    return { x: mt.a * top.x + mt.c * top.y + mt.e, y: mt.b * top.x + mt.d * top.y + mt.f };
+  }
+  function bubble(x, y, text, side) { // side -1: boblen strekker seg mot venstre, 1: mot høyre
+    ctx.font = (11 * dpr) + "px system-ui, sans-serif";
+    var w = ctx.measureText(text).width + 12 * dpr, h = 20 * dpr, bx = side < 0 ? x - w + 14 * dpr : x - 14 * dpr, by = Math.max(h + 2 * dpr, y);
+    bx = Math.max(4 * dpr, Math.min(canvas.width - w - 4 * dpr, bx));
+    ctx.fillStyle = C.bg; ctx.strokeStyle = C.fg; ctx.lineWidth = 1.2 * dpr;
+    ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(bx, by - h, w, h, 6 * dpr); else ctx.rect(bx, by - h, w, h); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = C.fg; ctx.textBaseline = "middle"; ctx.fillText(text, bx + 6 * dpr, by - h / 2);
+  }
+  function frame(now) {
+    if (!canvas.isConnected) return;
+    if (canvas.width !== Math.round(canvas.getBoundingClientRect().width * dpr)) size();
+    var t = reduce ? 2.95 : ((now - t0) / 1000) % T, W = canvas.width / dpr, S = scene(t, W);
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, canvas.width, canvas.height); ctx.globalAlpha = S.alpha;
+    ctx.strokeStyle = C.line; ctx.lineWidth = 1.5 * dpr; ctx.beginPath(); ctx.moveTo(0, canvas.height - 14 * dpr); ctx.lineTo(canvas.width, canvas.height - 14 * dpr); ctx.stroke();
+    var pa = fighter(S.A, "a", 1), pb = fighter(S.B, "b", -1);
+    if (S.A.say) bubble(pa.x, pa.y - 4 * dpr, S.A.say, -1); if (S.B.say) bubble(pb.x, pb.y - 4 * dpr, S.B.say, 1);
+    S.fx.forEach(function (f) { var p = f.who === "a" ? pa : pb; ctx.save(); ctx.font = "900 " + (18 * dpr) + "px system-ui, sans-serif"; ctx.textAlign = "center"; ctx.lineWidth = 4 * dpr; ctx.strokeStyle = C.bg; ctx.fillStyle = "#E8A317"; ctx.translate(p.x, p.y + 48 * dpr); ctx.rotate(-0.15); ctx.strokeText(f.text, 0, 0); ctx.fillText(f.text, 0, 0); ctx.restore(); });
+    ctx.globalAlpha = 1;
+    if (!reduce && !document.hidden) FIGHT.raf = requestAnimationFrame(frame);
+  }
+  FIGHT.resume = function () { if (canvas.isConnected && !reduce) { cancelAnimationFrame(FIGHT.raf); FIGHT.raf = requestAnimationFrame(frame); } };
+  FIGHT.raf = requestAnimationFrame(frame);
+}
+document.addEventListener("visibilitychange", function () { if (!document.hidden && FIGHT.resume) FIGHT.resume(); });

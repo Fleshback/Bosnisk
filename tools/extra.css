@@ -21,3 +21,4 @@ mark.hl { background: none; color: inherit; font-weight: 700; padding: 0; }
 .ratings3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .greet { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
 .greet h1 { font-size: 1.4rem; line-height: 1.3; }
+.fight { width: 100%; height: 210px; display: block; margin-top: 4px; }
