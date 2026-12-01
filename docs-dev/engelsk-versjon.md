@@ -148,9 +148,20 @@ Brukeren sender et portrett. Lag ansiktet slik de andre ble laget:
 4. Sjekk med et skjermbilde rundt 14–20 sekunder etter at forsiden er åpnet,
    da gjesten er i bildet.
 
-Gjesten skal bare gå inn, drikke av en liten kopp og gå ut igjen. Ikke lag
-noen scene der han dør eller faller om: det er en gjenskaping av et virkelig
-selvmord, og det er avtalt med brukeren at det ikke skal lages.
+**Ny avslutning (ønsket av brukeren):** I stedet for at gjesten går ut selv,
+blir han «huket ut» med vaudeville-kroken fra 30- og 40-tallets tegnefilmer:
+
+1. Gjesten går inn og drikker av koppen som i dag (`guest()` i `tools/fight.js`).
+2. Han senker koppen. Etter ca. 0,4 s kommer en lang, buet stokk (krok i enden,
+   brun/gull) inn fra venstre kant i høyde med halsen.
+3. Kroken hekter seg rundt halsen. Et lite «?» vises over hodet.
+4. Han rykkes bakover og ut til venstre på ca. 0,5 s, med føttene i lufta
+   (lårene vinklet framover) og en liten støvsky der han stod.
+5. Kampen i forgrunnen fortsetter uforstyrret.
+
+Han skal ikke dø, falle om eller skades: dette er en «gå av scenen»-gag. Ikke lag
+noen scene der han dør eller faller om, eller noe som viser gift: det er en
+gjenskaping av et virkelig selvmord, og det er avtalt med brukeren at det ikke skal lages.
 
 ## Ting å vite om brukeren og appen
 
