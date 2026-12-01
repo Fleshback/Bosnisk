@@ -299,7 +299,7 @@ function startFight(canvas) {
   var HOLD = { lean: 0.02, hf: 0.05, kf: 0, hb: -0.05, kb: 0, sf: 0.40, ef: 1.85, sb: -0.10, eb: 0.15, head: 0 };
   var SIP = { lean: -0.05, hf: 0.05, kf: 0, hb: -0.05, kb: 0, sf: 1.30, ef: 1.90, sb: -0.10, eb: 0.15, head: -0.3 };
   function guest(c, W) { // c: sekunder inn i besøket (0–7.5). Kommer inn fra høyre, huket ut til høyre.
-    var spot = W * 0.84, G = { x: 0, y: 0, rot: 0, p: Object.assign({}, HOLD), facing: -1, scale: 0.88, cup: 1, cupTilt: 0, dizzy: 0, hook: null, q: false, dust: 0 };
+    var spot = Math.min(W - 24, W / 2 + 34 + 110), G = { spot: spot, x: 0, y: 0, rot: 0, p: Object.assign({}, HOLD), facing: -1, scale: 0.88, cup: 1, cupTilt: 0, dizzy: 0, hook: null, q: false, dust: 0 };
     function walk(ph) { G.p.hf = 0.4 * Math.sin(ph); G.p.hb = -0.4 * Math.sin(ph); G.p.kf = -0.3 * Math.max(0, -Math.sin(ph)); G.p.kb = -0.3 * Math.max(0, Math.sin(ph)); G.y = -Math.abs(Math.cos(ph)) * 2; }
     if (c < 2.2) { G.x = W + 50 - (W + 50 - spot) * (c / 2.2); walk(c * 8); return G; }
     G.x = spot;
@@ -314,13 +314,14 @@ function startFight(canvas) {
     }
     return G;
   }
-  function drawHook(neck, k, W) { // stokk med krok rundt halsen
-    var S = dpr, startX = (W + 30) * S, hx = startX + (neck.x - startX) * k, hy = neck.y + 2 * S, r = 7 * S;
-    ctx.save(); ctx.lineCap = "round";
-    ctx.strokeStyle = "#5C3A1E"; ctx.lineWidth = 4.5 * S;
-    ctx.beginPath(); ctx.moveTo(startX + 200 * S, hy - r); ctx.lineTo(hx, hy - r); ctx.arc(hx, hy, r, -Math.PI / 2, Math.PI / 2, true); ctx.stroke();
-    ctx.strokeStyle = "#C9963C"; ctx.lineWidth = 1.4 * S;
-    ctx.beginPath(); ctx.moveTo(startX + 200 * S, hy - r - 1 * S); ctx.lineTo(hx, hy - r - 1 * S); ctx.stroke();
+  function drawHook(neck, k, W, part) { // part: "back" = tuppen bak halsen, "front" = stokk og bue foran
+    var S = dpr, startX = (W + 30) * S, hx = startX + (neck.x - startX) * k, hy = neck.y + 8 * S, r = 7.5 * S;
+    ctx.save(); ctx.lineCap = "round"; ctx.strokeStyle = "#5C3A1E"; ctx.lineWidth = 4.5 * S; ctx.beginPath();
+    if (part === "back") { ctx.arc(hx, hy, r, -Math.PI * 0.92, -Math.PI * 1.62, true); ctx.stroke(); }
+    else {
+      ctx.moveTo(startX + 200 * S, hy - r); ctx.lineTo(hx, hy - r); ctx.arc(hx, hy, r, -Math.PI / 2, -Math.PI * 0.92, true); ctx.stroke();
+      ctx.strokeStyle = "#C9963C"; ctx.lineWidth = 1.4 * S; ctx.beginPath(); ctx.moveTo(startX + 200 * S, hy - r - 1 * S); ctx.lineTo(hx, hy - r - 1 * S); ctx.stroke();
+    }
     ctx.restore();
   }
   function pt(o, a, len) { return { x: o.x + Math.sin(a) * len, y: o.y + Math.cos(a) * len }; }
@@ -391,9 +392,11 @@ function startFight(canvas) {
     var tc = reduce ? -1 : ((now - t0) / 1000) % 30;
     if (tc >= 13 && tc < 20.5) {
       var G = guest(tc - 13, W);
-      if (G.dust > 0 && G.dust < 1) { ctx.save(); ctx.fillStyle = "rgba(170,160,150," + (0.55 * (1 - G.dust)) + ")"; for (var d = 0; d < 5; d++) { ctx.beginPath(); ctx.arc((W * 0.84 + (d - 2) * 9) * dpr, (canvas.height / dpr - 18 - (d % 2) * 6) * dpr, (5 + G.dust * 10 + d) * dpr, 0, 7); ctx.fill(); } ctx.restore(); }
-      var gp = fighter(G, "c", G.facing);
-      if (G.hook) drawHook({ x: gp.nx, y: gp.ny }, G.hook.k, W);
+      if (G.dust > 0 && G.dust < 1) { ctx.save(); ctx.fillStyle = "rgba(170,160,150," + (0.55 * (1 - G.dust)) + ")"; for (var d = 0; d < 5; d++) { ctx.beginPath(); ctx.arc((G.spot + (d - 2) * 9) * dpr, (canvas.height / dpr - 18 - (d % 2) * 6) * dpr, (5 + G.dust * 10 + d) * dpr, 0, 7); ctx.fill(); } ctx.restore(); }
+      // tuppen tegnes bak gjesten (posisjonen til halsen fra forrige bilde), resten foran
+      if (G.hook && FIGHT.neck) drawHook(FIGHT.neck, G.hook.k, W, "back");
+      var gp = fighter(G, "c", G.facing); FIGHT.neck = { x: gp.nx, y: gp.ny };
+      if (G.hook) drawHook(FIGHT.neck, G.hook.k, W, "front");
       if (G.q) { ctx.save(); ctx.font = "900 " + (20 * dpr) + "px system-ui, sans-serif"; ctx.textAlign = "center"; ctx.lineWidth = 4 * dpr; ctx.strokeStyle = C.bg; ctx.fillStyle = C.fg; ctx.strokeText("?", gp.x, gp.y - 2 * dpr); ctx.fillText("?", gp.x, gp.y - 2 * dpr); ctx.restore(); }
     }
     var pa = fighter(S.A, "a", 1), pb = fighter(S.B, "b", -1);
@@ -1482,7 +1485,7 @@ function vOral() {
 
 /* Claude */
 var HAS = { sample: null, downloads: null };
-var APPVER = "2026-12-01 23:09";
+var APPVER = "2026-12-01 23:14";
 var OFFLINE = !(window.claude && window.claude.use); // kjører utenfor Claude, f.eks. som installert app
 function askClaude(meaning) {
   var ss = UI.ss, it = ss.items[ss.i];
