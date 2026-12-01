@@ -426,6 +426,28 @@ document.addEventListener("click", function (e) {
   if (TIP.el && !e.target.closest("#tip")) hideTip();
 }, true);
 
+/* ---------- Brukerens eget kjønn ---------- */
+function meG() { return S.settings.me === "z" ? "z" : "m"; }
+var M2F = null;
+function m2f() {
+  if (M2F) return M2F; M2F = {};
+  LES.adjs.forEach(function (a) { M2F[a.m] = a.f; });
+  LES.verbs.concat(LES.irr).forEach(function (v) { if (v.pm && v.pf) M2F[v.pm] = v.pf; });
+  [["bio", "bila"], ["živ", "živa"], ["mrtav", "mrtva"], ["otišao", "otišla"], ["došao", "došla"], ["izašao", "izašla"], ["zaboravio", "zaboravila"], ["srećan", "srećna"], ["glup", "glupa"]].forEach(function (x) { M2F[x[0]] = x[1]; });
+  return M2F;
+}
+// Gjør faste setninger om «jeg» (sam/nisam) om til hunkjønn når brukeren er kvinne
+function genderize(it) {
+  if (meG() !== "z" || !it || it.parts || it.gz) return it;
+  var map = m2f(), isMe = it.a.some(function (v) { var t = toks(v); return t.indexOf("sam") >= 0 || t.indexOf("nisam") >= 0; });
+  if (!isMe) return it;
+  var rev = {}; Object.keys(map).forEach(function (k) { rev[map[k]] = k; });
+  var conv = function (v) { var t = toks(v); if (t.indexOf("sam") < 0 && t.indexOf("nisam") < 0) return v; return v.split(" ").map(function (w) { return map[w.toLowerCase()] || w; }).join(" "); };
+  var a = it.a.map(conv), used = {}; a.forEach(function (v) { toks(v).forEach(function (w) { used[w] = 1; }); });
+  var d = (it.d || []).map(function (w) { return used[w.toLowerCase()] && rev[w.toLowerCase()] ? rev[w.toLowerCase()] : w; });
+  return Object.assign({}, it, { a: a, d: uniq(d), gz: 1 });
+}
+
 /* ---------- Setningsgenerator ---------- */
 var BITIV = { inf: "biti", ni: "være", np: "er", npa: "var", npp: "vært", pr: ["jesam", "jesi", "jest", "jesmo", "jeste", "jesu"], pm: "bio", pf: "bila", pl: "bili", fs: "bit" };
 var PRON = [["ja", "Jeg", 0, "m"], ["ti", "Du", 1, "m"], ["on", "Han", 2, "m"], ["ona", "Hun", 2, "z"], ["mi", "Vi", 3, "m"], ["vi", "Dere", 4, "m"], ["oni", "De", 5, "m"]];
@@ -631,7 +653,7 @@ var GENOLD = {
   zm: function () { // živ og mrtav bare i naturlige uttrykk
     var n = pickName(), z = n.g === "z", r = Math.floor(Math.random() * 7);
     var L = [
-      { no: "Jeg lever fortsatt.", a: ["još sam živ", "ja sam još živ"], d: ["živa", "je", "mrtav"], x: "Još sam živ: jeg er fortsatt i live. Du snakker om deg selv, så hankjønn." },
+      { no: "Jeg lever fortsatt.", a: ["još sam živ", "ja sam još živ"], d: ["živa", "je", "mrtav"], x: "Još sam živ: jeg er fortsatt i live. Om deg selv følger adjektivet ditt kjønn." },
       { no: n.b + " lever fortsatt.", a: [n.b + " je još " + (z ? "živa" : "živ")], d: [z ? "živ" : "živa", "živo", "sam"], x: n.b + " er " + GN[n.g][2] + ": " + (z ? "živa" : "živ") + "." },
       { no: "Jeg er dødstrøtt.", a: ["mrtav sam umoran", "ja sam mrtav umoran"], d: ["mrtva", "umorna", "je"], x: "Mrtav umoran: dødstrøtt. Begge adjektivene bøyes: mrtva umorna om en kvinne." },
       { no: n.b + " er dødstrøtt.", a: [n.b + " je " + (z ? "mrtva umorna" : "mrtav umoran")], d: [z ? "mrtav" : "mrtva", z ? "umoran" : "umorna", "sam"], x: "Begge adjektivene følger kjønnet: " + (z ? "mrtva umorna." : "mrtav umoran.") },
@@ -664,12 +686,13 @@ var GENOLD = {
 function errRate(tag) { var l = S.logs.s.filter(function (x) { return x[7] === tag; }).slice(-40); if (l.length < 3) return 0.3; return l.filter(function (x) { return !x[3]; }).length / l.length; }
 function uxErr() { var l = S.logs.s.filter(function (x) { return x[9]; }).slice(-40); if (l.length < 3) return 0.3; return l.filter(function (x) { return !x[3]; }).length / l.length; }
 function genItem(L, lv) {
+  PRON[0][3] = meG();
   var focusL = L === "m" ? +pick(Object.keys(S.done)) : L, A = allowedLessons(L), cands = [];
   for (var k = 0; k < 10 && cands.length < 4; k++) { try { var it = FOCUS[focusL](lv, A); if (it && (it.parts ? it.canon.length : it.a.length) && !(it.sig || []).some(function (g) { return S.block[g]; })) cands.push(it); } catch (e) { if (window.console) console.warn(e); } }
   if (!cands.length) cands.push(GENOLD.pres());
   var ws = cands.map(function (c) { return 1 + 3 * errRate(c.f) + (c.ux ? 1 + 3 * uxErr() : 0); }), tot = ws.reduce(function (a, b) { return a + b; }, 0), r = Math.random() * tot, i = 0;
   while (r > ws[i] && i < ws.length - 1) { r -= ws[i]; i++; }
-  var out = cands[i]; out.L = L; out.lvl = lv; out.focusL = focusL; return out;
+  var out = genderize(cands[i]); out.L = L; out.lvl = lv; out.focusL = focusL; return out;
 }
 
 /* ---------- Feilforklaring ---------- */
@@ -738,10 +761,16 @@ var view = $("view");
 function setNav(n) { document.querySelectorAll("nav.bottom button").forEach(function (b) { b.setAttribute("aria-current", b.dataset.nav === n ? "page" : "false"); }); }
 function go(v, arg) { hideTip(); UI.view = v; UI.arg = arg; render(); window.scrollTo(0, 0); }
 function render() {
+  if (!S.settings.me && LES) return vWelcome();
   var v = UI.view, a = UI.arg || {};
   var navMap = { home: "home", cards: "home", lessons: "lessons", lesson: "lessons", sent: "lessons", cases: "lessons", exceptions: "lessons", dialogs: "lessons", dialog: "lessons", drill: "lessons", own: "lessons", oral: "oral", stats: "stats", report: a.kind === "s" ? "lessons" : a.kind === "o" ? "oral" : "home" };
   setNav(navMap[v] || "more");
   ({ home: vHome, cards: vCards, report: vReport, lessons: vLessons, lesson: vLesson, sent: vSent, cases: vCases, exceptions: vExceptions, oral: vOral, stats: vStats, more: vMore, words: vWords, edit: vEdit, leeches: vLeeches, settings: vSettings, backup: vBackup, homescreen: vHomescreen, names: vNames, dialogs: vDialogs, dialog: vDialog, drill: vDrill, own: vOwn })[v]();
+}
+function vWelcome() {
+  setNav("home");
+  view.innerHTML = '<h1>Dobrodošli!</h1><div class="panel"><p>Velkommen til Bosnisk. Ett spørsmål før du begynner:</p><p><b>Hvordan skal appen snakke om deg?</b></p><p class="small muted">På bosnisk følger adjektiv og fortid kjønnet til den som snakker. En mann sier <i>Umoran sam</i> og <i>Bio sam</i>, en kvinne sier <i>Umorna sam</i> og <i>Bila sam</i>. Du kan endre dette senere under Mer → Innstillinger.</p><button class="btn primary big" data-me="m">Som mann · Umoran sam</button><button class="btn primary big" data-me="z">Som kvinne · Umorna sam</button></div>';
+  view.querySelectorAll("[data-me]").forEach(function (b) { b.onclick = function () { S.settings.me = b.dataset.me; S.settings.ts = now(); changed(); go("home"); }; });
 }
 function planBar() { if (!UI.plan) return ""; var st = [["c", "Ordkort"], ["s", "Setninger"], ["o", "Muntlig"]]; return '<div class="plan">Dagens økt: ' + st.map(function (x) { return '<span class="' + (UI.plan.cur === x[0] ? "on" : "") + '">' + x[1] + '</span>'; }).join(" · ") + '</div>'; }
 
@@ -968,7 +997,7 @@ function startSent(L, n) {
 }
 function fillSent() { var ss = UI.ss; while (ss.items.length < ss.n) ss.items.push(genItem(ss.L, lvlOf(ss.L))); }
 function prepItem() {
-  var ss = UI.ss, it = ss.items[ss.i], pool = [];
+  var ss = UI.ss, it = ss.items[ss.i] = genderize(ss.items[ss.i]), pool = [];
   if (it.gen && it.lvl !== lvlOf(ss.L) && !it.again) { it = ss.items[ss.i] = genItem(ss.L, lvlOf(ss.L)); }
   if (it.parts) { it.canon.forEach(function (x) { pool.push(x); }); it.parts.forEach(function (p) { if (p.opt) p.t.forEach(function (x) { if (pool.indexOf(x) < 0) pool.push(x); }); if (p.first) p.first.forEach(function (x) { if (pool.indexOf(x) < 0) pool.push(x); }); p.t.forEach(function (x) { var need = it.canon.filter(function (y) { return y === x; }).length, have = pool.filter(function (y) { return y === x; }).length; if (need > have || have === 0) pool.push(x); }); }); }
   else { var seen = {}; it.a.forEach(function (v) { v.split(" ").forEach(function (w) { var k = w.toLowerCase(); if (!seen[k]) { seen[k] = 1; pool.push(w); } }); }); }
@@ -1083,7 +1112,7 @@ function vOral() {
     if ($("o-go")) $("o-go").onclick = function () { UI.plan = null; startOral(12); };
     return;
   }
-  var it = os.items[os.i];
+  var it = os.items[os.i] = genderize(os.items[os.i]);
   var h = planBar() + '<div class="row" style="justify-content:space-between"><span class="small muted">Muntlig · ' + (os.i + 1) + ' av ' + os.items.length + '</span><button class="btn sm ghost" id="quit">Avslutt</button></div><div class="progress"><div style="width:' + (100 * os.i / os.items.length) + '%"></div></div>';
   h += '<div class="card" style="min-height:260px"><p class="small muted">Si dette høyt på bosnisk:</p><p class="prompt" style="font-size:1.4rem">' + markNames(esc(it.no)) + '</p>';
   if (os.state === "ask") h += '<button class="btn primary big" id="o-show" style="margin-top:auto">Vis svar</button>';
@@ -1260,11 +1289,11 @@ function applyLook() {
 function vSettings() {
   var s = S.settings;
   var seg = function (id, opts, cur) { return '<div class="seg" role="group" id="' + id + '">' + opts.map(function (o) { return '<button type="button" data-v="' + o[0] + '" aria-pressed="' + (cur === o[0]) + '">' + o[1] + '</button>'; }).join("") + '</div>'; };
-  view.innerHTML = '<button class="linkbtn" id="back">← Mer</button><h1>Innstillinger</h1><div class="panel"><h2>Palett</h2>' + seg("pal", [["neretva", "Neretva"], ["bascarsija", "Baščaršija"], ["crvena", "Crvena"]], s.palette) + '<h2>Tema</h2>' + seg("thm", [["system", "System"], ["light", "Lys"], ["dark", "Mørk"]], s.theme) + '</div>' +
+  view.innerHTML = '<button class="linkbtn" id="back">← Mer</button><h1>Innstillinger</h1><div class="panel"><h2>Palett</h2>' + seg("pal", [["neretva", "Neretva"], ["bascarsija", "Baščaršija"], ["crvena", "Crvena"]], s.palette) + '<h2>Tema</h2>' + seg("thm", [["system", "System"], ["light", "Lys"], ["dark", "Mørk"]], s.theme) + '<h2>Jeg er</h2>' + seg("me", [["m", "Mann · umoran sam"], ["z", "Kvinne · umorna sam"]], s.me || "m") + '</div>' +
     '<form class="panel" id="sf"><label class="f">Nye ord per dag<input type="number" id="s-new" min="1" max="100" value="' + s.newPerDay + '"></label><label class="f">Antall glipp før et ord regnes som vanskelig<input type="number" id="s-leech" min="3" max="20" value="' + s.leech + '"></label><label class="f">Navneboble: grunntid i millisekunder<input type="number" id="s-tb" min="300" max="5000" step="100" value="' + s.tipBase + '"></label><label class="f">Navneboble: ekstra tid per tegn (ms)<input type="number" id="s-tc" min="0" max="200" step="5" value="' + s.tipChar + '"></label><button class="btn primary" type="submit">Lagre</button></form>';
   $("back").onclick = function () { go("more"); };
   function segH(id, key) { $(id).querySelectorAll("button").forEach(function (b) { b.onclick = function () { s[key] = b.dataset.v; s.ts = now(); applyLook(); changed(); render(); }; }); }
-  segH("pal", "palette"); segH("thm", "theme");
+  segH("pal", "palette"); segH("thm", "theme"); segH("me", "me");
   $("sf").onsubmit = function (e) { e.preventDefault(); s.newPerDay = Math.max(1, Math.min(100, +$("s-new").value || 15)); s.leech = Math.max(3, Math.min(20, +$("s-leech").value || 8)); s.tipBase = Math.max(300, Math.min(5000, +$("s-tb").value || 800)); s.tipChar = Math.max(0, Math.min(200, +$("s-tc").value || 0)); s.ts = now(); changed(); toast("Lagret"); };
 }
 function vBackup() {
@@ -1412,7 +1441,7 @@ function vOwn() {
   view.querySelectorAll("[data-k]").forEach(function (b) { b.onclick = function () { var i = $("own-t"), s = i.selectionStart || i.value.length; i.value = i.value.slice(0, s) + b.dataset.k + i.value.slice(i.selectionEnd || s); UI.ownText = i.value; i.focus(); i.selectionStart = i.selectionEnd = s + b.dataset.k.length; }; });
   if ($("own-go")) $("own-go").onclick = function () {
     var text = $("own-t").value.trim(); if (!text) { toast("Skriv minst én setning først."); return; }
-    var prompt = "Du er lærer i bosnisk (ijekavisk standard) for en nordmann (mann) som lærer kasus og grammatikk." + (UI.ownTask ? "\nOppgaven han fikk: «" + UI.ownTask + "»" : "") + "\nHan skrev:\n«" + text + "»\nFor hver setning, nummerert:\n1) Skriv setningen rettet (eller si at den er riktig).\n2) Oversett det han faktisk skrev så ordrett som mulig til norsk, slik at han ser hva det betyr, og si om det gir mening.\n3) Forklar feilene kort (kasus, kjønn, verbform, ordstilling).\nAvslutt med én setning om hva han bør øve mer på. Skriv ren tekst uten markdown, på norsk.";
+    var hn = meG() === "z" ? "hun" : "han", prompt = "Du er lærer i bosnisk (ijekavisk standard) for en nordmann (" + (meG() === "z" ? "kvinne" : "mann") + ") som lærer kasus og grammatikk. Når eleven skriver om seg selv, skal adjektiv og fortid stå i " + (meG() === "z" ? "hunkjønn" : "hankjønn") + "." + (UI.ownTask ? "\nOppgaven " + hn + " fikk: «" + UI.ownTask + "»" : "") + "\n" + cap(hn) + " skrev:\n«" + text + "»\nFor hver setning, nummerert:\n1) Skriv setningen rettet (eller si at den er riktig).\n2) Oversett det " + hn + " faktisk skrev så ordrett som mulig til norsk, slik at " + hn + " ser hva det betyr, og si om det gir mening.\n3) Forklar feilene kort (kasus, kjønn, verbform, ordstilling).\nAvslutt med én setning om hva " + hn + " bør øve mer på. Skriv ren tekst uten markdown, på norsk.";
     UI.ownOut = "Claude leser …"; render();
     HAS.sample(prompt, { modelTier: "default", onText: function (e) { UI.ownOut = e.text; var o = $("own-out"); if (o) o.textContent = e.text; } }).then(function (r) {
       UI.ownOut = r.text; S.own.push({ t: now(), text: text, task: UI.ownTask || "", reply: r.text }); if (S.own.length > 50) S.own = S.own.slice(-50); changed(); if (UI.view === "own") render();
