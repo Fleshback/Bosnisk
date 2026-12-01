@@ -538,967 +538,967 @@ desno ; til høyre ; d ; ex=Kuća je desno.|Huset er til høyre.
 odmah ; med en gang ; d ; ex=Dođi odmah!|Kom med en gang!
 rano ; tidlig ; d ; ex=Ustajem rano.|Jeg står opp tidlig.
 rijetko ; sjelden ; d ; ek=retko ; ex=Rijetko pijem.|Jeg drikker sjelden.
-jučer ; i går ; d ; nt=Kroatisk form. Bosnisk: juče.
-prekosutra ; i overmorgen ; d
-prekjuče ; i forgårs ; d ; nt=Også prekjučer.
-najviše ; mest ; d
-najmanje ; minst ; d
+jučer ; i går ; d ; nt=Kroatisk form. Bosnisk: juče. ; ex=Jučer sam bio kod kuće.|I går var jeg hjemme.
+prekosutra ; i overmorgen ; d ; ex=Vidimo se prekosutra.|Vi ses i overmorgen.
+prekjuče ; i forgårs ; d ; nt=Også prekjučer. ; ex=Stigao je prekjuče.|Han kom i forgårs.
+najviše ; mest ; d ; ex=Najviše volim kafu.|Jeg liker kaffe best.
+najmanje ; minst ; d ; ex=Najmanje dva sata.|Minst to timer.
 sasvim ; helt ; d ; ex=Sasvim sam siguran.|Jeg er helt sikker.
-skroz ; helt; fullstendig ; d ; nt=Dagligtale.
-odavno ; for lenge siden ; d
-nedavno ; nylig ; d
-napokon ; endelig ; d
-odjednom ; plutselig ; d
-iznenada ; uventet ; d
-slučajno ; tilfeldigvis ; d
-srećom ; heldigvis ; d
-nažalost ; dessverre ; d
-uglavnom ; for det meste ; d
-naime ; nemlig ; d
-također ; også ; d ; nt=Kroatisk form. Bosnisk og serbisk: takođe.
+skroz ; helt; fullstendig ; d ; nt=Dagligtale. ; ex=Skroz sam mokar.|Jeg er helt gjennomvåt.
+odavno ; for lenge siden ; d ; ex=Odavno te nisam vidio.|Jeg har ikke sett deg på lenge.
+nedavno ; nylig ; d ; ex=Nedavno sam bio u Sarajevu.|Jeg var nylig i Sarajevo.
+napokon ; endelig ; d ; ex=Napokon si došao!|Endelig kom du!
+odjednom ; plutselig ; d ; ex=Odjednom je počela kiša.|Plutselig begynte det å regne.
+iznenada ; uventet ; d ; ex=Iznenada je umro.|Han døde uventet.
+slučajno ; tilfeldigvis ; d ; ex=Sreli smo se slučajno.|Vi møttes tilfeldigvis.
+srećom ; heldigvis ; d ; ex=Srećom, niko nije povrijeđen.|Heldigvis ble ingen skadet.
+nažalost ; dessverre ; d ; ex=Nažalost, ne mogu doći.|Dessverre kan jeg ikke komme.
+uglavnom ; for det meste ; d ; ex=Uglavnom radim kod kuće.|Jeg jobber for det meste hjemmefra.
+naime ; nemlig ; d ; ex=Kasnim, naime, autobus nije došao.|Jeg er sen, bussen kom nemlig ikke.
+također ; også ; d ; nt=Kroatisk form. Bosnisk og serbisk: takođe. ; ex=I ja također.|Jeg også.
 eto ; der ser du ; x ; ex=Eto, rekao sam ti.|Der ser du, jeg sa det.
 eno ; der borte er ; x ; ex=Eno ga!|Der er han!
-jao ; au; å nei ; x
-živjeli ; skål! ; x ; ek=živeli
-izvolite ; vær så god ; x ; nt=Høflig eller til flere. Til én du kjenner: izvoli.
-dobrodošli ; velkommen ; x
-sretno ; lykke til ; x
-čestitam ; gratulerer ; x
-prijatno ; god appetitt ; x ; nt=Også: «Prijatno!» når man går.
-doviđenja ; ha det ; x ; nt=Skrives også «do viđenja».
-ćao ; hei; ha det ; x
-vidimo se ; vi ses ; x
-dobro jutro ; god morgen ; x
-dobar dan ; god dag ; x
-dobro veče ; god kveld ; x
-nema na čemu ; ingen årsak ; x
-molim te ; vær så snill ; x
-jebote ; faen ; x ; nt=Vulgært.
-kvragu ; pokker; faen ; x ; nt=Banneord, mildt.
-prokletstvo ; forbannet; faen ; x ; nt=Banneord.
-govno ; dritt ; n:s ; nt=Vulgært.
-kreten ; idiot ; n:m ; an ; nt=Skjellsord.
-budala ; tosk ; n:z ; an ; nt=Skjellsord. Hunkjønnsord, men brukes om alle.
-idiot ; idiot ; n:m ; an ; nt=Skjellsord.
-majmun ; ape ; n:m ; an ; nt=Også skjellsord.
-pička ; fitte ; n:z ; nt=Svært vulgært. Brukes også som skjellsord.
-kurva ; hore ; n:z ; an ; nt=Svært vulgært.
-šupak ; drittsekk ; n:m ; st=šupk ; an ; nt=Vulgært. Flyktig a: šupka.
-seronja ; drittsekk; feiging ; n:m ; an ; nt=Vulgært. Hankjønn på -a.
-prokleti ; forbannet ; a
-jedanaest ; elleve ; t
-dvanaest ; tolv ; t
-trinaest ; tretten ; t
-četrnaest ; fjorten ; t
-petnaest ; femten ; t
-šesnaest ; seksten ; t
-sedamnaest ; sytten ; t
-osamnaest ; atten ; t
-devetnaest ; nitten ; t
-dvadeset ; tjue ; t
-trideset ; tretti ; t
-četrdeset ; førti ; t
-pedeset ; femti ; t
-šezdeset ; seksti ; t
-sedamdeset ; sytti ; t
-osamdeset ; åtti ; t
-devedeset ; nitti ; t
-dvjesto ; to hundre ; t ; ek=dvesta
-milion ; million ; t ; nt=Kroatisk: milijun.
-treći ; tredje ; a
-četvrti ; fjerde ; a
-peti ; femte ; a
-muškarac ; mann ; n:m ; st=muškarc ; an ; cat=pe ; nd=mannen ; ux=flykt ; nt=Flyktig a: muškarca. Instr: muškarcem.
-dečko ; gutt; kjæreste ; n:m ; an ; ux=m-o ; nt=Hankjønn på -o: dečka, dečku.
-cura ; jente; kjæreste ; n:z ; an ; cat=pe ; nd=jenta
-komšija ; nabo ; n:m ; an ; ux=m-a ; cat=pe ; nd=naboen ; nt=Hankjønn på -a. Brukes i Bosnia og Serbia. Kroatisk: susjed.
-susjed ; nabo ; n:m ; an ; ek=sused
-gost ; gjest ; n:m ; an ; pl=gosti
-supruga ; kone; ektefelle ; n:z ; an ; cat=pe ; nd=kona
-suprug ; ektemann ; n:m ; an
-kćerka ; datter ; n:z ; an ; cat=pe ; nd=datteren ; nt=Også kći (gen kćeri). ; ns
-unuk ; barnebarn (gutt) ; n:m ; an
-unuka ; barnebarn (jente) ; n:z ; an
-baka ; bestemor ; n:z ; an ; ns ; cat=pe ; nd=bestemor
-djed ; bestefar ; n:m ; an ; ek=deda ; nt=Dagligtale også «djedo» og «deda».
-tetka ; tante ; n:z ; an ; nt=Dat/lok: tetki. ; ns
-ujak ; onkel (morbror) ; n:m ; st=ujk ; an ; ux=flykt
-stric ; onkel (farbror) ; n:m ; an ; nt=Instr: stricem.
-rođak ; fetter; slektning ; n:m ; st=rođk ; an ; ux=flykt
-učitelj ; lærer ; n:m ; an ; cat=pe ; nd=læreren ; ux=em
-učiteljica ; lærerinne ; n:z ; an
-student ; student ; n:m ; an
-radnik ; arbeider ; n:m ; an
-vojnik ; soldat ; n:m ; an
-vojska ; hær ; n:z
-advokat ; advokat ; n:m ; an
-sudija ; dommer ; n:m ; an ; ux=m-a ; nt=Hankjønn på -a. Kroatisk: sudac.
-heroj ; helt ; n:m ; an
-vlasnik ; eier ; n:m ; an
-general ; general ; n:m ; an
-kraljica ; dronning ; n:z ; an
-dama ; dame ; n:z ; an
-ubica ; morder ; n:m ; an ; ux=m-a ; nt=Hankjønn på -a. Kroatisk: ubojica.
-žrtva ; offer ; n:z ; an
-detektiv ; detektiv ; n:m ; an
-agent ; agent ; n:m ; an
-partner ; partner ; n:m ; an
-grupa ; gruppe ; n:z
-tim ; lag; team ; n:m
-korak ; skritt ; n:m ; st=korak ; nt=Gen: koraka.
-vatra ; ild ; n:z
-ured ; kontor ; n:m ; nt=Også kancelarija.
-kancelarija ; kontor ; n:z ; cat=pl ; nd=på kontoret ; ndir=til kontoret
-sud ; domstol ; n:m
-metak ; kule (skudd) ; n:m ; st=metk ; ux=flykt
-kamion ; lastebil ; n:m
-tišina ; stillhet ; n:z
-prošlost ; fortid ; n:z ; ux=z-kons
-ubistvo ; drap ; n:s ; nt=Kroatisk: ubojstvo.
-zločin ; forbrytelse ; n:m
-droga ; narkotika ; n:z
-dokaz ; bevis ; n:m
-informacija ; informasjon ; n:z
-adresa ; adresse ; n:z
-ugovor ; kontrakt ; n:m
+jao ; au; å nei ; x ; ex=Jao, boli me!|Au, det gjør vondt!
+živjeli ; skål! ; x ; ek=živeli ; ex=Živjeli! Za prijateljstvo!|Skål! For vennskapet!
+izvolite ; vær så god ; x ; nt=Høflig eller til flere. Til én du kjenner: izvoli. ; ex=Izvolite, sjedite.|Vær så god, sett Dem.
+dobrodošli ; velkommen ; x ; ex=Dobrodošli u Sarajevo!|Velkommen til Sarajevo!
+sretno ; lykke til ; x ; ex=Sretno na ispitu!|Lykke til på eksamen!
+čestitam ; gratulerer ; x ; ex=Čestitam na novom poslu!|Gratulerer med ny jobb!
+prijatno ; god appetitt ; x ; nt=Også: «Prijatno!» når man går. ; ex=Prijatno! Hrana izgleda odlično.|God appetitt! Maten ser fantastisk ut.
+doviđenja ; ha det ; x ; nt=Skrives også «do viđenja». ; ex=Doviđenja i hvala!|Ha det, og takk!
+ćao ; hei; ha det ; x ; ex=Ćao, vidimo se sutra!|Ha det, vi ses i morgen!
+vidimo se ; vi ses ; x ; ex=Vidimo se u petak.|Vi ses på fredag.
+dobro jutro ; god morgen ; x ; ex=Dobro jutro, kako si spavao?|God morgen, hvordan sov du?
+dobar dan ; god dag ; x ; ex=Dobar dan, gospođo.|God dag, frue.
+dobro veče ; god kveld ; x ; ex=Dobro veče, izvolite.|God kveld, vær så god.
+nema na čemu ; ingen årsak ; x ; ex=Hvala! — Nema na čemu.|Takk! – Ingen årsak.
+molim te ; vær så snill ; x ; ex=Dodaj mi so, molim te.|Send meg saltet, er du snill.
+jebote ; faen ; x ; nt=Vulgært. ; ex=Jebote, opet kasnim!|Faen, jeg er sen igjen!
+kvragu ; pokker; faen ; x ; nt=Banneord, mildt. ; ex=Kvragu, zaboravio sam ključ.|Pokker, jeg glemte nøkkelen.
+prokletstvo ; forbannet; faen ; x ; nt=Banneord. ; ex=Prokletstvo, auto ne radi!|Faen, bilen virker ikke!
+govno ; dritt ; n:s ; nt=Vulgært. ; ex=To je govno od filma.|Det er en dritt film.
+kreten ; idiot ; n:m ; an ; nt=Skjellsord. ; ex=Ne budi kreten.|Ikke vær en idiot.
+budala ; tosk ; n:z ; an ; nt=Skjellsord. Hunkjønnsord, men brukes om alle. ; ex=Kakva budala!|For en tosk!
+idiot ; idiot ; n:m ; an ; nt=Skjellsord. ; ex=Vozi kao idiot.|Han kjører som en idiot.
+majmun ; ape ; n:m ; an ; nt=Også skjellsord. ; ex=U zoološkom vrtu ima majmun.|Det er en ape i dyrehagen.
+pička ; fitte ; n:z ; nt=Svært vulgært. Brukes også som skjellsord. ; ex=To je vulgarna riječ, pazi s njom.|Det er et vulgært ord, vær forsiktig med det.
+kurva ; hore ; n:z ; an ; nt=Svært vulgært. ; ex=To je jaka psovka.|Det er et grovt skjellsord.
+šupak ; drittsekk ; n:m ; st=šupk ; an ; nt=Vulgært. Flyktig a: šupka. ; ex=Kakav šupak!|For en drittsekk!
+seronja ; drittsekk; feiging ; n:m ; an ; nt=Vulgært. Hankjønn på -a. ; ex=Ne budi seronja.|Ikke vær en drittsekk.
+prokleti ; forbannet ; a ; ex=Gdje je taj prokleti ključ?|Hvor er den forbanna nøkkelen?
+jedanaest ; elleve ; t ; ex=Imam jedanaest godina.|Jeg er elleve år.
+dvanaest ; tolv ; t ; ex=Dođi u dvanaest.|Kom klokka tolv.
+trinaest ; tretten ; t ; ex=U razredu je trinaest djece.|Det er tretten barn i klassen.
+četrnaest ; fjorten ; t ; ex=Četrnaest dana odmora.|Fjorten dager ferie.
+petnaest ; femten ; t ; ex=Čekam petnaest minuta.|Jeg har ventet i femten minutter.
+šesnaest ; seksten ; t ; ex=Ima šesnaest godina.|Hun er seksten år.
+sedamnaest ; sytten ; t ; ex=Autobus broj sedamnaest.|Buss nummer sytten.
+osamnaest ; atten ; t ; ex=Sa osamnaest godina.|Som attenåring.
+devetnaest ; nitten ; t ; ex=Devetnaest maraka.|Nitten mark.
+dvadeset ; tjue ; t ; ex=Dvadeset ljudi je došlo.|Tjue personer kom.
+trideset ; tretti ; t ; ex=Imam trideset godina.|Jeg er tretti år.
+četrdeset ; førti ; t ; ex=Četrdeset minuta hoda.|Førti minutters gange.
+pedeset ; femti ; t ; ex=Pedeset maraka, molim.|Femti mark, takk.
+šezdeset ; seksti ; t ; ex=Moj otac ima šezdeset godina.|Faren min er seksti år.
+sedamdeset ; sytti ; t ; ex=Baka ima sedamdeset godina.|Bestemor er sytti år.
+osamdeset ; åtti ; t ; ex=Osamdeset kilometara.|Åtti kilometer.
+devedeset ; nitti ; t ; ex=Devedeset posto.|Nitti prosent.
+dvjesto ; to hundre ; t ; ek=dvesta ; ex=Dvjesto metara odavde.|To hundre meter herfra.
+milion ; million ; t ; nt=Kroatisk: milijun. ; ex=Hvala milion puta!|Tusen takk!
+treći ; tredje ; a ; ex=Ovo je moj treći put ovdje.|Dette er tredje gang jeg er her.
+četvrti ; fjerde ; a ; ex=Živim na četvrtom spratu.|Jeg bor i fjerde etasje.
+peti ; femte ; a ; ex=Peti dan zaredom pada kiša.|Det regner for femte dag på rad.
+muškarac ; mann ; n:m ; st=muškarc ; an ; cat=pe ; nd=mannen ; ux=flykt ; nt=Flyktig a: muškarca. Instr: muškarcem. ; ex=Ko je onaj muškarac?|Hvem er den mannen?
+dečko ; gutt; kjæreste ; n:m ; an ; ux=m-o ; nt=Hankjønn på -o: dečka, dečku. ; ex=Njen dečko je iz Mostara.|Kjæresten hennes er fra Mostar.
+cura ; jente; kjæreste ; n:z ; an ; cat=pe ; nd=jenta ; ex=Ona je fina cura.|Hun er en hyggelig jente.
+komšija ; nabo ; n:m ; an ; ux=m-a ; cat=pe ; nd=naboen ; nt=Hankjønn på -a. Brukes i Bosnia og Serbia. Kroatisk: susjed. ; ex=Moj komšija ima psa.|Naboen min har hund.
+susjed ; nabo ; n:m ; an ; ek=sused ; ex=Susjed nam je pomogao.|Naboen hjalp oss.
+gost ; gjest ; n:m ; an ; pl=gosti ; ex=Imamo goste večeras.|Vi har gjester i kveld.
+supruga ; kone; ektefelle ; n:z ; an ; cat=pe ; nd=kona ; ex=Ovo je moja supruga.|Dette er kona mi.
+suprug ; ektemann ; n:m ; an ; ex=Njen suprug radi u bolnici.|Mannen hennes jobber på sykehuset.
+kćerka ; datter ; n:z ; an ; cat=pe ; nd=datteren ; nt=Også kći (gen kćeri). ; ns ; ex=Njihova kćerka studira.|Datteren deres studerer.
+unuk ; barnebarn (gutt) ; n:m ; an ; ex=Baka voli svog unuka.|Bestemor er glad i barnebarnet sitt.
+unuka ; barnebarn (jente) ; n:z ; an ; ex=Moja unuka ima pet godina.|Barnebarnet mitt er fem år.
+baka ; bestemor ; n:z ; an ; ns ; cat=pe ; nd=bestemor ; ex=Idem kod bake.|Jeg skal til bestemor.
+djed ; bestefar ; n:m ; an ; ek=deda ; nt=Dagligtale også «djedo» og «deda». ; ex=Djed priča priče iz rata.|Bestefar forteller historier fra krigen.
+tetka ; tante ; n:z ; an ; nt=Dat/lok: tetki. ; ns ; ex=Tetka živi u Tuzli.|Tante bor i Tuzla.
+ujak ; onkel (morbror) ; n:m ; st=ujk ; an ; ux=flykt ; ex=Ujak je došao iz Njemačke.|Onkel kom fra Tyskland.
+stric ; onkel (farbror) ; n:m ; an ; nt=Instr: stricem. ; ex=Stric ima kafanu.|Onkel har en kafé.
+rođak ; fetter; slektning ; n:m ; st=rođk ; an ; ux=flykt ; ex=Moj rođak radi u Norveškoj.|Fetteren min jobber i Norge.
+učitelj ; lærer ; n:m ; an ; cat=pe ; nd=læreren ; ux=em ; ex=Učitelj nam je dao zadatak.|Læreren ga oss en oppgave.
+učiteljica ; lærerinne ; n:z ; an ; ex=Učiteljica je strpljiva.|Lærerinnen er tålmodig.
+student ; student ; n:m ; an ; ex=On je student medicine.|Han er medisinstudent.
+radnik ; arbeider ; n:m ; an ; ex=Radnici grade novu zgradu.|Arbeiderne bygger en ny bygning.
+vojnik ; soldat ; n:m ; an ; ex=Djed je bio vojnik.|Bestefar var soldat.
+vojska ; hær ; n:z ; ex=Bio je u vojsci godinu dana.|Han var i militæret i et år.
+advokat ; advokat ; n:m ; an ; ex=Treba mi dobar advokat.|Jeg trenger en god advokat.
+sudija ; dommer ; n:m ; an ; ux=m-a ; nt=Hankjønn på -a. Kroatisk: sudac. ; ex=Sudija je donio odluku.|Dommeren tok en beslutning.
+heroj ; helt ; n:m ; an ; ex=Ti si moj heroj!|Du er helten min!
+vlasnik ; eier ; n:m ; an ; ex=Ko je vlasnik ovog auta?|Hvem eier denne bilen?
+general ; general ; n:m ; an ; ex=General je dao naređenje.|Generalen ga en ordre.
+kraljica ; dronning ; n:z ; an ; ex=Kraljica živi u dvorcu.|Dronningen bor i et slott.
+dama ; dame ; n:z ; an ; ex=Ona je prava dama.|Hun er en ekte dame.
+ubica ; morder ; n:m ; an ; ux=m-a ; nt=Hankjønn på -a. Kroatisk: ubojica. ; ex=Policija traži ubicu.|Politiet leter etter morderen.
+žrtva ; offer ; n:z ; an ; ex=Žrtva je u bolnici.|Offeret er på sykehuset.
+detektiv ; detektiv ; n:m ; an ; ex=Detektiv je riješio slučaj.|Detektiven løste saken.
+agent ; agent ; n:m ; an ; ex=On je tajni agent.|Han er hemmelig agent.
+partner ; partner ; n:m ; an ; ex=Moj poslovni partner.|Forretningspartneren min.
+grupa ; gruppe ; n:z ; ex=Putujemo u grupi.|Vi reiser i gruppe.
+tim ; lag; team ; n:m ; ex=Naš tim je pobijedio.|Laget vårt vant.
+korak ; skritt ; n:m ; st=korak ; nt=Gen: koraka. ; ex=Korak po korak.|Steg for steg.
+vatra ; ild ; n:z ; ex=Sjedimo kraj vatre.|Vi sitter ved bålet.
+ured ; kontor ; n:m ; nt=Også kancelarija. ; ex=Ured je na drugom spratu.|Kontoret er i andre etasje.
+kancelarija ; kontor ; n:z ; cat=pl ; nd=på kontoret ; ndir=til kontoret ; ex=Šef je u kancelariji.|Sjefen er på kontoret.
+sud ; domstol ; n:m ; ex=Vidimo se na sudu!|Vi ses i retten!
+metak ; kule (skudd) ; n:m ; st=metk ; ux=flykt ; ex=Jedan metak, jedan pogodak.|Ett skudd, én treff.
+kamion ; lastebil ; n:m ; ex=Kamion blokira ulicu.|En lastebil sperrer gata.
+tišina ; stillhet ; n:z ; ex=Tišina, molim!|Stille, takk!
+prošlost ; fortid ; n:z ; ux=z-kons ; ex=To je prošlost.|Det er fortid.
+ubistvo ; drap ; n:s ; nt=Kroatisk: ubojstvo. ; ex=Policija istražuje ubistvo.|Politiet etterforsker et drap.
+zločin ; forbrytelse ; n:m ; ex=To je težak zločin.|Det er en alvorlig forbrytelse.
+droga ; narkotika ; n:z ; ex=Droga je opasna.|Narkotika er farlig.
+dokaz ; bevis ; n:m ; ex=Nemamo dokaza.|Vi har ingen bevis.
+informacija ; informasjon ; n:z ; ex=Treba mi više informacija.|Jeg trenger mer informasjon.
+adresa ; adresse ; n:z ; ex=Koja je tvoja adresa?|Hva er adressen din?
+ugovor ; kontrakt ; n:m ; ex=Potpisao sam ugovor.|Jeg skrev under kontrakten.
 račun ; regning; konto ; n:m ; ex=Račun, molim.|Regningen, takk.
-kartica ; kort (bank) ; n:z
-karta ; billett; kart ; n:z
-kutija ; eske ; n:z ; cat=th ; nd=eska
-papir ; papir ; n:m
-olovka ; blyant; penn ; n:z ; cat=th ; nd=pennen ; ux=sib ; nt=Dat/lok: olovci.
-stolica ; stol (å sitte på) ; n:z ; cat=th ; nd=stolen
-prozor ; vindu ; n:m ; cat=th ; nd=vinduet
-zid ; vegg ; n:m
-pod ; gulv ; n:m ; nt=Ikke forveksle med preposisjonen pod (under).
-krov ; tak ; n:m
-kuhinja ; kjøkken ; n:z ; cat=pl ; nd=på kjøkkenet ; ndir=inn på kjøkkenet
-kupatilo ; bad (rom) ; n:s ; cat=pl ; nd=på badet ; ndir=inn på badet ; nt=Kroatisk: kupaonica.
-vrt ; hage ; n:m ; cat=pl ; nd=i hagen ; ndir=ut i hagen
-dvorište ; gårdsplass ; n:s
-zgrada ; bygning ; n:z
-ulaz ; inngang ; n:m
-izlaz ; utgang ; n:m
+kartica ; kort (bank) ; n:z ; ex=Mogu li platiti karticom?|Kan jeg betale med kort?
+karta ; billett; kart ; n:z ; ex=Kupio sam kartu za voz.|Jeg kjøpte togbillett.
+kutija ; eske ; n:z ; cat=th ; nd=eska ; ex=Kutija je prazna.|Esken er tom.
+papir ; papir ; n:m ; ex=Daj mi list papira.|Gi meg et ark.
+olovka ; blyant; penn ; n:z ; cat=th ; nd=pennen ; ux=sib ; nt=Dat/lok: olovci. ; ex=Imaš li olovku?|Har du en penn?
+stolica ; stol (å sitte på) ; n:z ; cat=th ; nd=stolen ; ex=Sjedi na stolicu.|Sett deg på stolen.
+prozor ; vindu ; n:m ; cat=th ; nd=vinduet ; ex=Otvori prozor, vruće je.|Åpne vinduet, det er varmt.
+zid ; vegg ; n:m ; ex=Slika visi na zidu.|Bildet henger på veggen.
+pod ; gulv ; n:m ; nt=Ikke forveksle med preposisjonen pod (under). ; ex=Ključ je pao na pod.|Nøkkelen falt på gulvet.
+krov ; tak ; n:m ; ex=Mačka je na krovu.|Katten er på taket.
+kuhinja ; kjøkken ; n:z ; cat=pl ; nd=på kjøkkenet ; ndir=inn på kjøkkenet ; ex=Mama je u kuhinji.|Mamma er på kjøkkenet.
+kupatilo ; bad (rom) ; n:s ; cat=pl ; nd=på badet ; ndir=inn på badet ; nt=Kroatisk: kupaonica. ; ex=Kupatilo je zauzeto.|Badet er opptatt.
+vrt ; hage ; n:m ; cat=pl ; nd=i hagen ; ndir=ut i hagen ; ex=Djed radi u vrtu.|Bestefar jobber i hagen.
+dvorište ; gårdsplass ; n:s ; ex=Djeca se igraju u dvorištu.|Barna leker på gårdsplassen.
+zgrada ; bygning ; n:z ; ex=Živim u ovoj zgradi.|Jeg bor i denne bygningen.
+ulaz ; inngang ; n:m ; ex=Ulaz je sa strane.|Inngangen er på siden.
+izlaz ; utgang ; n:m ; ex=Gdje je izlaz?|Hvor er utgangen?
 most ; bru ; n:m ; ex=Stari most je u Mostaru.|Den gamle brua er i Mostar.
-rijeka ; elv ; n:z ; ek=reka ; ux=sib ; nt=Dat/lok: rijeci.
-jezero ; innsjø ; n:s
-planina ; fjell ; n:z ; cat=pl ; prep=na ; nd=på fjellet ; ndir=til fjells
-šuma ; skog ; n:z ; cat=pl ; nd=i skogen ; ndir=til skogen
-polje ; jorde; felt ; n:s
-nebo ; himmel ; n:s
-zvijezda ; stjerne ; n:z ; ek=zvezda
+rijeka ; elv ; n:z ; ek=reka ; ux=sib ; nt=Dat/lok: rijeci. ; ex=Neretva je lijepa rijeka.|Neretva er en vakker elv.
+jezero ; innsjø ; n:s ; ex=Kupamo se u jezeru.|Vi bader i innsjøen.
+planina ; fjell ; n:z ; cat=pl ; prep=na ; nd=på fjellet ; ndir=til fjells ; ex=Idemo na planinu Igman.|Vi drar til fjellet Igman.
+šuma ; skog ; n:z ; cat=pl ; nd=i skogen ; ndir=til skogen ; ex=Šetamo kroz šumu.|Vi går tur gjennom skogen.
+polje ; jorde; felt ; n:s ; ex=Krave su na polju.|Kyrne står på jordet.
+nebo ; himmel ; n:s ; ex=Nebo je plavo.|Himmelen er blå.
+zvijezda ; stjerne ; n:z ; ek=zvezda ; ex=Vidiš li onu zvijezdu?|Ser du den stjernen?
 kiša ; regn ; n:z ; ex=Pada kiša.|Det regner.
 snijeg ; snø ; n:m ; ek=sneg ; ex=Pada snijeg.|Det snør.
-vjetar ; vind ; n:m ; st=vjetr ; ek=vetar ; ux=flykt
-zima ; vinter ; n:z ; nt=Zimi = om vinteren.
-ljeto ; sommer ; n:s ; ek=leto ; nt=Ljeti = om sommeren.
-proljeće ; vår ; n:s ; ek=proleće
-jesen ; høst ; n:z ; ux=z-kons ; nt=Hunkjønn på konsonant: na jesen.
-ponedjeljak ; mandag ; n:m ; st=ponedjeljk ; ek=ponedeljak ; ux=flykt
-utorak ; tirsdag ; n:m ; st=utork ; ux=flykt
-srijeda ; onsdag ; n:z ; ek=sreda
-četvrtak ; torsdag ; n:m ; st=četvrtk ; ux=flykt
-subota ; lørdag ; n:z
-nedjelja ; søndag; uke ; n:z ; ek=nedelja
-vikend ; helg ; n:m
-praznik ; høytid; fridag ; n:m
-odmor ; ferie; hvile ; n:m
-putovanje ; reise ; n:s
-voz ; tog ; n:m ; nt=Kroatisk: vlak.
-autobus ; buss ; n:m
-taksi ; taxi ; n:m
-stanica ; stasjon; holdeplass ; n:z ; cat=pl ; prep=na ; nd=på stasjonen ; ndir=til stasjonen
-aerodrom ; flyplass ; n:m ; cat=pl ; prep=na ; nd=på flyplassen ; ndir=til flyplassen
-pasoš ; pass ; n:m ; nt=Kroatisk: putovnica.
-granica ; grense ; n:z
-država ; stat; land ; n:z
-narod ; folk ; n:m
-vlada ; regjering ; n:z
-predsjednik ; president ; n:m ; an ; ek=predsednik
-politika ; politikk ; n:z
-novine ; avis ; n:z ; pt ; ux=pt ; nt=Bare flertall: novine su na stolu.
-televizija ; TV ; n:z
-radio ; radio ; n:m ; ux=m-o ; nt=Hankjønn på -o.
-muzika ; musikk ; n:z ; nt=Kroatisk: glazba.
-pjesma ; sang; dikt ; n:z ; ek=pesma
-ples ; dans ; n:m
-kino ; kino ; n:s ; cat=pl ; nd=på kino ; ndir=på kino
-pozorište ; teater ; n:s ; nt=Kroatisk: kazalište.
-utakmica ; kamp (sport) ; n:z
-fudbal ; fotball ; n:m ; nt=Kroatisk: nogomet.
-sport ; sport ; n:m
-lopta ; ball ; n:z
-zabava ; fest; moro ; n:z
-svadba ; bryllup ; n:z
-sahrana ; begravelse ; n:z
-crkva ; kirke ; n:z
-džamija ; moské ; n:z
-univerzitet ; universitet ; n:m ; nt=Kroatisk: sveučilište.
-fakultet ; fakultet ; n:m
-čas ; time (skole); øyeblikk ; n:m
-lekcija ; leksjon ; n:z
-ispit ; eksamen ; n:m
-ocjena ; karakter ; n:z ; ek=ocena
-zadatak ; oppgave ; n:m ; st=zadatk ; ux=flykt
-firma ; firma ; n:z
-plata ; lønn ; n:z ; nt=Kroatisk: plaća.
-cijena ; pris ; n:z ; ek=cena
-banka ; bank ; n:z ; ux=sib ; nt=Dat/lok: banci.
-prodavnica ; butikk ; n:z ; cat=pl ; nd=i butikken ; ndir=til butikken ; nt=Kroatisk: trgovina.
-pijaca ; torg; marked ; n:z ; cat=pl ; prep=na ; nd=på torget ; ndir=til torget
-odjeća ; klær ; n:z ; ek=odeća ; nt=Entall i bosnisk: odjeća je nova.
-košulja ; skjorte ; n:z ; cat=th ; nd=skjorta
-pantalone ; bukse ; n:z ; pt ; ux=pt ; nt=Bare flertall. Kroatisk: hlače.
-haljina ; kjole ; n:z
-jakna ; jakke ; n:z ; cat=th ; nd=jakka
-kaput ; frakk ; n:m
-šešir ; hatt ; n:m
-čarapa ; sokk ; n:z
-naočale ; briller ; n:z ; pt ; ux=pt ; nt=Bare flertall. Også naočari (m).
-prsten ; ring ; n:m
-kosa ; hår ; n:z ; nt=Entall: kosa je duga.
-uho ; øre ; n:s ; pl=uši (hunkjønn) ; ux=pl-irr
-nos ; nese ; n:m
-zub ; tann ; n:m ; pl=zubi
-vrat ; hals; nakke ; n:m
-rame ; skulder ; n:s ; st=ramen ; ux=stem-s ; nt=Gen: ramena.
-prst ; finger ; n:m
-koža ; hud; skinn ; n:z
-stomak ; mage ; n:m ; nt=Kroatisk: trbuh.
-bolest ; sykdom ; n:z ; ux=z-kons
-lijek ; medisin ; n:m ; ek=lek
-apoteka ; apotek ; n:z ; ux=sib
-bol ; smerte ; n:m ; nt=Hankjønn i bosnisk og serbisk, hunkjønn i kroatisk.
-žeđ ; tørst ; n:z ; ux=z-kons
-strah ; frykt ; n:m
-bijes ; sinne ; n:m ; ek=bes
-radost ; glede ; n:z ; ux=z-kons
-tuga ; sorg ; n:z ; ux=sib
-nada ; håp ; n:z
+vjetar ; vind ; n:m ; st=vjetr ; ek=vetar ; ux=flykt ; ex=Puše jak vjetar.|Det blåser kraftig.
+zima ; vinter ; n:z ; nt=Zimi = om vinteren. ; ex=Zima je hladna u Sarajevu.|Vinteren er kald i Sarajevo.
+ljeto ; sommer ; n:s ; ek=leto ; nt=Ljeti = om sommeren. ; ex=Ljeto provodimo na moru.|Vi tilbringer sommeren ved sjøen.
+proljeće ; vår ; n:s ; ek=proleće ; ex=U proljeće sve cvjeta.|Om våren blomstrer alt.
+jesen ; høst ; n:z ; ux=z-kons ; nt=Hunkjønn på konsonant: na jesen. ; ex=Na jesen počinje škola.|Om høsten begynner skolen.
+ponedjeljak ; mandag ; n:m ; st=ponedjeljk ; ek=ponedeljak ; ux=flykt ; ex=U ponedjeljak radim.|På mandag jobber jeg.
+utorak ; tirsdag ; n:m ; st=utork ; ux=flykt ; ex=Vidimo se u utorak.|Vi ses på tirsdag.
+srijeda ; onsdag ; n:z ; ek=sreda ; ex=Srijeda je sredina sedmice.|Onsdag er midt i uka.
+četvrtak ; torsdag ; n:m ; st=četvrtk ; ux=flykt ; ex=U četvrtak idem kod doktora.|På torsdag skal jeg til legen.
+subota ; lørdag ; n:z ; ex=Subotom spavam dugo.|På lørdager sover jeg lenge.
+nedjelja ; søndag; uke ; n:z ; ek=nedelja ; ex=U nedjelju ručamo kod bake.|På søndag spiser vi middag hos bestemor.
+vikend ; helg ; n:m ; ex=Šta radiš za vikend?|Hva gjør du i helgen?
+praznik ; høytid; fridag ; n:m ; ex=Sutra je praznik.|I morgen er det fridag.
+odmor ; ferie; hvile ; n:m ; ex=Trebam odmor.|Jeg trenger ferie.
+putovanje ; reise ; n:s ; ex=Kako je bilo putovanje?|Hvordan var reisen?
+voz ; tog ; n:m ; nt=Kroatisk: vlak. ; ex=Voz kasni deset minuta.|Toget er ti minutter forsinket.
+autobus ; buss ; n:m ; ex=Idem autobusom na posao.|Jeg tar bussen til jobb.
+taksi ; taxi ; n:m ; ex=Zovi taksi, molim te.|Ring etter en taxi, er du snill.
+stanica ; stasjon; holdeplass ; n:z ; cat=pl ; prep=na ; nd=på stasjonen ; ndir=til stasjonen ; ex=Gdje je autobuska stanica?|Hvor er busstasjonen?
+aerodrom ; flyplass ; n:m ; cat=pl ; prep=na ; nd=på flyplassen ; ndir=til flyplassen ; ex=Čekam te na aerodromu.|Jeg venter på deg på flyplassen.
+pasoš ; pass ; n:m ; nt=Kroatisk: putovnica. ; ex=Ne zaboravi pasoš!|Ikke glem passet!
+granica ; grense ; n:z ; ex=Na granici smo čekali sat.|Vi ventet en time på grensen.
+država ; stat; land ; n:z ; ex=Bosna i Hercegovina je mala država.|Bosnia-Hercegovina er et lite land.
+narod ; folk ; n:m ; ex=Narod je izašao na ulice.|Folket gikk ut i gatene.
+vlada ; regjering ; n:z ; ex=Vlada je donijela novi zakon.|Regjeringen vedtok en ny lov.
+predsjednik ; president ; n:m ; an ; ek=predsednik ; ex=Predsjednik je održao govor.|Presidenten holdt en tale.
+politika ; politikk ; n:z ; ex=Ne zanima me politika.|Jeg er ikke interessert i politikk.
+novine ; avis ; n:z ; pt ; ux=pt ; nt=Bare flertall: novine su na stolu. ; ex=Čitam novine svako jutro.|Jeg leser avisen hver morgen.
+televizija ; TV ; n:z ; ex=Šta ima na televiziji?|Hva går på TV?
+radio ; radio ; n:m ; ux=m-o ; nt=Hankjønn på -o. ; ex=Slušam radio u autu.|Jeg hører på radio i bilen.
+muzika ; musikk ; n:z ; nt=Kroatisk: glazba. ; ex=Volim bosansku muziku.|Jeg liker bosnisk musikk.
+pjesma ; sang; dikt ; n:z ; ek=pesma ; ex=Ovo je moja omiljena pjesma.|Dette er favorittsangen min.
+ples ; dans ; n:m ; ex=Mogu li dobiti ovaj ples?|Kan jeg få denne dansen?
+kino ; kino ; n:s ; cat=pl ; nd=på kino ; ndir=på kino ; ex=Idemo u kino večeras?|Skal vi gå på kino i kveld?
+pozorište ; teater ; n:s ; nt=Kroatisk: kazalište. ; ex=Bili smo u pozorištu.|Vi var i teateret.
+utakmica ; kamp (sport) ; n:z ; ex=Utakmica počinje u osam.|Kampen begynner klokka åtte.
+fudbal ; fotball ; n:m ; nt=Kroatisk: nogomet. ; ex=Gledamo fudbal kod Armana.|Vi ser fotball hos Arman.
+sport ; sport ; n:m ; ex=Koji sport voliš?|Hvilken sport liker du?
+lopta ; ball ; n:z ; ex=Djeca se igraju loptom.|Barna leker med ballen.
+zabava ; fest; moro ; n:z ; ex=Zabava je bila odlična.|Festen var kjempebra.
+svadba ; bryllup ; n:z ; ex=Idemo na svadbu u subotu.|Vi skal i bryllup på lørdag.
+sahrana ; begravelse ; n:z ; ex=Sahrana je sutra u podne.|Begravelsen er i morgen klokka tolv.
+crkva ; kirke ; n:z ; ex=Crkva je u centru grada.|Kirken ligger midt i byen.
+džamija ; moské ; n:z ; ex=Begova džamija je u Sarajevu.|Gazi Husrev-begs moské ligger i Sarajevo.
+univerzitet ; universitet ; n:m ; nt=Kroatisk: sveučilište. ; ex=Studiram na univerzitetu.|Jeg studerer ved universitetet.
+fakultet ; fakultet ; n:m ; ex=Završio sam fakultet.|Jeg er ferdig utdannet.
+čas ; time (skole); øyeblikk ; n:m ; ex=Čas počinje u devet.|Timen begynner klokka ni.
+lekcija ; leksjon ; n:z ; ex=Ovo je teška lekcija.|Dette er en vanskelig leksjon.
+ispit ; eksamen ; n:m ; ex=Sutra imam ispit.|I morgen har jeg eksamen.
+ocjena ; karakter ; n:z ; ek=ocena ; ex=Dobio sam dobru ocjenu.|Jeg fikk en god karakter.
+zadatak ; oppgave ; n:m ; st=zadatk ; ux=flykt ; ex=Ovo je težak zadatak.|Dette er en vanskelig oppgave.
+firma ; firma ; n:z ; ex=Radim u maloj firmi.|Jeg jobber i et lite firma.
+plata ; lønn ; n:z ; nt=Kroatisk: plaća. ; ex=Plata je mala.|Lønnen er lav.
+cijena ; pris ; n:z ; ek=cena ; ex=Kolika je cijena?|Hva er prisen?
+banka ; bank ; n:z ; ux=sib ; nt=Dat/lok: banci. ; ex=Banka je zatvorena.|Banken er stengt.
+prodavnica ; butikk ; n:z ; cat=pl ; nd=i butikken ; ndir=til butikken ; nt=Kroatisk: trgovina. ; ex=Idem do prodavnice.|Jeg går bort til butikken.
+pijaca ; torg; marked ; n:z ; cat=pl ; prep=na ; nd=på torget ; ndir=til torget ; ex=Kupujem voće na pijaci.|Jeg kjøper frukt på torget.
+odjeća ; klær ; n:z ; ek=odeća ; nt=Entall i bosnisk: odjeća je nova. ; ex=Ova odjeća je nova.|Disse klærne er nye.
+košulja ; skjorte ; n:z ; cat=th ; nd=skjorta ; ex=Bijela košulja.|En hvit skjorte.
+pantalone ; bukse ; n:z ; pt ; ux=pt ; nt=Bare flertall. Kroatisk: hlače. ; ex=Pantalone su mi velike.|Buksa er for stor for meg.
+haljina ; kjole ; n:z ; ex=Lijepa haljina!|For en fin kjole!
+jakna ; jakke ; n:z ; cat=th ; nd=jakka ; ex=Obuci jaknu, hladno je.|Ta på deg jakka, det er kaldt.
+kaput ; frakk ; n:m ; ex=Zimi nosim kaput.|Om vinteren bruker jeg frakk.
+šešir ; hatt ; n:m ; ex=Djed nosi šešir.|Bestefar går med hatt.
+čarapa ; sokk ; n:z ; ex=Gdje mi je druga čarapa?|Hvor er den andre sokken min?
+naočale ; briller ; n:z ; pt ; ux=pt ; nt=Bare flertall. Også naočari (m). ; ex=Ne vidim bez naočala.|Jeg ser ikke uten briller.
+prsten ; ring ; n:m ; ex=Dao joj je prsten.|Han ga henne en ring.
+kosa ; hår ; n:z ; nt=Entall: kosa je duga. ; ex=Ima dugu kosu.|Hun har langt hår.
+uho ; øre ; n:s ; pl=uši (hunkjønn) ; ux=pl-irr ; ex=Boli me uho.|Jeg har vondt i øret.
+nos ; nese ; n:m ; ex=Imam začepljen nos.|Jeg er tett i nesen.
+zub ; tann ; n:m ; pl=zubi ; ex=Boli me zub.|Jeg har tannverk.
+vrat ; hals; nakke ; n:m ; ex=Boli me vrat.|Jeg har vondt i nakken.
+rame ; skulder ; n:s ; st=ramen ; ux=stem-s ; nt=Gen: ramena. ; ex=Stavi ruku na moje rame.|Legg hånden på skulderen min.
+prst ; finger ; n:m ; ex=Posjekao sam prst.|Jeg skar meg i fingeren.
+koža ; hud; skinn ; n:z ; ex=Ima osjetljivu kožu.|Hun har sensitiv hud.
+stomak ; mage ; n:m ; nt=Kroatisk: trbuh. ; ex=Boli me stomak.|Jeg har vondt i magen.
+bolest ; sykdom ; n:z ; ux=z-kons ; ex=To je ozbiljna bolest.|Det er en alvorlig sykdom.
+lijek ; medisin ; n:m ; ek=lek ; ex=Popij lijek.|Ta medisinen.
+apoteka ; apotek ; n:z ; ux=sib ; ex=Apoteka je otvorena do osam.|Apoteket er åpent til åtte.
+bol ; smerte ; n:m ; nt=Hankjønn i bosnisk og serbisk, hunkjønn i kroatisk. ; ex=Osjećam jak bol.|Jeg kjenner sterke smerter.
+žeđ ; tørst ; n:z ; ux=z-kons ; ex=Umirem od žeđi.|Jeg dør av tørst.
+strah ; frykt ; n:m ; ex=Nemaj straha.|Ikke vær redd.
+bijes ; sinne ; n:m ; ek=bes ; ex=Bio je pun bijesa.|Han var full av sinne.
+radost ; glede ; n:z ; ux=z-kons ; ex=To je velika radost.|Det er en stor glede.
+tuga ; sorg ; n:z ; ux=sib ; ex=Osjeća tugu.|Hun føler sorg.
+nada ; håp ; n:z ; ex=Uvijek ima nade.|Det er alltid håp.
 mir ; fred; ro ; n:m ; ex=Ostavi me na miru.|La meg være i fred.
-pobjeda ; seier ; n:z ; ek=pobeda
-sloboda ; frihet ; n:z
-laž ; løgn ; n:z ; ux=z-kons
-tajna ; hemmelighet ; n:z
-šala ; spøk ; n:z
-rješenje ; løsning ; n:s ; ek=rešenje
-odluka ; beslutning ; n:z ; ux=sib
-mišljenje ; mening ; n:s
-osjećaj ; følelse ; n:m ; ek=osećaj
-sjećanje ; minne ; n:s ; ek=sećanje
-misao ; tanke ; n:z ; ux=z-kons ; nt=Hunkjønn. Gen: misli.
-snaga ; styrke ; n:z
-moć ; makt ; n:z ; ux=z-kons
-vlast ; makt; myndighet ; n:z ; ux=z-kons
-pravo ; rett (rettighet) ; n:s ; nt=Imaš pravo = du har rett.
-dužnost ; plikt ; n:z ; ux=z-kons
-sir ; ost ; n:m ; cat=fd ; nd=ost
-salata ; salat ; n:z ; cat=fd ; nd=salat
-supa ; suppe ; n:z ; cat=fd ; nd=suppe
-čorba ; suppe (tykk) ; n:z
-voće ; frukt ; n:s ; cat=fd ; nd=frukt
-povrće ; grønnsaker ; n:s
-jabuka ; eple ; n:z ; cat=fd ; nd=et eple ; ux=sib ; nt=Dat/lok: jabuci.
-krompir ; potet ; n:m ; nt=Kroatisk: krumpir.
-luk ; løk ; n:m
-paradajz ; tomat ; n:m ; nt=Kroatisk: rajčica.
-šećer ; sukker ; n:m ; cat=fd ; nd=sukker
-so ; salt ; n:z ; nt=Hunkjønn. Gen: soli. Kroatisk: sol.
-ulje ; olje ; n:s
-med ; honning ; n:m
-kolač ; kake ; n:m ; cat=fd ; nd=kake ; ux=em
-pita ; pai ; n:z ; cat=fd ; nd=pai ; nt=Bosnisk pita: burek, sirnica, zeljanica …
-burek ; burek (kjøttpai) ; n:m ; cat=fd ; nd=burek ; nt=I Bosnia er burek alltid med kjøtt.
-ćevapi ; ćevapi (grillpølser) ; n:m ; pt ; ux=pt ; nt=Brukes nesten alltid i flertall.
-sarma ; sarma (kålruletter) ; n:z
-sok ; juice ; n:m ; cat=fd ; nd=juice
-rakija ; brennevin (rakija) ; n:z ; cat=fd ; nd=rakija
-jogurt ; yoghurt ; n:m
-tanjir ; tallerken ; n:m ; nt=Kroatisk: tanjur.
-kašika ; skje ; n:z ; ux=sib ; nt=Kroatisk: žlica.
-viljuška ; gaffel ; n:z ; ux=sib ; nt=Kroatisk: vilica.
-nož ; kniv ; n:m ; ux=em
-flaša ; flaske ; n:z ; nt=Også boca.
-mlad ; ung ; a
-ružan ; stygg ; a ; ux=flykt ; nt=ružan (m), ružna (ž).
-zao ; ond ; a ; nt=zao (m), zla (ž), zlo (s).
-tužan ; trist ; a ; ux=flykt ; nt=tužan (m), tužna (ž).
-žedan ; tørst ; a ; ux=flykt ; nt=žedan (m), žedna (ž).
-bolestan ; syk ; a ; ux=flykt ; nt=bolestan (m), bolesna (ž).
-zdrav ; frisk ; a
-jak ; sterk ; a
-slab ; svak ; a
-brz ; rask ; a
-spor ; langsom ; a
-visok ; høy ; a
-nizak ; lav ; a ; ux=flykt ; nt=nizak (m), niska (ž).
-dug ; lang ; a
-kratak ; kort ; a ; ux=flykt ; nt=kratak (m), kratka (ž).
-širok ; bred ; a
-uzak ; smal ; a ; ux=flykt ; nt=uzak (m), uska (ž).
-težak ; tung; vanskelig ; a ; ux=flykt ; nt=težak (m), teška (ž).
-lak ; lett ; a
-skup ; dyr ; a
-jeftin ; billig ; a
-bogat ; rik ; a
-siromašan ; fattig ; a ; ux=flykt ; nt=siromašan (m), siromašna (ž).
-čist ; ren ; a
-prljav ; skitten ; a
-topao ; varm ; a ; nt=topao (m), topla (ž), toplo (s).
-hladan ; kald ; a ; ux=flykt ; nt=hladan (m), hladna (ž).
-vruć ; het ; a
-suh ; tørr ; a ; nt=Også suv (serbisk).
-mokar ; våt ; a ; ux=flykt ; nt=mokar (m), mokra (ž).
-pun ; full ; a
-prazan ; tom ; a ; ux=flykt ; nt=prazan (m), prazna (ž).
-otvoren ; åpen ; a
-zatvoren ; stengt ; a
-slobodan ; fri; ledig ; a ; ux=flykt ; nt=slobodan (m), slobodna (ž).
-zauzet ; opptatt ; a
-opasan ; farlig ; a ; ux=flykt ; nt=opasan (m), opasna (ž).
-važan ; viktig ; a ; ux=flykt ; nt=važan (m), važna (ž).
-poznat ; kjent ; a
+pobjeda ; seier ; n:z ; ek=pobeda ; ex=Slavimo pobjedu!|Vi feirer seieren!
+sloboda ; frihet ; n:z ; ex=Sloboda je važna.|Frihet er viktig.
+laž ; løgn ; n:z ; ux=z-kons ; ex=To je laž!|Det er løgn!
+tajna ; hemmelighet ; n:z ; ex=Ovo je naša tajna.|Dette er hemmeligheten vår.
+šala ; spøk ; n:z ; ex=To je samo šala.|Det er bare en spøk.
+rješenje ; løsning ; n:s ; ek=rešenje ; ex=Imam rješenje.|Jeg har en løsning.
+odluka ; beslutning ; n:z ; ux=sib ; ex=To je tvoja odluka.|Det er din beslutning.
+mišljenje ; mening ; n:s ; ex=Kakvo je tvoje mišljenje?|Hva er din mening?
+osjećaj ; følelse ; n:m ; ek=osećaj ; ex=Imam loš osjećaj.|Jeg har en vond følelse.
+sjećanje ; minne ; n:s ; ek=sećanje ; ex=Lijepa sjećanja.|Fine minner.
+misao ; tanke ; n:z ; ux=z-kons ; nt=Hunkjønn. Gen: misli. ; ex=Imam jednu misao.|Jeg har en tanke.
+snaga ; styrke ; n:z ; ex=Nemam snage.|Jeg har ikke krefter.
+moć ; makt ; n:z ; ux=z-kons ; ex=Novac je moć.|Penger er makt.
+vlast ; makt; myndighet ; n:z ; ux=z-kons ; ex=Ko je na vlasti?|Hvem sitter med makten?
+pravo ; rett (rettighet) ; n:s ; nt=Imaš pravo = du har rett. ; ex=Imaš pravo.|Du har rett.
+dužnost ; plikt ; n:z ; ux=z-kons ; ex=To je moja dužnost.|Det er min plikt.
+sir ; ost ; n:m ; cat=fd ; nd=ost ; ex=Pita sa sirom.|Pai med ost.
+salata ; salat ; n:z ; cat=fd ; nd=salat ; ex=Salata od paradajza.|Tomatsalat.
+supa ; suppe ; n:z ; cat=fd ; nd=suppe ; ex=Supa je vruća.|Suppen er varm.
+čorba ; suppe (tykk) ; n:z ; ex=Begova čorba je ukusna.|Begova-suppen er god.
+voće ; frukt ; n:s ; cat=fd ; nd=frukt ; ex=Jedem voće svaki dan.|Jeg spiser frukt hver dag.
+povrće ; grønnsaker ; n:s ; ex=Kupi povrće na pijaci.|Kjøp grønnsaker på torget.
+jabuka ; eple ; n:z ; cat=fd ; nd=et eple ; ux=sib ; nt=Dat/lok: jabuci. ; ex=Jedna jabuka dnevno.|Ett eple om dagen.
+krompir ; potet ; n:m ; nt=Kroatisk: krumpir. ; ex=Pržen krompir.|Stekte poteter.
+luk ; løk ; n:m ; ex=Ćevapi s lukom.|Ćevapi med løk.
+paradajz ; tomat ; n:m ; nt=Kroatisk: rajčica. ; ex=Paradajz je crven.|Tomaten er rød.
+šećer ; sukker ; n:m ; cat=fd ; nd=sukker ; ex=Kafa bez šećera.|Kaffe uten sukker.
+so ; salt ; n:z ; nt=Hunkjønn. Gen: soli. Kroatisk: sol. ; ex=Dodaj mi so.|Send meg saltet.
+ulje ; olje ; n:s ; ex=Malo ulja i soli.|Litt olje og salt.
+med ; honning ; n:m ; ex=Čaj s medom.|Te med honning.
+kolač ; kake ; n:m ; cat=fd ; nd=kake ; ux=em ; ex=Mama je napravila kolač.|Mamma har bakt kake.
+pita ; pai ; n:z ; cat=fd ; nd=pai ; nt=Bosnisk pita: burek, sirnica, zeljanica … ; ex=Pita je još topla.|Paien er fortsatt varm.
+burek ; burek (kjøttpai) ; n:m ; cat=fd ; nd=burek ; nt=I Bosnia er burek alltid med kjøtt. ; ex=Jedan burek, molim.|En burek, takk.
+ćevapi ; ćevapi (grillpølser) ; n:m ; pt ; ux=pt ; nt=Brukes nesten alltid i flertall. ; ex=Deset ćevapa u pola.|Ti ćevapi i et halvt brød.
+sarma ; sarma (kålruletter) ; n:z ; ex=Baka pravi najbolju sarmu.|Bestemor lager den beste sarmaen.
+sok ; juice ; n:m ; cat=fd ; nd=juice ; ex=Sok od narandže.|Appelsinjuice.
+rakija ; brennevin (rakija) ; n:z ; cat=fd ; nd=rakija ; ex=Djed pije rakiju.|Bestefar drikker rakija.
+jogurt ; yoghurt ; n:m ; ex=Burek i jogurt.|Burek og yoghurt.
+tanjir ; tallerken ; n:m ; nt=Kroatisk: tanjur. ; ex=Stavi tanjir na sto.|Sett tallerkenen på bordet.
+kašika ; skje ; n:z ; ux=sib ; nt=Kroatisk: žlica. ; ex=Treba mi kašika za supu.|Jeg trenger en skje til suppen.
+viljuška ; gaffel ; n:z ; ux=sib ; nt=Kroatisk: vilica. ; ex=Nož i viljuška.|Kniv og gaffel.
+nož ; kniv ; n:m ; ux=em ; ex=Ovaj nož je oštar.|Denne kniven er skarp.
+flaša ; flaske ; n:z ; nt=Også boca. ; ex=Flaša vode.|En flaske vann.
+mlad ; ung ; a ; ex=Još si mlad.|Du er fortsatt ung.
+ružan ; stygg ; a ; ux=flykt ; nt=ružan (m), ružna (ž). ; ex=Kakav ružan dan.|For en stygg dag.
+zao ; ond ; a ; nt=zao (m), zla (ž), zlo (s). ; ex=Nije on zao čovjek.|Han er ikke et ondt menneske.
+tužan ; trist ; a ; ux=flykt ; nt=tužan (m), tužna (ž). ; ex=Zašto si tužan?|Hvorfor er du trist?
+žedan ; tørst ; a ; ux=flykt ; nt=žedan (m), žedna (ž). ; ex=Žedan sam, imaš li vode?|Jeg er tørst, har du vann?
+bolestan ; syk ; a ; ux=flykt ; nt=bolestan (m), bolesna (ž). ; ex=Danas sam bolestan.|I dag er jeg syk.
+zdrav ; frisk ; a ; ex=Budi zdrav!|Ha det bra! (Hold deg frisk!)
+jak ; sterk ; a ; ex=Ovo je jaka kafa.|Dette er sterk kaffe.
+slab ; svak ; a ; ex=Osjećam se slabo.|Jeg føler meg svak.
+brz ; rask ; a ; ex=Ovaj voz je brz.|Dette toget er raskt.
+spor ; langsom ; a ; ex=Internet je spor.|Internettet er tregt.
+visok ; høy ; a ; ex=Brat mi je visok.|Broren min er høy.
+nizak ; lav ; a ; ux=flykt ; nt=nizak (m), niska (ž). ; ex=Plafon je nizak.|Taket er lavt.
+dug ; lang ; a ; ex=Bio je dug dan.|Det var en lang dag.
+kratak ; kort ; a ; ux=flykt ; nt=kratak (m), kratka (ž). ; ex=Život je kratak.|Livet er kort.
+širok ; bred ; a ; ex=Ulica je široka.|Gata er bred.
+uzak ; smal ; a ; ux=flykt ; nt=uzak (m), uska (ž). ; ex=Ovaj put je uzak.|Denne veien er smal.
+težak ; tung; vanskelig ; a ; ux=flykt ; nt=težak (m), teška (ž). ; ex=Bosanski nije težak.|Bosnisk er ikke vanskelig.
+lak ; lett ; a ; ex=Ovo je lak zadatak.|Dette er en lett oppgave.
+skup ; dyr ; a ; ex=Stan je skup.|Leiligheten er dyr.
+jeftin ; billig ; a ; ex=Ovdje je sve jeftino.|Her er alt billig.
+bogat ; rik ; a ; ex=On je jako bogat.|Han er veldig rik.
+siromašan ; fattig ; a ; ux=flykt ; nt=siromašan (m), siromašna (ž). ; ex=Bili su siromašni.|De var fattige.
+čist ; ren ; a ; ex=Stan je čist.|Leiligheten er ren.
+prljav ; skitten ; a ; ex=Auto je prljav.|Bilen er skitten.
+topao ; varm ; a ; nt=topao (m), topla (ž), toplo (s). ; ex=Danas je toplo.|Det er varmt i dag.
+hladan ; kald ; a ; ux=flykt ; nt=hladan (m), hladna (ž). ; ex=Pivo je hladno.|Ølet er kaldt.
+vruć ; het ; a ; ex=Čaj je vruć.|Teen er varm.
+suh ; tørr ; a ; nt=Også suv (serbisk). ; ex=Veš je suh.|Klesvasken er tørr.
+mokar ; våt ; a ; ux=flykt ; nt=mokar (m), mokra (ž). ; ex=Kosa mi je mokra.|Håret mitt er vått.
+pun ; full ; a ; ex=Autobus je pun.|Bussen er full.
+prazan ; tom ; a ; ux=flykt ; nt=prazan (m), prazna (ž). ; ex=Frižider je prazan.|Kjøleskapet er tomt.
+otvoren ; åpen ; a ; ex=Je li restoran otvoren?|Er restauranten åpen?
+zatvoren ; stengt ; a ; ex=Muzej je zatvoren ponedjeljkom.|Museet er stengt på mandager.
+slobodan ; fri; ledig ; a ; ux=flykt ; nt=slobodan (m), slobodna (ž). ; ex=Je li ovo mjesto slobodno?|Er denne plassen ledig?
+zauzet ; opptatt ; a ; ex=Sada sam zauzet.|Akkurat nå er jeg opptatt.
+opasan ; farlig ; a ; ux=flykt ; nt=opasan (m), opasna (ž). ; ex=Ovaj put je opasan.|Denne veien er farlig.
+važan ; viktig ; a ; ux=flykt ; nt=važan (m), važna (ž). ; ex=Ovo je važan sastanak.|Dette er et viktig møte.
+poznat ; kjent ; a ; ex=On je poznat glumac.|Han er en kjent skuespiller.
 crn ; svart ; a ; ex=Crna kafa.|Svart kaffe.
-bijel ; hvit ; a ; ek=beo ; nt=bijel (m), bijela (ž), bijelo (s).
-crven ; rød ; a
-plav ; blå ; a
-zelen ; grønn ; a
-žut ; gul ; a
-siv ; grå ; a
-smeđ ; brun ; a
-svijetao ; lys ; a ; ek=svetao ; nt=svijetao (m), svijetla (ž).
-taman ; mørk ; a ; ux=flykt ; nt=taman (m), tamna (ž).
-tih ; stille ; a
-glasan ; høylytt ; a ; ux=flykt ; nt=glasan (m), glasna (ž).
-ozbiljan ; alvorlig ; a ; ux=flykt ; nt=ozbiljan (m), ozbiljna (ž).
-smiješan ; morsom ; a ; ek=smešan ; ux=flykt ; nt=smiješan (m), smiješna (ž).
-čudan ; rar ; a ; ux=flykt ; nt=čudan (m), čudna (ž).
-normalan ; normal ; a ; ux=flykt ; nt=normalan (m), normalna (ž).
-poseban ; spesiell ; a ; ux=flykt ; nt=poseban (m), posebna (ž).
-sličan ; lik ; a ; ux=flykt ; nt=sličan (m), slična (ž).
-različit ; forskjellig ; a
-sljedeći ; neste ; a ; ek=sledeći
+bijel ; hvit ; a ; ek=beo ; nt=bijel (m), bijela (ž), bijelo (s). ; ex=Bijela kuća.|Et hvitt hus.
+crven ; rød ; a ; ex=Crveno vino.|Rødvin.
+plav ; blå ; a ; ex=Ima plave oči.|Hun har blå øyne.
+zelen ; grønn ; a ; ex=Zelena trava.|Grønt gress.
+žut ; gul ; a ; ex=Žuta majica.|En gul T-skjorte.
+siv ; grå ; a ; ex=Nebo je sivo.|Himmelen er grå.
+smeđ ; brun ; a ; ex=Smeđa kosa.|Brunt hår.
+svijetao ; lys ; a ; ek=svetao ; nt=svijetao (m), svijetla (ž). ; ex=Stan je svijetao.|Leiligheten er lys.
+taman ; mørk ; a ; ux=flykt ; nt=taman (m), tamna (ž). ; ex=Vani je već tamno.|Det er allerede mørkt ute.
+tih ; stille ; a ; ex=Budi tih, beba spava.|Vær stille, babyen sover.
+glasan ; høylytt ; a ; ux=flykt ; nt=glasan (m), glasna (ž). ; ex=Muzika je preglasna.|Musikken er for høy.
+ozbiljan ; alvorlig ; a ; ux=flykt ; nt=ozbiljan (m), ozbiljna (ž). ; ex=Ovo je ozbiljan problem.|Dette er et alvorlig problem.
+smiješan ; morsom ; a ; ek=smešan ; ux=flykt ; nt=smiješan (m), smiješna (ž). ; ex=Ti si baš smiješan.|Du er skikkelig morsom.
+čudan ; rar ; a ; ux=flykt ; nt=čudan (m), čudna (ž). ; ex=Kakav čudan čovjek.|For en rar mann.
+normalan ; normal ; a ; ux=flykt ; nt=normalan (m), normalna (ž). ; ex=To je normalno.|Det er normalt.
+poseban ; spesiell ; a ; ux=flykt ; nt=poseban (m), posebna (ž). ; ex=Danas je poseban dan.|I dag er en spesiell dag.
+sličan ; lik ; a ; ux=flykt ; nt=sličan (m), slična (ž). ; ex=Ličiš na brata, jako ste slični.|Du ligner på broren din, dere er veldig like.
+različit ; forskjellig ; a ; ex=Imamo različita mišljenja.|Vi har forskjellige meninger.
+sljedeći ; neste ; a ; ek=sledeći ; ex=Sljedeće sedmice idem u Mostar.|Neste uke drar jeg til Mostar.
 prošli ; forrige ; a ; ex=Prošle godine.|I fjor.
-posljednji ; siste ; a ; ek=poslednji
-domaći ; hjemmelaget; innenlandsk ; a
-strani ; utenlandsk; fremmed ; a
-bosanski ; bosnisk ; a
-norveški ; norsk ; a
-engleski ; engelsk ; a
-srpski ; serbisk ; a
-hrvatski ; kroatisk ; a
-odgovoriti ; å svare ; v ; asp=pf; ipf: odgovarati
-objasniti ; å forklare ; v ; asp=pf; ipf: objašnjavati
-poznavati ; å kjenne (noen) ; v ; nt=Presens: poznajem, poznaješ …
-naučiti ; å lære (ferdig) ; v ; asp=pf; ipf: učiti
-praviti ; å lage ; v ; asp=ipf; pf: napraviti
-graditi ; å bygge ; v ; asp=ipf; pf: izgraditi
-popraviti ; å reparere ; v ; asp=pf; ipf: popravljati
-prodati ; å selge ; v ; asp=pf; ipf: prodavati
+posljednji ; siste ; a ; ek=poslednji ; ex=Ovo je posljednji autobus.|Dette er den siste bussen.
+domaći ; hjemmelaget; innenlandsk ; a ; ex=Domaća rakija.|Hjemmebrent rakija.
+strani ; utenlandsk; fremmed ; a ; ex=Učim strani jezik.|Jeg lærer et fremmedspråk.
+bosanski ; bosnisk ; a ; ex=Govoriš li bosanski?|Snakker du bosnisk?
+norveški ; norsk ; a ; ex=Ona razumije norveški.|Hun forstår norsk.
+engleski ; engelsk ; a ; ex=Govorim engleski i malo bosanski.|Jeg snakker engelsk og litt bosnisk.
+srpski ; serbisk ; a ; ex=Srpski i bosanski su slični.|Serbisk og bosnisk ligner hverandre.
+hrvatski ; kroatisk ; a ; ex=On piše na hrvatskom.|Han skriver på kroatisk.
+odgovoriti ; å svare ; v ; asp=pf; ipf: odgovarati ; ex=Nije mi odgovorio.|Han svarte meg ikke.
+objasniti ; å forklare ; v ; asp=pf; ipf: objašnjavati ; ex=Možeš li mi objasniti?|Kan du forklare det for meg?
+poznavati ; å kjenne (noen) ; v ; nt=Presens: poznajem, poznaješ … ; ex=Poznaješ li Aidu?|Kjenner du Aida?
+naučiti ; å lære (ferdig) ; v ; asp=pf; ipf: učiti ; ex=Naučio sam sto riječi.|Jeg har lært meg hundre ord.
+praviti ; å lage ; v ; asp=ipf; pf: napraviti ; ex=Mama pravi pitu.|Mamma lager pai.
+graditi ; å bygge ; v ; asp=ipf; pf: izgraditi ; ex=Grade novu školu.|De bygger en ny skole.
+popraviti ; å reparere ; v ; asp=pf; ipf: popravljati ; ex=Možeš li popraviti auto?|Kan du reparere bilen?
+prodati ; å selge ; v ; asp=pf; ipf: prodavati ; ex=Prodao sam stari auto.|Jeg solgte den gamle bilen.
 koštati ; å koste ; v ; ex=Koliko košta?|Hvor mye koster det?
-trošiti ; å bruke (penger) ; v ; asp=ipf; pf: potrošiti
-zaraditi ; å tjene (penger) ; v ; asp=pf; ipf: zarađivati
-donijeti ; å ta med (hit) ; v ; asp=pf; ipf: donositi ; ek=doneti ; nt=Presens: donesem … Fortid: donio/donijela.
-odnijeti ; å ta med (bort) ; v ; asp=pf; ipf: odnositi ; ek=odneti
-poslati ; å sende ; v ; asp=pf; ipf: slati ; nt=Presens: pošaljem …
-primiti ; å motta ; v ; asp=pf; ipf: primati
-baciti ; å kaste ; v ; asp=pf; ipf: bacati
-uhvatiti ; å fange ; v ; asp=pf; ipf: hvatati
-pasti ; å falle ; v ; asp=pf; ipf: padati ; nt=Presens: padnem … Fortid: pao/pala.
-ustati ; å reise seg ; v ; asp=pf; ipf: ustajati ; nt=Presens: ustanem …
-sjesti ; å sette seg ; v ; asp=pf; ipf: sjedati ; ek=sesti ; nt=Presens: sjednem … Fortid: sjeo/sjela.
-leći ; å legge seg ; v ; asp=pf; ipf: lijegati ; nt=Presens: legnem … Fortid: legao/legla.
-stajati ; å stå ; v ; nt=Presens: stojim, stojiš …
-ležati ; å ligge ; v ; nt=Presens: ležim …
-probuditi se ; å våkne ; v ; asp=pf; ipf: buditi se
-ući ; å gå inn ; v ; asp=pf; ipf: ulaziti ; ux=past-irr ; nt=Presens: uđem … Fortid: ušao/ušla.
-stići ; å ankomme ; v ; asp=pf; ipf: stizati ; ux=past-irr ; nt=Presens: stignem … Fortid: stigao/stigla.
-krenuti ; å dra; å starte ; v ; asp=pf; ipf: kretati
-trčati ; å løpe ; v ; nt=Presens: trčim …
-hodati ; å gå (til fots) ; v
-šetati ; å spasere ; v ; asp=ipf; pf: prošetati
-voziti ; å kjøre ; v ; nt=Presens: vozim …
-letjeti ; å fly ; v ; ek=leteti ; nt=Presens: letim …
-plivati ; å svømme ; v
-putovati ; å reise ; v ; nt=Presens: putujem …
-sresti ; å møte ; v ; asp=pf; ipf: sretati ; nt=Presens: sretnem … Fortid: sreo/srela.
-upoznati ; å bli kjent med ; v ; asp=pf; ipf: upoznavati
-posjetiti ; å besøke ; v ; asp=pf; ipf: posjećivati ; ek=posetiti
-nazvati ; å ringe ; v ; asp=pf; ipf: zvati ; nt=Presens: nazovem …
-pozvati ; å invitere ; v ; asp=pf; ipf: pozivati ; nt=Presens: pozovem …
-napisati ; å skrive (ferdig) ; v ; asp=pf; ipf: pisati
-crtati ; å tegne ; v
-pjevati ; å synge ; v ; ek=pevati
-plesati ; å danse ; v ; nt=Presens: plešem …
-svirati ; å spille (instrument) ; v
-kuhati ; å lage mat; å koke ; v ; nt=Serbisk: kuvati.
-pušiti ; å røyke ; v
-oprati ; å vaske ; v ; asp=pf; ipf: prati ; nt=Presens: operem …
-obući ; å kle på seg ; v ; asp=pf; ipf: oblačiti ; nt=Presens: obučem …
-skinuti ; å ta av ; v ; asp=pf; ipf: skidati
-zatvoriti ; å lukke ; v ; asp=pf; ipf: zatvarati
-upaliti ; å slå på ; v ; asp=pf; ipf: paliti
-ugasiti ; å slå av ; v ; asp=pf; ipf: gasiti
-završiti ; å avslutte ; v ; asp=pf; ipf: završavati
-pokušati ; å prøve ; v ; asp=pf; ipf: pokušavati
-uspjeti ; å lykkes ; v ; asp=pf; ipf: uspijevati ; ek=uspeti
-smjeti ; å få lov ; v ; ek=smeti ; nt=Presens: smijem, smiješ …
-smijati se ; å le ; v ; ek=smejati se ; nt=Presens: smijem se …
-plakati ; å gråte ; v ; nt=Presens: plačem …
-vikati ; å rope ; v ; nt=Presens: vičem …
-šutjeti ; å tie ; v ; ek=ćutati ; nt=Presens: šutim …
-lagati ; å lyve ; v ; nt=Presens: lažem …
-čuvati ; å passe på ; v ; asp=ipf; pf: sačuvati
-pobijediti ; å vinne ; v ; asp=pf; ipf: pobjeđivati ; ek=pobediti
+trošiti ; å bruke (penger) ; v ; asp=ipf; pf: potrošiti ; ex=Trošiš previše para.|Du bruker for mye penger.
+zaraditi ; å tjene (penger) ; v ; asp=pf; ipf: zarađivati ; ex=Zaradio je mnogo novca.|Han tjente mye penger.
+donijeti ; å ta med (hit) ; v ; asp=pf; ipf: donositi ; ek=doneti ; nt=Presens: donesem … Fortid: donio/donijela. ; ex=Donesi mi čašu vode.|Ta med et glass vann til meg.
+odnijeti ; å ta med (bort) ; v ; asp=pf; ipf: odnositi ; ek=odneti ; ex=Odnesi smeće.|Ta ut søpla.
+poslati ; å sende ; v ; asp=pf; ipf: slati ; nt=Presens: pošaljem … ; ex=Poslat ću ti poruku.|Jeg sender deg en melding.
+primiti ; å motta ; v ; asp=pf; ipf: primati ; ex=Primio sam tvoje pismo.|Jeg fikk brevet ditt.
+baciti ; å kaste ; v ; asp=pf; ipf: bacati ; ex=Baci loptu!|Kast ballen!
+uhvatiti ; å fange ; v ; asp=pf; ipf: hvatati ; ex=Uhvatio sam autobus u zadnji čas.|Jeg rakk bussen i siste liten.
+pasti ; å falle ; v ; asp=pf; ipf: padati ; nt=Presens: padnem … Fortid: pao/pala. ; ex=Pao sam na ledu.|Jeg falt på isen.
+ustati ; å reise seg ; v ; asp=pf; ipf: ustajati ; nt=Presens: ustanem … ; ex=Ustani, kasno je!|Stå opp, det er sent!
+sjesti ; å sette seg ; v ; asp=pf; ipf: sjedati ; ek=sesti ; nt=Presens: sjednem … Fortid: sjeo/sjela. ; ex=Sjedni ovdje.|Sett deg her.
+leći ; å legge seg ; v ; asp=pf; ipf: lijegati ; nt=Presens: legnem … Fortid: legao/legla. ; ex=Moram leći, umoran sam.|Jeg må legge meg, jeg er trøtt.
+stajati ; å stå ; v ; nt=Presens: stojim, stojiš … ; ex=Zašto stojiš? Sjedi.|Hvorfor står du? Sett deg.
+ležati ; å ligge ; v ; nt=Presens: ležim … ; ex=Ležim na kauču.|Jeg ligger på sofaen.
+probuditi se ; å våkne ; v ; asp=pf; ipf: buditi se ; ex=Probudio sam se u šest.|Jeg våknet klokka seks.
+ući ; å gå inn ; v ; asp=pf; ipf: ulaziti ; ux=past-irr ; nt=Presens: uđem … Fortid: ušao/ušla. ; ex=Mogu li ući?|Kan jeg komme inn?
+stići ; å ankomme ; v ; asp=pf; ipf: stizati ; ux=past-irr ; nt=Presens: stignem … Fortid: stigao/stigla. ; ex=Stigli smo u Sarajevo.|Vi har kommet fram til Sarajevo.
+krenuti ; å dra; å starte ; v ; asp=pf; ipf: kretati ; ex=Krećemo u osam.|Vi drar klokka åtte.
+trčati ; å løpe ; v ; nt=Presens: trčim … ; ex=Trčim svako jutro.|Jeg løper hver morgen.
+hodati ; å gå (til fots) ; v ; ex=Volim hodati po gradu.|Jeg liker å gå rundt i byen.
+šetati ; å spasere ; v ; asp=ipf; pf: prošetati ; ex=Šetamo uz rijeku.|Vi spaserer langs elva.
+voziti ; å kjøre ; v ; nt=Presens: vozim … ; ex=Ne znam voziti.|Jeg kan ikke kjøre.
+letjeti ; å fly ; v ; ek=leteti ; nt=Presens: letim … ; ex=Avion leti iznad grada.|Flyet flyr over byen.
+plivati ; å svømme ; v ; ex=Znaš li plivati?|Kan du svømme?
+putovati ; å reise ; v ; nt=Presens: putujem … ; ex=Volim putovati.|Jeg liker å reise.
+sresti ; å møte ; v ; asp=pf; ipf: sretati ; nt=Presens: sretnem … Fortid: sreo/srela. ; ex=Sreo sam Zorana u gradu.|Jeg møtte Zoran i byen.
+upoznati ; å bli kjent med ; v ; asp=pf; ipf: upoznavati ; ex=Drago mi je što sam te upoznao.|Hyggelig å bli kjent med deg.
+posjetiti ; å besøke ; v ; asp=pf; ipf: posjećivati ; ek=posetiti ; ex=Posjetit ćemo baku.|Vi skal besøke bestemor.
+nazvati ; å ringe ; v ; asp=pf; ipf: zvati ; nt=Presens: nazovem … ; ex=Nazovi me sutra.|Ring meg i morgen.
+pozvati ; å invitere ; v ; asp=pf; ipf: pozivati ; nt=Presens: pozovem … ; ex=Pozvali su nas na svadbu.|De inviterte oss i bryllupet.
+napisati ; å skrive (ferdig) ; v ; asp=pf; ipf: pisati ; ex=Napisao sam pismo.|Jeg har skrevet et brev.
+crtati ; å tegne ; v ; ex=Djeca crtaju.|Barna tegner.
+pjevati ; å synge ; v ; ek=pevati ; ex=Ona lijepo pjeva.|Hun synger vakkert.
+plesati ; å danse ; v ; nt=Presens: plešem … ; ex=Hajde da plešemo!|Kom, la oss danse!
+svirati ; å spille (instrument) ; v ; ex=Svira gitaru.|Han spiller gitar.
+kuhati ; å lage mat; å koke ; v ; nt=Serbisk: kuvati. ; ex=Ko danas kuha?|Hvem lager mat i dag?
+pušiti ; å røyke ; v ; ex=Ne puši ovdje!|Ikke røyk her!
+oprati ; å vaske ; v ; asp=pf; ipf: prati ; nt=Presens: operem … ; ex=Operi ruke.|Vask hendene.
+obući ; å kle på seg ; v ; asp=pf; ipf: oblačiti ; nt=Presens: obučem … ; ex=Obuci se, idemo.|Kle på deg, vi går.
+skinuti ; å ta av ; v ; asp=pf; ipf: skidati ; ex=Skini cipele.|Ta av deg skoene.
+zatvoriti ; å lukke ; v ; asp=pf; ipf: zatvarati ; ex=Zatvori vrata, molim te.|Lukk døra, er du snill.
+upaliti ; å slå på ; v ; asp=pf; ipf: paliti ; ex=Upali svjetlo.|Slå på lyset.
+ugasiti ; å slå av ; v ; asp=pf; ipf: gasiti ; ex=Ugasi televizor.|Slå av TV-en.
+završiti ; å avslutte ; v ; asp=pf; ipf: završavati ; ex=Kad završavaš posao?|Når slutter du på jobb?
+pokušati ; å prøve ; v ; asp=pf; ipf: pokušavati ; ex=Pokušaj ponovo.|Prøv igjen.
+uspjeti ; å lykkes ; v ; asp=pf; ipf: uspijevati ; ek=uspeti ; ex=Uspio sam!|Jeg klarte det!
+smjeti ; å få lov ; v ; ek=smeti ; nt=Presens: smijem, smiješ … ; ex=Smijem li ući?|Får jeg komme inn?
+smijati se ; å le ; v ; ek=smejati se ; nt=Presens: smijem se … ; ex=Zašto se smiješ?|Hvorfor ler du?
+plakati ; å gråte ; v ; nt=Presens: plačem … ; ex=Beba plače.|Babyen gråter.
+vikati ; å rope ; v ; nt=Presens: vičem … ; ex=Ne viči na mene!|Ikke rop til meg!
+šutjeti ; å tie ; v ; ek=ćutati ; nt=Presens: šutim … ; ex=Zašto šutiš?|Hvorfor sier du ingenting?
+lagati ; å lyve ; v ; nt=Presens: lažem … ; ex=Ne laži mi.|Ikke lyv for meg.
+čuvati ; å passe på ; v ; asp=ipf; pf: sačuvati ; ex=Čuvam djecu večeras.|Jeg passer barna i kveld.
+pobijediti ; å vinne ; v ; asp=pf; ipf: pobjeđivati ; ek=pobediti ; ex=Ko je pobijedio?|Hvem vant?
 roditi se ; å bli født ; v ; asp=pf ; ex=Rodio sam se u Oslu.|Jeg ble født i Oslo.
-rasti ; å vokse ; v ; nt=Presens: rastem … Fortid: rastao/rasla.
-mijenjati ; å endre ; v ; asp=ipf; pf: promijeniti ; ek=menjati
-promijeniti ; å endre (ferdig) ; v ; asp=pf; ipf: mijenjati ; ek=promeniti
-odlučiti ; å bestemme ; v ; asp=pf; ipf: odlučivati
-izabrati ; å velge ; v ; asp=pf; ipf: birati ; nt=Presens: izaberem …
-dozvoliti ; å tillate ; v ; asp=pf; ipf: dozvoljavati
-zabraniti ; å forby ; v ; asp=pf; ipf: zabranjivati
-čistiti ; å rengjøre ; v ; asp=ipf; pf: očistiti
-kupati se ; å bade ; v
-tuširati se ; å dusje ; v
-spremiti ; å gjøre klar; å rydde ; v ; asp=pf; ipf: spremati
+rasti ; å vokse ; v ; nt=Presens: rastem … Fortid: rastao/rasla. ; ex=Djeca brzo rastu.|Barn vokser fort.
+mijenjati ; å endre ; v ; asp=ipf; pf: promijeniti ; ek=menjati ; ex=Vrijeme se stalno mijenja.|Været endrer seg hele tiden.
+promijeniti ; å endre (ferdig) ; v ; asp=pf; ipf: mijenjati ; ek=promeniti ; ex=Promijenio sam mišljenje.|Jeg har ombestemt meg.
+odlučiti ; å bestemme ; v ; asp=pf; ipf: odlučivati ; ex=Odlučio sam da ostanem.|Jeg har bestemt meg for å bli.
+izabrati ; å velge ; v ; asp=pf; ipf: birati ; nt=Presens: izaberem … ; ex=Izaberi jednu.|Velg én.
+dozvoliti ; å tillate ; v ; asp=pf; ipf: dozvoljavati ; ex=Mama mi ne dozvoljava.|Mamma lar meg ikke.
+zabraniti ; å forby ; v ; asp=pf; ipf: zabranjivati ; ex=Pušenje je zabranjeno.|Røyking er forbudt.
+čistiti ; å rengjøre ; v ; asp=ipf; pf: očistiti ; ex=Subotom čistimo stan.|På lørdager rengjør vi leiligheten.
+kupati se ; å bade ; v ; ex=Kupamo se u moru.|Vi bader i havet.
+tuširati se ; å dusje ; v ; ex=Tuširam se ujutro.|Jeg dusjer om morgenen.
+spremiti ; å gjøre klar; å rydde ; v ; asp=pf; ipf: spremati ; ex=Spremi stvari, idemo.|Pakk tingene, vi drar.
 kasniti ; å komme for sent ; v ; ex=Kasnim!|Jeg er sen!
 žuriti ; å skynde seg ; v ; ex=Žurim.|Jeg har det travelt.
-odmarati ; å hvile ; v ; asp=ipf; pf: odmoriti
-slaviti ; å feire ; v ; asp=ipf; pf: proslaviti
-zahvaliti ; å takke ; v ; asp=pf; ipf: zahvaljivati
-zapamtiti ; å huske (lære seg) ; v ; asp=pf; ipf: pamtiti
-ponoviti ; å gjenta ; v ; asp=pf; ipf: ponavljati
-prevesti ; å oversette ; v ; asp=pf; ipf: prevoditi ; nt=Presens: prevedem … Fortid: preveo/prevela.
-postati ; å bli ; v ; asp=pf; ipf: postajati ; nt=Presens: postanem …
-trajati ; å vare ; v ; nt=Presens: traje …
-slijediti ; å følge ; v ; ek=slediti
-pratiti ; å følge; å følge med ; v
-sumnjati ; å tvile ; v
-provjeriti ; å sjekke ; v ; asp=pf; ipf: provjeravati ; ek=proveriti
+odmarati ; å hvile ; v ; asp=ipf; pf: odmoriti ; ex=Vikendom odmaram.|I helgene hviler jeg.
+slaviti ; å feire ; v ; asp=ipf; pf: proslaviti ; ex=Slavimo rođendan.|Vi feirer bursdag.
+zahvaliti ; å takke ; v ; asp=pf; ipf: zahvaljivati ; ex=Želim ti zahvaliti.|Jeg vil takke deg.
+zapamtiti ; å huske (lære seg) ; v ; asp=pf; ipf: pamtiti ; ex=Zapamti ovu riječ.|Husk dette ordet.
+ponoviti ; å gjenta ; v ; asp=pf; ipf: ponavljati ; ex=Možeš li ponoviti?|Kan du gjenta?
+prevesti ; å oversette ; v ; asp=pf; ipf: prevoditi ; nt=Presens: prevedem … Fortid: preveo/prevela. ; ex=Možeš li ovo prevesti?|Kan du oversette dette?
+postati ; å bli ; v ; asp=pf; ipf: postajati ; nt=Presens: postanem … ; ex=Želi postati doktor.|Han vil bli lege.
+trajati ; å vare ; v ; nt=Presens: traje … ; ex=Film traje dva sata.|Filmen varer i to timer.
+slijediti ; å følge ; v ; ek=slediti ; ex=Slijedi me.|Følg meg.
+pratiti ; å følge; å følge med ; v ; ex=Pratim vijesti.|Jeg følger med på nyhetene.
+sumnjati ; å tvile ; v ; ex=Sumnjam da će doći.|Jeg tviler på at han kommer.
+provjeriti ; å sjekke ; v ; asp=pf; ipf: provjeravati ; ek=proveriti ; ex=Provjeri da li su vrata zatvorena.|Sjekk om døra er låst.
 javiti ; å gi beskjed ; v ; asp=pf; ipf: javljati ; ex=Javi se!|Ta kontakt!
-kazati ; å si ; v ; nt=Presens: kažem … Brukes som presens av reći.
-očekivati ; å forvente ; v ; nt=Presens: očekujem …
-dogovoriti se ; å avtale ; v ; asp=pf; ipf: dogovarati se
-svidjeti se ; å like (få sansen for) ; v ; asp=pf; ipf: sviđati se ; ek=svideti se
+kazati ; å si ; v ; nt=Presens: kažem … Brukes som presens av reći. ; ex=Kaži mi istinu.|Si meg sannheten.
+očekivati ; å forvente ; v ; nt=Presens: očekujem … ; ex=Nisam to očekivao.|Det hadde jeg ikke ventet.
+dogovoriti se ; å avtale ; v ; asp=pf; ipf: dogovarati se ; ex=Dogovorili smo se.|Vi har avtalt det.
+svidjeti se ; å like (få sansen for) ; v ; asp=pf; ipf: sviđati se ; ek=svideti se ; ex=Svidjelo mi se.|Jeg likte det.
 nedostajati ; å savne; å mangle ; v ; ex=Nedostaješ mi.|Jeg savner deg.
-upitati ; å spørre ; v ; asp=pf; ipf: pitati
-odgovarati ; å svare; å passe ; v ; asp=ipf; pf: odgovoriti
-ostavljati ; å forlate (gjentatt) ; v ; asp=ipf; pf: ostaviti
-dolaziti ; å komme ; v ; asp=ipf; pf: doći
-odlaziti ; å dra ; v ; asp=ipf; pf: otići
-izlaziti ; å gå ut ; v ; asp=ipf; pf: izaći
-ulaziti ; å gå inn ; v ; asp=ipf; pf: ući
-vraćati ; å returnere ; v ; asp=ipf; pf: vratiti
-davati ; å gi ; v ; asp=ipf; pf: dati ; nt=Presens: dajem …
-uzimati ; å ta ; v ; asp=ipf; pf: uzeti
-kupovati ; å kjøpe (pleie å) ; v ; asp=ipf; pf: kupiti ; nt=Presens: kupujem …
-prodavati ; å selge ; v ; asp=ipf; pf: prodati ; nt=Presens: prodajem …
-pomagati ; å hjelpe ; v ; asp=ipf; pf: pomoći ; nt=Presens: pomažem …
-počinjati ; å begynne ; v ; asp=ipf; pf: početi
-zaboravljati ; å glemme (ofte) ; v ; asp=ipf; pf: zaboraviti
-gubiti ; å miste; å tape ; v ; asp=ipf; pf: izgubiti
-nalaziti ; å finne ; v ; asp=ipf; pf: naći ; nt=Nalaziti se = å befinne seg.
-otvarati ; å åpne ; v ; asp=ipf; pf: otvoriti
-zatvarati ; å lukke ; v ; asp=ipf; pf: zatvoriti
-plaćati ; å betale ; v ; asp=ipf; pf: platiti
-slati ; å sende ; v ; asp=ipf; pf: poslati ; nt=Presens: šaljem …
-mačka ; katt ; n:z ; an ; cat=pe ; nd=katten ; ux=sib ; nt=Dat/lok: mački. ; ns
-konj ; hest ; n:m ; an ; ux=em
-krava ; ku ; n:z ; an
-ovca ; sau ; n:z ; an
-svinja ; gris ; n:z ; an ; nt=Også skjellsord.
-ptica ; fugl ; n:z ; an
-kokoš ; høne ; n:z ; an ; ux=z-kons
-pile ; kylling ; n:s ; st=pilet ; ux=stem-s ; nt=Gen: pileta. Piletina = kyllingkjøtt.
-medvjed ; bjørn ; n:m ; an ; ek=medved
-vuk ; ulv ; n:m ; an
-lisica ; rev ; n:z ; an
-zmija ; slange ; n:z ; an
-miš ; mus ; n:m ; an ; ux=em
-životinja ; dyr ; n:z
-drvo ; tre ; n:s ; pl=drveta / stabla
-cvijet ; blomst ; n:m ; ek=cvet ; pl=cvijeće (samlet)
-trava ; gress ; n:z
-kamen ; stein ; n:m ; pl=kamenje (samlet)
-zemljište ; tomt ; n:s
-obala ; kyst; bredd ; n:z
-otok ; øy ; n:m ; nt=Bosnisk og serbisk også: ostrvo.
-brdo ; ås; høyde ; n:s
-dolina ; dal ; n:z
-pijesak ; sand ; n:m ; st=pijesk ; ek=pesak ; ux=flykt
-zrak ; luft ; n:m ; nt=Serbisk: vazduh.
-vazduh ; luft ; n:m ; nt=Bosnisk og serbisk. Kroatisk: zrak.
-vrućina ; hete ; n:z
-hladnoća ; kulde ; n:z
-oluja ; storm ; n:z
-magla ; tåke ; n:z
-oblak ; sky ; n:m
-sjever ; nord ; n:m ; ek=sever
-jug ; sør ; n:m
-istok ; øst ; n:m
-zapad ; vest ; n:m
-centar ; sentrum ; n:m ; st=centr ; ux=flykt ; nt=U centru.
-park ; park ; n:m ; cat=pl ; nd=i parken ; ndir=til parken
-trg ; torg; plass ; n:m ; prep=na ; nt=Na trgu.
-cesta ; vei ; n:z
-saobraćaj ; trafikk ; n:m ; nt=Kroatisk: promet.
-semafor ; lyskryss ; n:m
-parking ; parkering ; n:m
-benzin ; bensin ; n:m
-pošta ; post; postkontor ; n:z ; cat=pl ; prep=na ; nd=på posten ; ndir=på posten
-policijska stanica ; politistasjon ; x
-ambasada ; ambassade ; n:z
-muzej ; museum ; n:m
-biblioteka ; bibliotek ; n:z ; ux=sib ; nt=Kroatisk: knjižnica.
-igralište ; lekeplass ; n:s
-bazen ; svømmebasseng ; n:m
-plaža ; strand ; n:z ; cat=pl ; prep=na ; nd=på stranden ; ndir=til stranden
-minut ; minutt ; n:m ; nt=Også minuta (ž).
-sekunda ; sekund ; n:z
-podne ; middag (kl. 12) ; n:s ; nt=U podne = klokka tolv.
-ponoć ; midnatt ; n:z ; ux=z-kons
-veče ; kveld ; n:s ; nt=Bosnisk og serbisk: to veče. Kroatisk: večer (ž).
-vijek ; århundre ; n:m ; ek=vek
-budućnost ; fremtid ; n:z ; ux=z-kons
-sadašnjost ; nåtid ; n:z ; ux=z-kons
-datum ; dato ; n:m
-kalendar ; kalender ; n:m
-januar ; januar ; n:m ; nt=Kroatisk: siječanj.
-februar ; februar ; n:m
-mart ; mars ; n:m
-april ; april ; n:m
-maj ; mai ; n:m
-juni ; juni ; n:m
-juli ; juli ; n:m
-august ; august ; n:m
-septembar ; september ; n:m ; st=septembr ; ux=flykt
-oktobar ; oktober ; n:m ; st=oktobr ; ux=flykt
-novembar ; november ; n:m ; st=novembr ; ux=flykt
-decembar ; desember ; n:m ; st=decembr ; ux=flykt
-gazda ; sjef; eier ; n:m ; an ; ux=m-a ; nt=Hankjønn på -a.
-kolega ; kollega ; n:m ; an ; ux=m-a ; nt=Hankjønn på -a. Kvinne: koleginica.
-kompjuter ; datamaskin ; n:m ; nt=Kroatisk: računalo.
-internet ; internett ; n:m
-mobitel ; mobiltelefon ; n:m ; nt=Serbisk: mobilni.
-mejl ; e-post ; n:m ; nt=Også e-mail.
-ekran ; skjerm ; n:m
-dugme ; knapp ; n:s ; st=dugmet ; ux=stem-s ; nt=Gen: dugmeta.
-fotografija ; fotografi ; n:z
-kamera ; kamera ; n:z
-ogledalo ; speil ; n:s
-lampa ; lampe ; n:z
-svjetlo ; lys ; n:s ; ek=svetlo
-struja ; strøm ; n:z
-česma ; vannkran; fontene ; n:z ; nt=Bosnisk. Kroatisk: slavina.
-frižider ; kjøleskap ; n:m
-šporet ; komfyr ; n:m ; nt=Dagligtale. Også štednjak.
-sudopera ; oppvaskkum ; n:z
-jastuk ; pute ; n:m
-deka ; teppe; pledd ; n:z ; ux=sib
-ormar ; skap ; n:m
-polica ; hylle ; n:z
-tepih ; teppe (på gulvet) ; n:m
-kauč ; sofa ; n:m ; ux=em
-fotelja ; lenestol ; n:z
-stepenice ; trapp ; n:z ; pt ; ux=pt ; nt=Bare flertall.
-lift ; heis ; n:m
-sprat ; etasje ; n:m ; nt=Kroatisk: kat.
-balkon ; balkong ; n:m
-garaža ; garasje ; n:z
-kapija ; port ; n:z
-smeće ; søppel ; n:s
-sapun ; såpe ; n:m
-peškir ; håndkle ; n:m ; nt=Kroatisk: ručnik.
-četka ; børste ; n:z ; ux=sib
-lijekovi ; medisiner ; x ; nt=Flertall av lijek.
-doktorica ; lege (kvinne) ; n:z ; an
-medicinska sestra ; sykepleier ; x
+upitati ; å spørre ; v ; asp=pf; ipf: pitati ; ex=Upitao me je gdje živim.|Han spurte meg hvor jeg bor.
+odgovarati ; å svare; å passe ; v ; asp=ipf; pf: odgovoriti ; ex=Ne odgovara mi na poruke.|Han svarer ikke på meldingene mine.
+ostavljati ; å forlate (gjentatt) ; v ; asp=ipf; pf: ostaviti ; ex=Uvijek ostavlja ključeve na stolu.|Han legger alltid nøklene på bordet.
+dolaziti ; å komme ; v ; asp=ipf; pf: doći ; ex=Dolazim za pet minuta.|Jeg kommer om fem minutter.
+odlaziti ; å dra ; v ; asp=ipf; pf: otići ; ex=Odlaziš li već?|Går du allerede?
+izlaziti ; å gå ut ; v ; asp=ipf; pf: izaći ; ex=Izlazimo večeras?|Skal vi gå ut i kveld?
+ulaziti ; å gå inn ; v ; asp=ipf; pf: ući ; ex=Ne ulazi bez kucanja.|Ikke gå inn uten å banke på.
+vraćati ; å returnere ; v ; asp=ipf; pf: vratiti ; ex=Uvijek vraća knjige na vrijeme.|Hun leverer alltid bøkene i tide.
+davati ; å gi ; v ; asp=ipf; pf: dati ; nt=Presens: dajem … ; ex=Daje mi savjete.|Han gir meg råd.
+uzimati ; å ta ; v ; asp=ipf; pf: uzeti ; ex=Uzimam lijek svaki dan.|Jeg tar medisin hver dag.
+kupovati ; å kjøpe (pleie å) ; v ; asp=ipf; pf: kupiti ; nt=Presens: kupujem … ; ex=Kupujem hljeb svako jutro.|Jeg kjøper brød hver morgen.
+prodavati ; å selge ; v ; asp=ipf; pf: prodati ; nt=Presens: prodajem … ; ex=Prodaje voće na pijaci.|Han selger frukt på torget.
+pomagati ; å hjelpe ; v ; asp=ipf; pf: pomoći ; nt=Presens: pomažem … ; ex=Uvijek mi pomaže.|Hun hjelper meg alltid.
+počinjati ; å begynne ; v ; asp=ipf; pf: početi ; ex=Film počinje u osam.|Filmen begynner klokka åtte.
+zaboravljati ; å glemme (ofte) ; v ; asp=ipf; pf: zaboraviti ; ex=Stalno zaboravljam imena.|Jeg glemmer alltid navn.
+gubiti ; å miste; å tape ; v ; asp=ipf; pf: izgubiti ; ex=Stalno gubim ključeve.|Jeg mister stadig nøklene.
+nalaziti ; å finne ; v ; asp=ipf; pf: naći ; nt=Nalaziti se = å befinne seg. ; ex=Gdje se nalazi hotel?|Hvor ligger hotellet?
+otvarati ; å åpne ; v ; asp=ipf; pf: otvoriti ; ex=Prodavnica se otvara u osam.|Butikken åpner klokka åtte.
+zatvarati ; å lukke ; v ; asp=ipf; pf: zatvoriti ; ex=Kada zatvarate?|Når stenger dere?
+plaćati ; å betale ; v ; asp=ipf; pf: platiti ; ex=Ja plaćam danas.|Jeg betaler i dag.
+slati ; å sende ; v ; asp=ipf; pf: poslati ; nt=Presens: šaljem … ; ex=Šalje mi poruke svaki dan.|Han sender meg meldinger hver dag.
+mačka ; katt ; n:z ; an ; cat=pe ; nd=katten ; ux=sib ; nt=Dat/lok: mački. ; ns ; ex=Mačka spava na kauču.|Katten sover på sofaen.
+konj ; hest ; n:m ; an ; ux=em ; ex=Djed ima konja.|Bestefar har en hest.
+krava ; ku ; n:z ; an ; ex=Krava daje mlijeko.|Kua gir melk.
+ovca ; sau ; n:z ; an ; ex=Ovce su na brdu.|Sauene er oppe i lia.
+svinja ; gris ; n:z ; an ; nt=Også skjellsord. ; ex=Ne jedemo svinjetinu.|Vi spiser ikke svinekjøtt.
+ptica ; fugl ; n:z ; an ; ex=Ptica pjeva na prozoru.|En fugl synger i vinduet.
+kokoš ; høne ; n:z ; an ; ux=z-kons ; ex=Kokoš snese jaje.|Høna legger et egg.
+pile ; kylling ; n:s ; st=pilet ; ux=stem-s ; nt=Gen: pileta. Piletina = kyllingkjøtt. ; ex=Pile s krompirom.|Kylling med poteter.
+medvjed ; bjørn ; n:m ; an ; ek=medved ; ex=U šumi ima medvjeda.|Det er bjørn i skogen.
+vuk ; ulv ; n:m ; an ; ex=Vuk je opasan.|Ulven er farlig.
+lisica ; rev ; n:z ; an ; ex=Lisica je lukava.|Reven er lur.
+zmija ; slange ; n:z ; an ; ex=Bojim se zmija.|Jeg er redd for slanger.
+miš ; mus ; n:m ; an ; ux=em ; ex=Mačka je uhvatila miša.|Katten fanget en mus.
+životinja ; dyr ; n:z ; ex=Voliš li životinje?|Er du glad i dyr?
+drvo ; tre ; n:s ; pl=drveta / stabla ; ex=Sjedimo ispod drveta.|Vi sitter under treet.
+cvijet ; blomst ; n:m ; ek=cvet ; pl=cvijeće (samlet) ; ex=Donio sam ti cvijeće.|Jeg har tatt med blomster til deg.
+trava ; gress ; n:z ; ex=Djeca se igraju na travi.|Barna leker i gresset.
+kamen ; stein ; n:m ; pl=kamenje (samlet) ; ex=Stari most je od kamena.|Den gamle brua er av stein.
+zemljište ; tomt ; n:s ; ex=Kupili su zemljište na selu.|De kjøpte en tomt på landet.
+obala ; kyst; bredd ; n:z ; ex=Šetamo obalom Neretve.|Vi går langs bredden av Neretva.
+otok ; øy ; n:m ; nt=Bosnisk og serbisk også: ostrvo. ; ex=Ljeti idemo na otok.|Om sommeren drar vi til en øy.
+brdo ; ås; høyde ; n:s ; ex=Kuća je na brdu.|Huset ligger oppe i lia.
+dolina ; dal ; n:z ; ex=Selo je u dolini.|Landsbyen ligger i en dal.
+pijesak ; sand ; n:m ; st=pijesk ; ek=pesak ; ux=flykt ; ex=Djeca se igraju u pijesku.|Barna leker i sanda.
+zrak ; luft ; n:m ; nt=Serbisk: vazduh. ; ex=Svjež zrak je dobar za tebe.|Frisk luft er bra for deg.
+vazduh ; luft ; n:m ; nt=Bosnisk og serbisk. Kroatisk: zrak. ; ex=Ovdje je vazduh čist.|Her er lufta ren.
+vrućina ; hete ; n:z ; ex=Kakva vrućina danas!|For en hete i dag!
+hladnoća ; kulde ; n:z ; ex=Ne volim hladnoću.|Jeg liker ikke kulde.
+oluja ; storm ; n:z ; ex=Dolazi oluja.|Det er storm på vei.
+magla ; tåke ; n:z ; ex=Jutros je bila magla.|Det var tåke i morges.
+oblak ; sky ; n:m ; ex=Nema ni oblaka na nebu.|Det er ikke en sky på himmelen.
+sjever ; nord ; n:m ; ek=sever ; ex=Živim na sjeveru Norveške.|Jeg bor i Nord-Norge.
+jug ; sør ; n:m ; ex=Mostar je na jugu.|Mostar ligger i sør.
+istok ; øst ; n:m ; ex=Sunce izlazi na istoku.|Sola står opp i øst.
+zapad ; vest ; n:m ; ex=Sunce zalazi na zapadu.|Sola går ned i vest.
+centar ; sentrum ; n:m ; st=centr ; ux=flykt ; nt=U centru. ; ex=Stan je u centru grada.|Leiligheten ligger i sentrum.
+park ; park ; n:m ; cat=pl ; nd=i parken ; ndir=til parken ; ex=Šetamo u parku.|Vi går tur i parken.
+trg ; torg; plass ; n:m ; prep=na ; nt=Na trgu. ; ex=Vidimo se na trgu.|Vi ses på torget.
+cesta ; vei ; n:z ; ex=Cesta je zatvorena.|Veien er stengt.
+saobraćaj ; trafikk ; n:m ; nt=Kroatisk: promet. ; ex=Saobraćaj je užasan.|Trafikken er forferdelig.
+semafor ; lyskryss ; n:m ; ex=Stani na semaforu.|Stopp ved lyskrysset.
+parking ; parkering ; n:m ; ex=Nema parkinga u centru.|Det er ingen parkering i sentrum.
+benzin ; bensin ; n:m ; ex=Benzin je skup.|Bensinen er dyr.
+pošta ; post; postkontor ; n:z ; cat=pl ; prep=na ; nd=på posten ; ndir=på posten ; ex=Idem na poštu.|Jeg går på posten.
+policijska stanica ; politistasjon ; x ; ex=Gdje je policijska stanica?|Hvor er politistasjonen?
+ambasada ; ambassade ; n:z ; ex=Norveška ambasada je u Sarajevu.|Den norske ambassaden ligger i Sarajevo.
+muzej ; museum ; n:m ; ex=Muzej je zanimljiv.|Museet er interessant.
+biblioteka ; bibliotek ; n:z ; ux=sib ; nt=Kroatisk: knjižnica. ; ex=Učim u biblioteci.|Jeg studerer på biblioteket.
+igralište ; lekeplass ; n:s ; ex=Djeca su na igralištu.|Barna er på lekeplassen.
+bazen ; svømmebasseng ; n:m ; ex=Idemo na bazen.|Vi skal i svømmehallen.
+plaža ; strand ; n:z ; cat=pl ; prep=na ; nd=på stranden ; ndir=til stranden ; ex=Ležimo na plaži.|Vi ligger på stranden.
+minut ; minutt ; n:m ; nt=Også minuta (ž). ; ex=Samo minut!|Bare et minutt!
+sekunda ; sekund ; n:z ; ex=Sačekaj sekundu.|Vent et sekund.
+podne ; middag (kl. 12) ; n:s ; nt=U podne = klokka tolv. ; ex=Vidimo se u podne.|Vi ses klokka tolv.
+ponoć ; midnatt ; n:z ; ux=z-kons ; ex=Vratio se u ponoć.|Han kom tilbake ved midnatt.
+veče ; kveld ; n:s ; nt=Bosnisk og serbisk: to veče. Kroatisk: večer (ž). ; ex=Lijepo veče!|For en fin kveld!
+vijek ; århundre ; n:m ; ek=vek ; ex=Ova kuća je iz prošlog vijeka.|Dette huset er fra forrige århundre.
+budućnost ; fremtid ; n:z ; ux=z-kons ; ex=Mislim na budućnost.|Jeg tenker på fremtiden.
+sadašnjost ; nåtid ; n:z ; ux=z-kons ; ex=Živi u sadašnjosti.|Lev i nuet.
+datum ; dato ; n:m ; ex=Koji je danas datum?|Hvilken dato er det i dag?
+kalendar ; kalender ; n:m ; ex=Pogledaj kalendar.|Se i kalenderen.
+januar ; januar ; n:m ; nt=Kroatisk: siječanj. ; ex=U januaru pada snijeg.|I januar snør det.
+februar ; februar ; n:m ; ex=Februar je kratak mjesec.|Februar er en kort måned.
+mart ; mars ; n:m ; ex=Rođen sam u martu.|Jeg er født i mars.
+april ; april ; n:m ; ex=U aprilu je proljeće.|I april er det vår.
+maj ; mai ; n:m ; ex=Prvi maj je praznik.|Første mai er en fridag.
+juni ; juni ; n:m ; ex=Škola završava u junu.|Skolen slutter i juni.
+juli ; juli ; n:m ; ex=U julu idemo na more.|I juli drar vi til sjøen.
+august ; august ; n:m ; ex=U augustu je najtoplije.|August er varmest.
+septembar ; september ; n:m ; st=septembr ; ux=flykt ; ex=U septembru počinje škola.|Skolen begynner i september.
+oktobar ; oktober ; n:m ; st=oktobr ; ux=flykt ; ex=Oktobar je lijep u Sarajevu.|Oktober er fin i Sarajevo.
+novembar ; november ; n:m ; st=novembr ; ux=flykt ; ex=Novembar je mračan.|November er mørk.
+decembar ; desember ; n:m ; st=decembr ; ux=flykt ; ex=U decembru je hladno.|Det er kaldt i desember.
+gazda ; sjef; eier ; n:m ; an ; ux=m-a ; nt=Hankjønn på -a. ; ex=Gazda nam je dao slobodan dan.|Sjefen ga oss en fridag.
+kolega ; kollega ; n:m ; an ; ux=m-a ; nt=Hankjønn på -a. Kvinne: koleginica. ; ex=Moj kolega je iz Tuzle.|Kollegaen min er fra Tuzla.
+kompjuter ; datamaskin ; n:m ; nt=Kroatisk: računalo. ; ex=Kompjuter mi ne radi.|Datamaskinen min virker ikke.
+internet ; internett ; n:m ; ex=Ima li ovdje interneta?|Er det internett her?
+mobitel ; mobiltelefon ; n:m ; nt=Serbisk: mobilni. ; ex=Gdje mi je mobitel?|Hvor er mobilen min?
+mejl ; e-post ; n:m ; nt=Også e-mail. ; ex=Poslat ću ti mejl.|Jeg sender deg en e-post.
+ekran ; skjerm ; n:m ; ex=Ekran je razbijen.|Skjermen er knust.
+dugme ; knapp ; n:s ; st=dugmet ; ux=stem-s ; nt=Gen: dugmeta. ; ex=Pritisni dugme.|Trykk på knappen.
+fotografija ; fotografi ; n:z ; ex=Ovo je stara fotografija.|Dette er et gammelt fotografi.
+kamera ; kamera ; n:z ; ex=Kamera snima.|Kameraet filmer.
+ogledalo ; speil ; n:s ; ex=Pogledaj se u ogledalo.|Se deg i speilet.
+lampa ; lampe ; n:z ; ex=Upali lampu.|Slå på lampen.
+svjetlo ; lys ; n:s ; ek=svetlo ; ex=Ugasi svjetlo.|Slå av lyset.
+struja ; strøm ; n:z ; ex=Nema struje.|Strømmen er borte.
+česma ; vannkran; fontene ; n:z ; nt=Bosnisk. Kroatisk: slavina. ; ex=Pij vodu sa česme.|Drikk vann fra kranen.
+frižider ; kjøleskap ; n:m ; ex=Mlijeko je u frižideru.|Melken er i kjøleskapet.
+šporet ; komfyr ; n:m ; nt=Dagligtale. Også štednjak. ; ex=Lonac je na šporetu.|Kjelen står på komfyren.
+sudopera ; oppvaskkum ; n:z ; ex=Suđe je u sudoperi.|Oppvasken står i vasken.
+jastuk ; pute ; n:m ; ex=Treba mi još jedan jastuk.|Jeg trenger en pute til.
+deka ; teppe; pledd ; n:z ; ux=sib ; ex=Pokrij se dekom.|Dekk deg med et pledd.
+ormar ; skap ; n:m ; ex=Odjeća je u ormaru.|Klærne er i skapet.
+polica ; hylle ; n:z ; ex=Knjiga je na polici.|Boka står i hylla.
+tepih ; teppe (på gulvet) ; n:m ; ex=Stari tepih iz Bosne.|Et gammelt teppe fra Bosnia.
+kauč ; sofa ; n:m ; ux=em ; ex=Spavam na kauču.|Jeg sover på sofaen.
+fotelja ; lenestol ; n:z ; ex=Djed sjedi u fotelji.|Bestefar sitter i lenestolen.
+stepenice ; trapp ; n:z ; pt ; ux=pt ; nt=Bare flertall. ; ex=Idi stepenicama.|Ta trappa.
+lift ; heis ; n:m ; ex=Lift ne radi.|Heisen virker ikke.
+sprat ; etasje ; n:m ; nt=Kroatisk: kat. ; ex=Na kojem spratu živiš?|I hvilken etasje bor du?
+balkon ; balkong ; n:m ; ex=Pijemo kafu na balkonu.|Vi drikker kaffe på balkongen.
+garaža ; garasje ; n:z ; ex=Auto je u garaži.|Bilen står i garasjen.
+kapija ; port ; n:z ; ex=Zatvori kapiju.|Lukk porten.
+smeće ; søppel ; n:s ; ex=Iznesi smeće.|Ta ut søpla.
+sapun ; såpe ; n:m ; ex=Operi ruke sapunom.|Vask hendene med såpe.
+peškir ; håndkle ; n:m ; nt=Kroatisk: ručnik. ; ex=Treba mi čist peškir.|Jeg trenger et rent håndkle.
+četka ; børste ; n:z ; ux=sib ; ex=Četka za kosu.|Hårbørste.
+lijekovi ; medisiner ; x ; nt=Flertall av lijek. ; ex=Uzimaš li lijekove?|Tar du medisiner?
+doktorica ; lege (kvinne) ; n:z ; an ; ex=Doktorica je ljubazna.|Legen er vennlig.
+medicinska sestra ; sykepleier ; x ; ex=Medicinska sestra je donijela lijek.|Sykepleieren kom med medisinen.
 hitna pomoć ; ambulanse; legevakt ; x ; ex=Zovi hitnu pomoć!|Ring ambulansen!
-glavobolja ; hodepine ; n:z
-temperatura ; feber; temperatur ; n:z
-prehlada ; forkjølelse ; n:z
-kašalj ; hoste ; n:m ; st=kašlj ; ux=flykt
-rana ; sår ; n:z
+glavobolja ; hodepine ; n:z ; ex=Imam glavobolju.|Jeg har hodepine.
+temperatura ; feber; temperatur ; n:z ; ex=Imaš li temperaturu?|Har du feber?
+prehlada ; forkjølelse ; n:z ; ex=Imam prehladu.|Jeg er forkjølet.
+kašalj ; hoste ; n:m ; st=kašlj ; ux=flykt ; ex=Imam jak kašalj.|Jeg har kraftig hoste.
+rana ; sår ; n:z ; ex=Rana je mala.|Såret er lite.
 zdravlje ; helse ; n:s ; ex=Na zdravlje!|Skål! / Prosit!
-djevojčica ; liten jente ; n:z ; an
-dječak ; gutt ; n:m ; an ; ek=dečak
-mladić ; ung mann ; n:m ; an
-starac ; gammel mann ; n:m ; st=starc ; an ; ux=flykt
-starica ; gammel dame ; n:z ; an
-par ; par ; n:m
-brak ; ekteskap ; n:m
-razvod ; skilsmisse ; n:m
-ljubavnik ; elsker ; n:m ; an
-poljubac ; kyss ; n:m ; st=poljupc ; nt=Gen: poljupca.
-zagrljaj ; klem ; n:m
-osmijeh ; smil ; n:m ; ek=osmeh
-suza ; tåre ; n:z
-početak ; begynnelse ; n:m ; st=početk ; ux=flykt
-sredina ; midten ; n:z
-razlika ; forskjell ; n:z ; ux=sib
-cilj ; mål ; n:m ; ux=em
-uspjeh ; suksess ; n:m ; ek=uspeh
-neuspjeh ; fiasko ; n:m ; ek=neuspeh
-napredak ; fremgang ; n:m ; st=napredk ; ux=flykt
-iskustvo ; erfaring ; n:s
-znanje ; kunnskap ; n:s
-nauka ; vitenskap ; n:z ; ux=sib ; nt=Kroatisk: znanost.
-historija ; historie ; n:z ; nt=Serbisk: istorija. Kroatisk: povijest.
-kultura ; kultur ; n:z
-tradicija ; tradisjon ; n:z
-religija ; religion ; n:z
-vjera ; tro ; n:z ; ek=vera
-duh ; ånd ; n:m
-pakao ; helvete ; n:m ; st=pakl ; ux=flykt
-raj ; paradis ; n:m
-anđeo ; engel ; n:m ; st=anđel ; an ; nt=Gen: anđela.
-đavo ; djevel ; n:m ; an ; ux=m-o ; nt=Gen: đavola. Idi do đavola! = Dra til helvete!
-čudo ; mirakel; under ; n:s
-priroda ; natur ; n:z
-svemir ; universet ; n:m
-domovina ; hjemland ; n:z
-inostranstvo ; utlandet ; n:s ; nt=U inostranstvu = i utlandet.
-riječnik ; ordbok ; n:m ; ek=rečnik
-gramatika ; grammatikk ; n:z ; ux=sib
-slovo ; bokstav ; n:s
-rečenica ; setning ; n:z
-značenje ; betydning ; n:s
-prijevod ; oversettelse ; n:m ; ek=prevod
-izgovor ; uttale; unnskyldning ; n:m
-naglasak ; aksent; trykk ; n:m ; st=naglask ; ux=flykt
-dijeliti ; å dele ; v ; asp=ipf; pf: podijeliti ; ek=deliti
-podijeliti ; å dele (opp) ; v ; asp=pf; ipf: dijeliti ; ek=podeliti
-brojati ; å telle ; v ; asp=ipf; pf: izbrojati
-mjeriti ; å måle ; v ; ek=meriti
-vagati ; å veie ; v
-rezati ; å skjære ; v ; nt=Presens: režem …
-lomiti ; å knekke ; v ; asp=ipf; pf: slomiti
+djevojčica ; liten jente ; n:z ; an ; ex=Djevojčica se igra.|Den lille jenta leker.
+dječak ; gutt ; n:m ; an ; ek=dečak ; ex=Dječak trči.|Gutten løper.
+mladić ; ung mann ; n:m ; an ; ex=Jedan mladić mi je pomogao.|En ung mann hjalp meg.
+starac ; gammel mann ; n:m ; st=starc ; an ; ux=flykt ; ex=Starac sjedi na klupi.|En gammel mann sitter på benken.
+starica ; gammel dame ; n:z ; an ; ex=Starica hrani golubove.|En gammel dame mater duene.
+par ; par ; n:m ; ex=Oni su lijep par.|De er et fint par.
+brak ; ekteskap ; n:m ; ex=Sretan brak.|Et lykkelig ekteskap.
+razvod ; skilsmisse ; n:m ; ex=Razvod je bio težak.|Skilsmissen var vanskelig.
+ljubavnik ; elsker ; n:m ; an ; ex=Ima ljubavnika.|Hun har en elsker.
+poljubac ; kyss ; n:m ; st=poljupc ; nt=Gen: poljupca. ; ex=Daj mi poljubac.|Gi meg et kyss.
+zagrljaj ; klem ; n:m ; ex=Treba mi zagrljaj.|Jeg trenger en klem.
+osmijeh ; smil ; n:m ; ek=osmeh ; ex=Ima lijep osmijeh.|Hun har et fint smil.
+suza ; tåre ; n:z ; ex=Suze radosnice.|Gledestårer.
+početak ; begynnelse ; n:m ; st=početk ; ux=flykt ; ex=Ovo je tek početak.|Dette er bare begynnelsen.
+sredina ; midten ; n:z ; ex=Sjedi u sredini.|Sett deg i midten.
+razlika ; forskjell ; n:z ; ux=sib ; ex=Koja je razlika?|Hva er forskjellen?
+cilj ; mål ; n:m ; ux=em ; ex=Moj cilj je da govorim bosanski.|Målet mitt er å snakke bosnisk.
+uspjeh ; suksess ; n:m ; ek=uspeh ; ex=Puno uspjeha!|Lykke til!
+neuspjeh ; fiasko ; n:m ; ek=neuspeh ; ex=Neuspjeh je dio učenja.|Å mislykkes er en del av læringen.
+napredak ; fremgang ; n:m ; st=napredk ; ux=flykt ; ex=Vidim veliki napredak.|Jeg ser stor fremgang.
+iskustvo ; erfaring ; n:s ; ex=Imam iskustva s tim.|Jeg har erfaring med det.
+znanje ; kunnskap ; n:s ; ex=Znanje je moć.|Kunnskap er makt.
+nauka ; vitenskap ; n:z ; ux=sib ; nt=Kroatisk: znanost. ; ex=Nauka je zanimljiva.|Vitenskap er interessant.
+historija ; historie ; n:z ; nt=Serbisk: istorija. Kroatisk: povijest. ; ex=Volim historiju Bosne.|Jeg er glad i Bosnias historie.
+kultura ; kultur ; n:z ; ex=Bosanska kultura je bogata.|Den bosniske kulturen er rik.
+tradicija ; tradisjon ; n:z ; ex=To je stara tradicija.|Det er en gammel tradisjon.
+religija ; religion ; n:z ; ex=Poštujem svaku religiju.|Jeg respekterer alle religioner.
+vjera ; tro ; n:z ; ek=vera ; ex=Vjera mu je važna.|Troen er viktig for ham.
+duh ; ånd ; n:m ; ex=Ima dobar duh.|Han har et godt humør.
+pakao ; helvete ; n:m ; st=pakl ; ux=flykt ; ex=Ovo je pakao!|Dette er et helvete!
+raj ; paradis ; n:m ; ex=Ovo mjesto je raj.|Dette stedet er et paradis.
+anđeo ; engel ; n:m ; st=anđel ; an ; nt=Gen: anđela. ; ex=Ti si anđeo!|Du er en engel!
+đavo ; djevel ; n:m ; an ; ux=m-o ; nt=Gen: đavola. Idi do đavola! = Dra til helvete! ; ex=Idi do đavola!|Dra til helvete!
+čudo ; mirakel; under ; n:s ; ex=To je pravo čudo.|Det er et ekte mirakel.
+priroda ; natur ; n:z ; ex=Volim prirodu.|Jeg er glad i naturen.
+svemir ; universet ; n:m ; ex=Svemir je beskrajan.|Universet er uendelig.
+domovina ; hjemland ; n:z ; ex=Bosna je moja druga domovina.|Bosnia er mitt andre hjemland.
+inostranstvo ; utlandet ; n:s ; nt=U inostranstvu = i utlandet. ; ex=Radi u inostranstvu.|Han jobber i utlandet.
+riječnik ; ordbok ; n:m ; ek=rečnik ; ex=Pogledaj u riječnik.|Slå opp i ordboka.
+gramatika ; grammatikk ; n:z ; ux=sib ; ex=Gramatika je teška.|Grammatikken er vanskelig.
+slovo ; bokstav ; n:s ; ex=Kako se piše to slovo?|Hvordan skrives den bokstaven?
+rečenica ; setning ; n:z ; ex=Napiši jednu rečenicu.|Skriv én setning.
+značenje ; betydning ; n:s ; ex=Koje je značenje ove riječi?|Hva er betydningen av dette ordet?
+prijevod ; oversettelse ; n:m ; ek=prevod ; ex=Prijevod nije tačan.|Oversettelsen er ikke riktig.
+izgovor ; uttale; unnskyldning ; n:m ; ex=Tvoj izgovor je dobar.|Uttalen din er god.
+naglasak ; aksent; trykk ; n:m ; st=naglask ; ux=flykt ; ex=Imaš norveški naglasak.|Du har norsk aksent.
+dijeliti ; å dele ; v ; asp=ipf; pf: podijeliti ; ek=deliti ; ex=Dijelimo stan.|Vi deler leilighet.
+podijeliti ; å dele (opp) ; v ; asp=pf; ipf: dijeliti ; ek=podeliti ; ex=Podijeli kolač sa sestrom.|Del kaka med søsteren din.
+brojati ; å telle ; v ; asp=ipf; pf: izbrojati ; ex=Dijete broji do deset.|Barnet teller til ti.
+mjeriti ; å måle ; v ; ek=meriti ; ex=Mjeri temperaturu.|Han måler temperaturen.
+vagati ; å veie ; v ; ex=Prodavač vaga sir.|Selgeren veier osten.
+rezati ; å skjære ; v ; nt=Presens: režem … ; ex=Reži hljeb.|Skjær brødet.
+lomiti ; å knekke ; v ; asp=ipf; pf: slomiti ; ex=Ne lomi stolicu!|Ikke knekk stolen!
 slomiti ; å brekke ; v ; asp=pf; ipf: lomiti ; ex=Slomio sam ruku.|Jeg brakk armen.
-popiti ; å drikke opp ; v ; asp=pf; ipf: piti ; nt=Presens: popijem …
-pojesti ; å spise opp ; v ; asp=pf; ipf: jesti ; nt=Presens: pojedem …
-skuhati ; å koke (ferdig) ; v ; asp=pf; ipf: kuhati
-peći ; å bake; å steke ; v ; nt=Presens: pečem … Fortid: pekao/pekla.
-miješati ; å blande ; v ; ek=mešati
-sipati ; å helle ; v
-probati ; å smake; å prøve ; v
-kušati ; å smake ; v
-gristi ; å bite ; v ; nt=Presens: grizem …
-gutati ; å svelge ; v
-disati ; å puste ; v ; nt=Presens: dišem …
-kašljati ; å hoste ; v ; nt=Presens: kašljem …
-kihati ; å nyse ; v
-znojiti se ; å svette ; v
-drhtati ; å skjelve ; v ; nt=Presens: dršćem …
-zijevati ; å gjespe ; v ; ek=zevati
+popiti ; å drikke opp ; v ; asp=pf; ipf: piti ; nt=Presens: popijem … ; ex=Popij kafu dok je topla.|Drikk opp kaffen mens den er varm.
+pojesti ; å spise opp ; v ; asp=pf; ipf: jesti ; nt=Presens: pojedem … ; ex=Pojeo sam sve.|Jeg spiste opp alt.
+skuhati ; å koke (ferdig) ; v ; asp=pf; ipf: kuhati ; ex=Skuhat ću kafu.|Jeg skal koke kaffe.
+peći ; å bake; å steke ; v ; nt=Presens: pečem … Fortid: pekao/pekla. ; ex=Baka peče hljeb.|Bestemor baker brød.
+miješati ; å blande ; v ; ek=mešati ; ex=Miješaj supu.|Rør i suppen.
+sipati ; å helle ; v ; ex=Sipaj mi malo vode.|Hell i litt vann til meg.
+probati ; å smake; å prøve ; v ; ex=Probaj ovo!|Smak på dette!
+kušati ; å smake ; v ; ex=Kušaj, jako je ukusno.|Smak, det er veldig godt.
+gristi ; å bite ; v ; nt=Presens: grizem … ; ex=Pas ne grize.|Hunden biter ikke.
+gutati ; å svelge ; v ; ex=Boli me kad gutam.|Det gjør vondt når jeg svelger.
+disati ; å puste ; v ; nt=Presens: dišem … ; ex=Diši duboko.|Pust dypt.
+kašljati ; å hoste ; v ; nt=Presens: kašljem … ; ex=Cijelu noć kašljem.|Jeg har hostet hele natta.
+kihati ; å nyse ; v ; ex=Stalno kišem.|Jeg nyser hele tiden.
+znojiti se ; å svette ; v ; ex=Znojim se od vrućine.|Jeg svetter av varmen.
+drhtati ; å skjelve ; v ; nt=Presens: dršćem … ; ex=Drhtim od hladnoće.|Jeg skjelver av kulde.
+zijevati ; å gjespe ; v ; ek=zevati ; ex=Zijevaš, idi spavati.|Du gjesper, gå og legg deg.
 sanjati ; å drømme ; v ; ex=Sanjao sam te.|Jeg drømte om deg.
-buditi ; å vekke ; v ; asp=ipf; pf: probuditi
-zaspati ; å sovne ; v ; asp=pf; ipf: zaspivati ; nt=Presens: zaspim …
-odmoriti se ; å hvile seg ; v ; asp=pf; ipf: odmarati se
-umoriti se ; å bli trøtt ; v ; asp=pf
-razboljeti se ; å bli syk ; v ; asp=pf ; ek=razboleti se
-ozdraviti ; å bli frisk ; v ; asp=pf
-liječiti ; å behandle (medisinsk) ; v ; ek=lečiti
-operisati ; å operere ; v ; nt=Presens: operišem …
-povrijediti ; å skade ; v ; asp=pf ; ek=povrediti
-udariti ; å slå ; v ; asp=pf; ipf: udarati
-tući ; å slå; å banke ; v ; nt=Presens: tučem …
-gurati ; å dytte ; v
-vući ; å dra; å trekke ; v ; nt=Presens: vučem …
-podići ; å løfte ; v ; asp=pf; ipf: podizati ; nt=Presens: podignem …
-spustiti ; å senke ; v ; asp=pf; ipf: spuštati
-okrenuti ; å snu ; v ; asp=pf; ipf: okretati
-pomjeriti ; å flytte (litt) ; v ; asp=pf ; ek=pomeriti
-preseliti se ; å flytte (bosted) ; v ; asp=pf; ipf: seliti se
-sakriti ; å gjemme ; v ; asp=pf; ipf: skrivati ; nt=Presens: sakrijem …
-pobjeći ; å rømme ; v ; asp=pf; ipf: bježati ; ek=pobeći ; nt=Presens: pobjegnem …
-bježati ; å flykte; å løpe vekk ; v ; ek=bežati
-skočiti ; å hoppe ; v ; asp=pf; ipf: skakati
-penjati se ; å klatre ; v ; nt=Presens: penjem se …
+buditi ; å vekke ; v ; asp=ipf; pf: probuditi ; ex=Ne budi bebu.|Ikke vekk babyen.
+zaspati ; å sovne ; v ; asp=pf; ipf: zaspivati ; nt=Presens: zaspim … ; ex=Zaspao sam pred televizorom.|Jeg sovnet foran TV-en.
+odmoriti se ; å hvile seg ; v ; asp=pf; ipf: odmarati se ; ex=Odmori se malo.|Hvil deg litt.
+umoriti se ; å bli trøtt ; v ; asp=pf ; ex=Brzo se umorim.|Jeg blir fort sliten.
+razboljeti se ; å bli syk ; v ; asp=pf ; ek=razboleti se ; ex=Razbolio sam se.|Jeg har blitt syk.
+ozdraviti ; å bli frisk ; v ; asp=pf ; ex=Brzo ozdravi!|God bedring!
+liječiti ; å behandle (medisinsk) ; v ; ek=lečiti ; ex=Doktor liječi pacijente.|Legen behandler pasienter.
+operisati ; å operere ; v ; nt=Presens: operišem … ; ex=Operisali su mu koljeno.|De opererte kneet hans.
+povrijediti ; å skade ; v ; asp=pf ; ek=povrediti ; ex=Povrijedio sam nogu.|Jeg har skadet foten.
+udariti ; å slå ; v ; asp=pf; ipf: udarati ; ex=Udario sam glavu.|Jeg slo hodet.
+tući ; å slå; å banke ; v ; nt=Presens: tučem … ; ex=Ne tuci brata!|Ikke slå broren din!
+gurati ; å dytte ; v ; ex=Ne guraj!|Ikke dytt!
+vući ; å dra; å trekke ; v ; nt=Presens: vučem … ; ex=Vuci, ja guram.|Dra, så dytter jeg.
+podići ; å løfte ; v ; asp=pf; ipf: podizati ; nt=Presens: podignem … ; ex=Podigni ruku.|Løft hånden.
+spustiti ; å senke ; v ; asp=pf; ipf: spuštati ; ex=Spusti torbu.|Sett ned veska.
+okrenuti ; å snu ; v ; asp=pf; ipf: okretati ; ex=Okreni se.|Snu deg.
+pomjeriti ; å flytte (litt) ; v ; asp=pf ; ek=pomeriti ; ex=Pomjeri auto, molim te.|Flytt bilen, er du snill.
+preseliti se ; å flytte (bosted) ; v ; asp=pf; ipf: seliti se ; ex=Preselili smo se u Oslo.|Vi har flyttet til Oslo.
+sakriti ; å gjemme ; v ; asp=pf; ipf: skrivati ; nt=Presens: sakrijem … ; ex=Sakrio sam poklon.|Jeg har gjemt gaven.
+pobjeći ; å rømme ; v ; asp=pf; ipf: bježati ; ek=pobeći ; nt=Presens: pobjegnem … ; ex=Pas je pobjegao.|Hunden har rømt.
+bježati ; å flykte; å løpe vekk ; v ; ek=bežati ; ex=Bježi odavde!|Kom deg vekk herfra!
+skočiti ; å hoppe ; v ; asp=pf; ipf: skakati ; ex=Skočio je u rijeku.|Han hoppet i elva.
+penjati se ; å klatre ; v ; nt=Presens: penjem se … ; ex=Penjemo se na planinu.|Vi klatrer opp på fjellet.
 padati ; å falle ; v ; asp=ipf; pf: pasti ; ex=Pada kiša.|Det regner.
-voditi ljubav ; å elske (sex) ; x
-poljubiti ; å kysse ; v ; asp=pf; ipf: ljubiti
-ljubiti ; å kysse ; v ; asp=ipf; pf: poljubiti
-zagrliti ; å klemme ; v ; asp=pf; ipf: grliti
-udati se ; å gifte seg (om kvinne) ; v ; asp=pf ; nt=Udati se za + akk.
-oženiti se ; å gifte seg (om mann) ; v ; asp=pf ; nt=Oženiti se + instr.
-razvesti se ; å skille seg ; v ; asp=pf
-svađati se ; å krangle ; v ; asp=ipf; pf: posvađati se
-pomiriti se ; å forsone seg ; v ; asp=pf
-oprostiti se ; å ta farvel ; v ; asp=pf
-pozdraviti ; å hilse ; v ; asp=pf; ipf: pozdravljati
-upoznavati ; å bli kjent med ; v ; asp=ipf; pf: upoznati
-družiti se ; å henge med ; v
-igrati se ; å leke ; v
+voditi ljubav ; å elske (sex) ; x ; ex=Vodite ljubav, a ne rat.|Elsk, ikke krig.
+poljubiti ; å kysse ; v ; asp=pf; ipf: ljubiti ; ex=Poljubi me.|Kyss meg.
+ljubiti ; å kysse ; v ; asp=ipf; pf: poljubiti ; ex=Ljubi djecu prije spavanja.|Hun kysser barna før de legger seg.
+zagrliti ; å klemme ; v ; asp=pf; ipf: grliti ; ex=Zagrli me.|Gi meg en klem.
+udati se ; å gifte seg (om kvinne) ; v ; asp=pf ; nt=Udati se za + akk. ; ex=Udala se za Bekima.|Hun giftet seg med Bekim.
+oženiti se ; å gifte seg (om mann) ; v ; asp=pf ; nt=Oženiti se + instr. ; ex=Oženio se Lejlom.|Han giftet seg med Lejla.
+razvesti se ; å skille seg ; v ; asp=pf ; ex=Razveli su se prošle godine.|De skilte seg i fjor.
+svađati se ; å krangle ; v ; asp=ipf; pf: posvađati se ; ex=Ne svađajte se!|Ikke krangle!
+pomiriti se ; å forsone seg ; v ; asp=pf ; ex=Pomirili smo se.|Vi har blitt venner igjen.
+oprostiti se ; å ta farvel ; v ; asp=pf ; ex=Došao sam da se oprostim.|Jeg kom for å ta farvel.
+pozdraviti ; å hilse ; v ; asp=pf; ipf: pozdravljati ; ex=Pozdravi roditelje.|Hils foreldrene dine.
+upoznavati ; å bli kjent med ; v ; asp=ipf; pf: upoznati ; ex=Upoznajem nove ljude.|Jeg blir kjent med nye folk.
+družiti se ; å henge med ; v ; ex=Družimo se vikendom.|Vi henger sammen i helgene.
+igrati se ; å leke ; v ; ex=Djeca se igraju vani.|Barna leker ute.
 šaliti se ; å spøke ; v ; ex=Šališ se?|Tuller du?
-zezati ; å tulle med ; v ; nt=Dagligtale.
+zezati ; å tulle med ; v ; nt=Dagligtale. ; ex=Ne zezaj me!|Ikke tull med meg!
 smetati ; å forstyrre ; v ; ex=Smeta li ti?|Plager det deg?
-ljutiti se ; å bli sint ; v
-radovati se ; å glede seg ; v ; nt=Presens: radujem se …
-stidjeti se ; å skamme seg ; v ; ek=stideti se
-osjetiti ; å kjenne (en følelse) ; v ; asp=pf; ipf: osjećati ; ek=osetiti
-primijetiti ; å legge merke til ; v ; asp=pf; ipf: primjećivati ; ek=primetiti
-shvatati ; å forstå ; v ; asp=ipf; pf: shvatiti
-naučiti se ; å lære seg ; v ; asp=pf
-vježbati ; å øve; å trene ; v ; ek=vežbati
-ponavljati ; å repetere ; v ; asp=ipf; pf: ponoviti
-prevoditi ; å oversette ; v ; asp=ipf; pf: prevesti
-izgovarati ; å uttale ; v ; asp=ipf; pf: izgovoriti
+ljutiti se ; å bli sint ; v ; ex=Nemoj se ljutiti.|Ikke bli sint.
+radovati se ; å glede seg ; v ; nt=Presens: radujem se … ; ex=Radujem se odmoru.|Jeg gleder meg til ferien.
+stidjeti se ; å skamme seg ; v ; ek=stideti se ; ex=Ne stidi se.|Ikke vær sjenert.
+osjetiti ; å kjenne (en følelse) ; v ; asp=pf; ipf: osjećati ; ek=osetiti ; ex=Osjetio sam bol.|Jeg kjente smerte.
+primijetiti ; å legge merke til ; v ; asp=pf; ipf: primjećivati ; ek=primetiti ; ex=Nisam primijetio.|Det la jeg ikke merke til.
+shvatati ; å forstå ; v ; asp=ipf; pf: shvatiti ; ex=Shvataš li?|Skjønner du?
+naučiti se ; å lære seg ; v ; asp=pf ; ex=Naučio sam se strpljenju.|Jeg har lært meg tålmodighet.
+vježbati ; å øve; å trene ; v ; ek=vežbati ; ex=Vježbam bosanski svaki dan.|Jeg øver på bosnisk hver dag.
+ponavljati ; å repetere ; v ; asp=ipf; pf: ponoviti ; ex=Ponavljaj za mnom.|Gjenta etter meg.
+prevoditi ; å oversette ; v ; asp=ipf; pf: prevesti ; ex=Prevodim knjigu.|Jeg oversetter en bok.
+izgovarati ; å uttale ; v ; asp=ipf; pf: izgovoriti ; ex=Kako se izgovara ova riječ?|Hvordan uttales dette ordet?
 pisati se ; å skrives ; v ; ex=Kako se piše?|Hvordan staves det?
-čitati naglas ; å lese høyt ; x
-pričati se ; å sladres ; v
-spominjati ; å nevne ; v ; asp=ipf; pf: spomenuti
-spomenuti ; å nevne ; v ; asp=pf; ipf: spominjati
-predložiti ; å foreslå ; v ; asp=pf; ipf: predlagati
+čitati naglas ; å lese høyt ; x ; ex=Čitaj naglas, molim te.|Les høyt, er du snill.
+pričati se ; å sladres ; v ; ex=Priča se da se ženi.|Det sies at han skal gifte seg.
+spominjati ; å nevne ; v ; asp=ipf; pf: spomenuti ; ex=Stalno te spominje.|Han nevner deg hele tiden.
+spomenuti ; å nevne ; v ; asp=pf; ipf: spominjati ; ex=Nije to spomenuo.|Det nevnte han ikke.
+predložiti ; å foreslå ; v ; asp=pf; ipf: predlagati ; ex=Predlažem da idemo.|Jeg foreslår at vi går.
 složiti se ; å være enig ; v ; asp=pf ; ex=Slažem se.|Jeg er enig.
-slagati se ; å være enig ; v ; nt=Presens: slažem se …
-tvrditi ; å påstå ; v
-dokazati ; å bevise ; v ; asp=pf; ipf: dokazivati
-ubijediti ; å overbevise ; v ; asp=pf ; ek=ubediti
-nagovoriti ; å overtale ; v ; asp=pf
-zamoliti ; å be (om) ; v ; asp=pf; ipf: moliti
-moliti ; å be ; v ; asp=ipf; pf: zamoliti
-dopustiti ; å tillate ; v ; asp=pf; ipf: dopuštati
-odbiti ; å avslå ; v ; asp=pf; ipf: odbijati
-prihvatiti ; å akseptere ; v ; asp=pf; ipf: prihvatati
-pristati ; å gå med på ; v ; asp=pf; ipf: pristajati
-izabrati se ; å bli valgt ; x
-glasati ; å stemme (ved valg) ; v
-pobijediti se ; å seire ; x
+slagati se ; å være enig ; v ; nt=Presens: slažem se … ; ex=Slažem se s tobom.|Jeg er enig med deg.
+tvrditi ; å påstå ; v ; ex=Tvrdi da je nevin.|Han påstår at han er uskyldig.
+dokazati ; å bevise ; v ; asp=pf; ipf: dokazivati ; ex=Možeš li to dokazati?|Kan du bevise det?
+ubijediti ; å overbevise ; v ; asp=pf ; ek=ubediti ; ex=Ubijedio me je.|Han overbeviste meg.
+nagovoriti ; å overtale ; v ; asp=pf ; ex=Nagovorio me da dođem.|Han overtalte meg til å komme.
+zamoliti ; å be (om) ; v ; asp=pf; ipf: moliti ; ex=Zamolio sam ga za pomoć.|Jeg ba ham om hjelp.
+moliti ; å be ; v ; asp=ipf; pf: zamoliti ; ex=Molim vas, sjedite.|Vær så snill, sett dere.
+dopustiti ; å tillate ; v ; asp=pf; ipf: dopuštati ; ex=Dopusti mi da objasnim.|La meg forklare.
+odbiti ; å avslå ; v ; asp=pf; ipf: odbijati ; ex=Odbio je ponudu.|Han takket nei til tilbudet.
+prihvatiti ; å akseptere ; v ; asp=pf; ipf: prihvatati ; ex=Prihvatam izvinjenje.|Jeg godtar unnskyldningen.
+pristati ; å gå med på ; v ; asp=pf; ipf: pristajati ; ex=Pristala je da dođe.|Hun gikk med på å komme.
+biti izabran ; å bli valgt ; x ; ex=Izabran je za predsjednika.|Han ble valgt til president.
+glasati ; å stemme (ved valg) ; v ; ex=Za koga glasaš?|Hvem stemmer du på?
+pobjednik ; vinner ; n:m ; an ; ek=pobednik ; ex=Ko je pobjednik?|Hvem er vinneren?
 izgubiti se ; å gå seg vill ; v ; asp=pf ; ex=Izgubio sam se.|Jeg har gått meg vill.
 snaći se ; å finne ut av det ; v ; asp=pf ; ex=Snaći ću se.|Jeg finner ut av det.
-pripremiti ; å forberede ; v ; asp=pf; ipf: pripremati
-organizovati ; å organisere ; v ; nt=Presens: organizujem …
-planirati ; å planlegge ; v
-rezervisati ; å reservere ; v ; nt=Presens: rezervišem …
+pripremiti ; å forberede ; v ; asp=pf; ipf: pripremati ; ex=Pripremila sam večeru.|Jeg har laget middag.
+organizovati ; å organisere ; v ; nt=Presens: organizujem … ; ex=Organizujemo zabavu.|Vi arrangerer en fest.
+planirati ; å planlegge ; v ; ex=Šta planiraš za ljeto?|Hva planlegger du i sommer?
+rezervisati ; å reservere ; v ; nt=Presens: rezervišem … ; ex=Rezervisao sam sto za dvoje.|Jeg har reservert bord for to.
 naručiti ; å bestille ; v ; asp=pf; ipf: naručivati ; ex=Naručio sam pizzu.|Jeg bestilte pizza.
-iznajmiti ; å leie ; v ; asp=pf; ipf: iznajmljivati
-posuditi ; å låne ; v ; asp=pf; ipf: posuđivati
-vratiti se ; å komme tilbake ; v ; asp=pf; ipf: vraćati se
-zakasniti ; å komme for sent ; v ; asp=pf; ipf: kasniti
-požuriti ; å skynde seg ; v ; asp=pf; ipf: žuriti
-čekati red ; å stå i kø ; x
-parkirati ; å parkere ; v
-skrenuti ; å svinge ; v ; asp=pf; ipf: skretati
-prijeći ; å krysse; å gå over ; v ; asp=pf; ipf: prelaziti ; ek=preći
-proći ; å gå forbi; å gå over ; v ; asp=pf; ipf: prolaziti ; nt=Fortid: prošao/prošla.
-zaustaviti ; å stoppe ; v ; asp=pf; ipf: zaustavljati
-nestajati ; å forsvinne ; v ; asp=ipf; pf: nestati
-pojaviti se ; å dukke opp ; v ; asp=pf; ipf: pojavljivati se
-događati se ; å skje ; v ; asp=ipf; pf: dogoditi se
-dešavati se ; å skje ; v ; asp=ipf; pf: desiti se
-izgledati kao ; å ligne på ; x
+iznajmiti ; å leie ; v ; asp=pf; ipf: iznajmljivati ; ex=Iznajmili smo auto.|Vi leide en bil.
+posuditi ; å låne ; v ; asp=pf; ipf: posuđivati ; ex=Možeš li mi posuditi olovku?|Kan du låne meg en penn?
+vratiti se ; å komme tilbake ; v ; asp=pf; ipf: vraćati se ; ex=Kad se vraćaš?|Når kommer du tilbake?
+zakasniti ; å komme for sent ; v ; asp=pf; ipf: kasniti ; ex=Zakasnio sam na voz.|Jeg kom for sent til toget.
+požuriti ; å skynde seg ; v ; asp=pf; ipf: žuriti ; ex=Požuri, kasnimo!|Skynd deg, vi er sene!
+čekati red ; å stå i kø ; x ; ex=Čekamo red pola sata.|Vi har stått i kø en halvtime.
+parkirati ; å parkere ; v ; ex=Gdje mogu parkirati?|Hvor kan jeg parkere?
+skrenuti ; å svinge ; v ; asp=pf; ipf: skretati ; ex=Skreni desno kod banke.|Ta til høyre ved banken.
+prijeći ; å krysse; å gå over ; v ; asp=pf; ipf: prelaziti ; ek=preći ; ex=Pređi ulicu na semaforu.|Kryss gata ved lyskrysset.
+proći ; å gå forbi; å gå over ; v ; asp=pf; ipf: prolaziti ; nt=Fortid: prošao/prošla. ; ex=Prošao sam ispit!|Jeg besto eksamen!
+zaustaviti ; å stoppe ; v ; asp=pf; ipf: zaustavljati ; ex=Zaustavi auto!|Stopp bilen!
+nestajati ; å forsvinne ; v ; asp=ipf; pf: nestati ; ex=Snijeg polako nestaje.|Snøen forsvinner sakte.
+pojaviti se ; å dukke opp ; v ; asp=pf; ipf: pojavljivati se ; ex=Odjednom se pojavio.|Plutselig dukket han opp.
+događati se ; å skje ; v ; asp=ipf; pf: dogoditi se ; ex=Šta se ovdje događa?|Hva skjer her?
+dešavati se ; å skje ; v ; asp=ipf; pf: desiti se ; ex=Šta se dešava?|Hva skjer?
+izgledati kao ; å ligne på ; x ; ex=Izgledaš kao tvoj otac.|Du ser ut som faren din.
 ličiti ; å ligne ; v ; ex=Ličiš na oca.|Du ligner på faren din.
-nositi se ; å takle ; v
-radno vrijeme ; åpningstid; arbeidstid ; x
-slobodno vrijeme ; fritid ; x
-puno radno vrijeme ; heltid ; x
-penzija ; pensjon ; n:z ; nt=Kroatisk: mirovina.
-nezaposlen ; arbeidsledig ; a
-zaposlen ; ansatt ; a
-umoran od ; lei av ; x
-spreman za ; klar for ; x
-zadovoljan ; fornøyd ; a ; ux=flykt ; nt=zadovoljan (m), zadovoljna (ž).
-nezadovoljan ; misfornøyd ; a ; ux=flykt
-ponosan ; stolt ; a ; ux=flykt ; nt=ponosan (m), ponosna (ž).
-zaljubljen ; forelsket ; a
-oženjen ; gift (om mann) ; a
-udata ; gift (om kvinne) ; a
-razveden ; skilt ; a
-nervozan ; nervøs ; a ; ux=flykt ; nt=nervozan (m), nervozna (ž).
-miran ; rolig ; a ; ux=flykt ; nt=miran (m), mirna (ž).
-uplašen ; redd ; a
-iznenađen ; overrasket ; a
-razočaran ; skuffet ; a
-zabrinut ; bekymret ; a
-ljubazan ; vennlig ; a ; ux=flykt ; nt=ljubazan (m), ljubazna (ž).
-pristojan ; høflig ; a ; ux=flykt ; nt=pristojan (m), pristojna (ž).
-bezobrazan ; frekk ; a ; ux=flykt ; nt=bezobrazan (m), bezobrazna (ž).
-lijen ; lat ; a ; ek=lenj
-vrijedan ; flittig ; a ; ek=vredan ; ux=flykt ; nt=vrijedan (m), vrijedna (ž).
-hrabar ; modig ; a ; ux=flykt ; nt=hrabar (m), hrabra (ž).
-kukavica ; feiging ; n:z ; an ; nt=Hunkjønnsord, brukes om alle.
-pošten ; ærlig ; a
-iskren ; oppriktig ; a
-lažan ; falsk ; a ; ux=flykt ; nt=lažan (m), lažna (ž).
-tačan ; riktig; nøyaktig ; a ; ux=flykt ; nt=tačan (m), tačna (ž). Kroatisk: točan.
-pogrešan ; feil ; a ; ux=flykt ; nt=pogrešan (m), pogrešna (ž).
-moguć ; mulig ; a
-nemoguć ; umulig ; a
-potreban ; nødvendig ; a ; ux=flykt ; nt=potreban (m), potrebna (ž).
-jednostavan ; enkel ; a ; ux=flykt ; nt=jednostavan (m), jednostavna (ž).
-komplikovan ; komplisert ; a
-zanimljiv ; interessant ; a
-dosadan ; kjedelig ; a ; ux=flykt ; nt=dosadan (m), dosadna (ž).
-odličan ; utmerket ; a ; ux=flykt ; nt=odličan (m), odlična (ž).
-grozan ; forferdelig ; a ; ux=flykt ; nt=grozan (m), grozna (ž).
-savršen ; perfekt ; a
-gotov ; ferdig ; a
-blizak ; nær ; a ; ux=flykt ; nt=blizak (m), bliska (ž).
-dalek ; fjern ; a
-gust ; tett; tykk ; a
-debeo ; tykk; feit ; a ; nt=debeo (m), debela (ž).
-mršav ; tynn ; a
-tanak ; tynn (ting) ; a ; ux=flykt ; nt=tanak (m), tanka (ž).
-mekan ; myk ; a
-tvrd ; hard ; a
-oštar ; skarp ; a ; ux=flykt ; nt=oštar (m), oštra (ž).
-sladak ; søt ; a ; ux=flykt ; nt=sladak (m), slatka (ž).
-gorak ; bitter ; a ; ux=flykt ; nt=gorak (m), gorka (ž).
-kiseo ; sur ; a ; nt=kiseo (m), kisela (ž).
-slan ; salt ; a
-ukusan ; god (smak) ; a ; ux=flykt ; nt=ukusan (m), ukusna (ž).
-svjež ; fersk ; a ; ek=svež
-pokvaren ; ødelagt; råtten ; a
-nov-novcat ; splitter ny ; x
-glavni ; hoved- ; a
-pojedini ; enkelte ; a
+nositi se ; å takle ; v ; ex=Ne znam kako da se nosim s tim.|Jeg vet ikke hvordan jeg skal takle det.
+radno vrijeme ; åpningstid; arbeidstid ; x ; ex=Koje je radno vrijeme?|Hva er åpningstidene?
+slobodno vrijeme ; fritid ; x ; ex=Šta radiš u slobodno vrijeme?|Hva gjør du på fritiden?
+puno radno vrijeme ; heltid ; x ; ex=Radim puno radno vrijeme.|Jeg jobber fulltid.
+penzija ; pensjon ; n:z ; nt=Kroatisk: mirovina. ; ex=Djed je u penziji.|Bestefar er pensjonist.
+nezaposlen ; arbeidsledig ; a ; ex=Trenutno je nezaposlen.|Han er arbeidsledig for tiden.
+zaposlen ; ansatt ; a ; ex=Zaposlen sam u banci.|Jeg er ansatt i en bank.
+umoran od ; lei av ; x ; ex=Umoran sam od posla.|Jeg er lei av jobben.
+spreman za ; klar for ; x ; ex=Jesi li spreman za put?|Er du klar for turen?
+zadovoljan ; fornøyd ; a ; ux=flykt ; nt=zadovoljan (m), zadovoljna (ž). ; ex=Jesi li zadovoljan?|Er du fornøyd?
+nezadovoljan ; misfornøyd ; a ; ux=flykt ; ex=Šef je nezadovoljan.|Sjefen er misfornøyd.
+ponosan ; stolt ; a ; ux=flykt ; nt=ponosan (m), ponosna (ž). ; ex=Ponosan sam na tebe.|Jeg er stolt av deg.
+zaljubljen ; forelsket ; a ; ex=Zaljubljen je u nju.|Han er forelsket i henne.
+oženjen ; gift (om mann) ; a ; ex=Je li on oženjen?|Er han gift?
+udata ; gift (om kvinne) ; a ; ex=Moja sestra je udata.|Søsteren min er gift.
+razveden ; skilt ; a ; ex=Razveden je.|Han er skilt.
+nervozan ; nervøs ; a ; ux=flykt ; nt=nervozan (m), nervozna (ž). ; ex=Nervozan sam pred ispit.|Jeg er nervøs før eksamen.
+miran ; rolig ; a ; ux=flykt ; nt=miran (m), mirna (ž). ; ex=Budi miran.|Vær rolig.
+uplašen ; redd ; a ; ex=Dijete je uplašeno.|Barnet er redd.
+iznenađen ; overrasket ; a ; ex=Bio sam iznenađen.|Jeg ble overrasket.
+razočaran ; skuffet ; a ; ex=Razočaran sam.|Jeg er skuffet.
+zabrinut ; bekymret ; a ; ex=Zabrinuta je za sina.|Hun er bekymret for sønnen sin.
+ljubazan ; vennlig ; a ; ux=flykt ; nt=ljubazan (m), ljubazna (ž). ; ex=Konobar je jako ljubazan.|Kelneren er veldig vennlig.
+pristojan ; høflig ; a ; ux=flykt ; nt=pristojan (m), pristojna (ž). ; ex=Budi pristojan.|Vær høflig.
+bezobrazan ; frekk ; a ; ux=flykt ; nt=bezobrazan (m), bezobrazna (ž). ; ex=Kako si bezobrazan!|Så frekk du er!
+lijen ; lat ; a ; ek=lenj ; ex=Danas sam lijen.|I dag er jeg lat.
+vrijedan ; flittig ; a ; ek=vredan ; ux=flykt ; nt=vrijedan (m), vrijedna (ž). ; ex=Ona je vrijedna studentica.|Hun er en flittig student.
+hrabar ; modig ; a ; ux=flykt ; nt=hrabar (m), hrabra (ž). ; ex=Bio je hrabar.|Han var modig.
+kukavica ; feiging ; n:z ; an ; nt=Hunkjønnsord, brukes om alle. ; ex=Ne budi kukavica.|Ikke vær feig.
+pošten ; ærlig ; a ; ex=On je pošten čovjek.|Han er et ærlig menneske.
+iskren ; oppriktig ; a ; ex=Budi iskren.|Vær ærlig.
+lažan ; falsk ; a ; ux=flykt ; nt=lažan (m), lažna (ž). ; ex=To je lažna vijest.|Det er en falsk nyhet.
+tačan ; riktig; nøyaktig ; a ; ux=flykt ; nt=tačan (m), tačna (ž). Kroatisk: točan. ; ex=Tačan odgovor!|Riktig svar!
+pogrešan ; feil ; a ; ux=flykt ; nt=pogrešan (m), pogrešna (ž). ; ex=Uzeo sam pogrešan autobus.|Jeg tok feil buss.
+moguć ; mulig ; a ; ex=Sve je moguće.|Alt er mulig.
+nemoguć ; umulig ; a ; ex=To je nemoguća misija.|Det er et umulig oppdrag.
+potreban ; nødvendig ; a ; ux=flykt ; nt=potreban (m), potrebna (ž). ; ex=Potreban mi je odmor.|Jeg trenger hvile.
+jednostavan ; enkel ; a ; ux=flykt ; nt=jednostavan (m), jednostavna (ž). ; ex=Recept je jednostavan.|Oppskriften er enkel.
+komplikovan ; komplisert ; a ; ex=Situacija je komplikovana.|Situasjonen er komplisert.
+zanimljiv ; interessant ; a ; ex=Ovo je zanimljiva knjiga.|Dette er en interessant bok.
+dosadan ; kjedelig ; a ; ux=flykt ; nt=dosadan (m), dosadna (ž). ; ex=Film je dosadan.|Filmen er kjedelig.
+odličan ; utmerket ; a ; ux=flykt ; nt=odličan (m), odlična (ž). ; ex=Odličan ručak!|For en utmerket lunsj!
+grozan ; forferdelig ; a ; ux=flykt ; nt=grozan (m), grozna (ž). ; ex=Vrijeme je grozno.|Været er forferdelig.
+savršen ; perfekt ; a ; ex=Dan je savršen.|Dagen er perfekt.
+gotov ; ferdig ; a ; ex=Ručak je gotov.|Lunsjen er klar.
+blizak ; nær ; a ; ux=flykt ; nt=blizak (m), bliska (ž). ; ex=On mi je blizak prijatelj.|Han er en nær venn av meg.
+dalek ; fjern ; a ; ex=To je daleka zemlja.|Det er et fjernt land.
+gust ; tett; tykk ; a ; ex=Gusta magla.|Tett tåke.
+debeo ; tykk; feit ; a ; nt=debeo (m), debela (ž). ; ex=Mačka je debela.|Katten er feit.
+mršav ; tynn ; a ; ex=Jako si mršav.|Du er veldig tynn.
+tanak ; tynn (ting) ; a ; ux=flykt ; nt=tanak (m), tanka (ž). ; ex=Tanak zid.|En tynn vegg.
+mekan ; myk ; a ; ex=Krevet je mekan.|Senga er myk.
+tvrd ; hard ; a ; ex=Hljeb je tvrd.|Brødet er hardt.
+oštar ; skarp ; a ; ux=flykt ; nt=oštar (m), oštra (ž). ; ex=Nož je oštar.|Kniven er skarp.
+sladak ; søt ; a ; ux=flykt ; nt=sladak (m), slatka (ž). ; ex=Kolač je sladak.|Kaka er søt.
+gorak ; bitter ; a ; ux=flykt ; nt=gorak (m), gorka (ž). ; ex=Kafa je gorka.|Kaffen er bitter.
+kiseo ; sur ; a ; nt=kiseo (m), kisela (ž). ; ex=Limun je kiseo.|Sitronen er sur.
+slan ; salt ; a ; ex=Supa je preslana.|Suppen er for salt.
+ukusan ; god (smak) ; a ; ux=flykt ; nt=ukusan (m), ukusna (ž). ; ex=Ručak je bio ukusan.|Lunsjen var god.
+svjež ; fersk ; a ; ek=svež ; ex=Svjež hljeb.|Ferskt brød.
+pokvaren ; ødelagt; råtten ; a ; ex=Lift je pokvaren.|Heisen er i stykker.
+nov-novcat ; splitter ny ; x ; ex=Auto je nov-novcat.|Bilen er splitter ny.
+glavni ; hoved- ; a ; ex=Ovo je glavna ulica.|Dette er hovedgata.
+pojedini ; enkelte ; a ; ex=Pojedini ljudi ne razumiju.|Enkelte folk forstår ikke.
 nijedan ; ingen (ikke en) ; p ; lk=4 ; cx=Nijedan nije došao.|Ikke én kom.
-ikakav ; noen som helst ; p
+ikakav ; noen som helst ; p ; ex=Imaš li ikakav plan?|Har du noen plan i det hele tatt?
 nikakav ; ingen slags ; p ; lk=4 ; cx=Nemam nikakav problem.|Jeg har ikke noe problem.
-svašta ; alt mulig ; p
-neko vrijeme ; en stund ; x
-ovakav ; slik som dette ; p
-onakav ; slik som det ; p
-nekad ; en gang; tidligere ; d
-nekada ; en gang (i fortiden) ; d
-ikad ; noen gang ; d
-otprilike ; omtrent ; d
-ujutru ; om morgenen ; d
-navečer ; om kvelden ; d ; nt=Også uveče.
-noću ; om natta ; d
-danju ; om dagen ; d
-zimi ; om vinteren ; d
-ljeti ; om sommeren ; d ; ek=leti
-sutradan ; dagen etter ; d
-preksinoć ; i forgårs kveld ; d
-zauvijek ; for alltid ; d ; ek=zauvek
-uopće ; i det hele tatt ; d ; nt=Kroatisk. Bosnisk: uopšte.
-pogotovo ; spesielt ; d
-zamalo ; nesten (på nære nippet) ; d
-tek tako ; bare sånn ; x
-na primjer ; for eksempel ; x ; ek=na primer
-u stvari ; egentlig ; x
-na sreću ; heldigvis ; x
-na žalost ; dessverre ; x
-bez veze ; tull; meningsløst ; x ; nt=Dagligtale.
-nema veze ; det gjør ingenting ; x
-svejedno ; samme det ; x
-naprotiv ; tvert imot ; d
-uostalom ; for øvrig ; d
-dosad ; hittil ; d
-odsad ; fra nå av ; d
-zasad ; foreløpig ; d
-pa šta ; og så? ; x
-zašto ne ; hvorfor ikke ; x
-ne znam ; jeg vet ikke ; x
-nemam pojma ; aner ikke ; x
-baš me briga ; jeg driter i det ; x
-kako da ne ; selvfølgelig (ironisk) ; x
+svašta ; alt mulig ; p ; ex=Svašta se desilo.|Alt mulig har skjedd.
+neko vrijeme ; en stund ; x ; ex=Živio sam tamo neko vrijeme.|Jeg bodde der en stund.
+ovakav ; slik som dette ; p ; ex=Nikad nisam vidio ovakav grad.|Jeg har aldri sett en by som denne.
+onakav ; slik som det ; p ; ex=Hoću onakav auto.|Jeg vil ha en sånn bil.
+nekad ; en gang; tidligere ; d ; ex=Nekad sam pušio.|Jeg røykte før.
+nekada ; en gang (i fortiden) ; d ; ex=Nekada je ovdje bila kafana.|En gang var det en kafé her.
+ikad ; noen gang ; d ; ex=Jesi li ikad bio u Mostaru?|Har du noen gang vært i Mostar?
+otprilike ; omtrent ; d ; ex=Otprilike sat vremena.|Omtrent en time.
+ujutru ; om morgenen ; d ; ex=Ujutru pijem kafu.|Om morgenen drikker jeg kaffe.
+navečer ; om kvelden ; d ; nt=Også uveče. ; ex=Navečer gledamo film.|Om kvelden ser vi film.
+noću ; om natta ; d ; ex=Noću je hladno.|Om natta er det kaldt.
+danju ; om dagen ; d ; ex=Danju radim, noću učim.|Om dagen jobber jeg, om natta studerer jeg.
+zimi ; om vinteren ; d ; ex=Zimi skijamo na Jahorini.|Om vinteren går vi på ski på Jahorina.
+ljeti ; om sommeren ; d ; ek=leti ; ex=Ljeti je vruće.|Om sommeren er det varmt.
+sutradan ; dagen etter ; d ; ex=Sutradan je otišao.|Dagen etter dro han.
+preksinoć ; i forgårs kveld ; d ; ex=Preksinoć smo bili u kinu.|I forgårs kveld var vi på kino.
+zauvijek ; for alltid ; d ; ek=zauvek ; ex=Volim te zauvijek.|Jeg elsker deg for alltid.
+uopće ; i det hele tatt ; d ; nt=Kroatisk. Bosnisk: uopšte. ; ex=Uopće ne razumijem.|Jeg forstår ingenting.
+pogotovo ; spesielt ; d ; ex=Volim voće, pogotovo jabuke.|Jeg liker frukt, spesielt epler.
+zamalo ; nesten (på nære nippet) ; d ; ex=Zamalo sam pao.|Jeg holdt på å falle.
+tek tako ; bare sånn ; x ; ex=Otišao je tek tako.|Han bare dro.
+na primjer ; for eksempel ; x ; ek=na primer ; ex=Na primjer, ćevapi.|For eksempel ćevapi.
+u stvari ; egentlig ; x ; ex=U stvari, ne znam.|Egentlig vet jeg ikke.
+na sreću ; heldigvis ; x ; ex=Na sreću, nije padala kiša.|Heldigvis regnet det ikke.
+na žalost ; dessverre ; x ; ex=Na žalost, moram ići.|Dessverre må jeg gå.
+bez veze ; tull; meningsløst ; x ; nt=Dagligtale. ; ex=To je bez veze.|Det er tull.
+nema veze ; det gjør ingenting ; x ; ex=Zakasnio si? Nema veze.|Kom du for sent? Det gjør ingenting.
+svejedno ; samme det ; x ; ex=Svejedno mi je.|Det er det samme for meg.
+naprotiv ; tvert imot ; d ; ex=Nije dosadno, naprotiv!|Det er ikke kjedelig, tvert imot!
+uostalom ; for øvrig ; d ; ex=Uostalom, to je tvoja stvar.|For øvrig er det din sak.
+dosad ; hittil ; d ; ex=Dosad je sve u redu.|Hittil er alt i orden.
+odsad ; fra nå av ; d ; ex=Odsad ću dolaziti na vrijeme.|Fra nå av skal jeg komme i tide.
+zasad ; foreløpig ; d ; ex=Zasad je dobro.|Foreløpig går det bra.
+pa šta ; og så? ; x ; ex=Kasno je. — Pa šta?|Det er sent. – Og så?
+zašto ne ; hvorfor ikke ; x ; ex=Idemo na kafu? — Zašto ne!|Skal vi ta en kaffe? – Hvorfor ikke!
+ne znam ; jeg vet ikke ; x ; ex=Ne znam gdje je.|Jeg vet ikke hvor han er.
+nemam pojma ; aner ikke ; x ; ex=Nemam pojma šta se desilo.|Jeg aner ikke hva som skjedde.
+baš me briga ; jeg driter i det ; x ; ex=Baš me briga šta misli.|Jeg driter i hva han tenker.
+kako da ne ; selvfølgelig (ironisk) ; x ; ex=Kako da ne, sigurno!|Ja, sikkert! (ironisk)
 može ; går fint; ok ; x ; ex=Kafa? Može.|Kaffe? Gjerne.
-važi ; greit; avtale ; x
-naravno da ne ; selvfølgelig ikke ; x
-samo naprijed ; bare sett i gang ; x
-sretan put ; god tur ; x
-lijepo spavaj ; sov godt ; x
+važi ; greit; avtale ; x ; ex=Vidimo se u pet? — Važi!|Vi ses klokka fem? – Greit!
+naravno da ne ; selvfølgelig ikke ; x ; ex=Naravno da ne idem.|Selvfølgelig drar jeg ikke.
+samo naprijed ; bare sett i gang ; x ; ex=Možeš li početi? — Samo naprijed!|Kan du begynne? – Bare sett i gang!
+sretan put ; god tur ; x ; ex=Sretan put u Mostar!|God tur til Mostar!
+lijepo spavaj ; sov godt ; x ; ex=Laku noć, lijepo spavaj.|God natt, sov godt.
 pozdravi ; hils ; x ; ex=Pozdravi mamu!|Hils mamma!
-čuvaj se ; ta vare på deg ; x
-nema problema ; ikke noe problem ; x
-ništa zato ; ingen fare ; x
-dobro došao ; velkommen (til en mann) ; x ; nt=Til en kvinne: dobro došla.
-hvala ti ; takk skal du ha ; x
-hvala vam ; takk (høflig/til flere) ; x
-kako ste ; hvordan har De det ; x
+čuvaj se ; ta vare på deg ; x ; ex=Ćao, čuvaj se!|Ha det, ta vare på deg!
+nema problema ; ikke noe problem ; x ; ex=Hvala! — Nema problema.|Takk! – Ikke noe problem.
+ništa zato ; ingen fare ; x ; ex=Prolio sam kafu. — Ništa zato.|Jeg sølte kaffe. – Ingen fare.
+dobro došao ; velkommen (til en mann) ; x ; nt=Til en kvinne: dobro došla. ; ex=Dobro došao kući!|Velkommen hjem!
+hvala ti ; takk skal du ha ; x ; ex=Hvala ti na pomoći.|Takk for hjelpen.
+hvala vam ; takk (høflig/til flere) ; x ; ex=Hvala vam puno.|Tusen takk (til flere).
+kako ste ; hvordan har De det ; x ; ex=Dobar dan, kako ste?|God dag, hvordan har De det?
 kako se kaže ; hvordan sier man ; x ; ex=Kako se kaže «hus» na bosanskom?|Hvordan sier man «hus» på bosnisk?
-šta znači ; hva betyr ; x
-ponovite, molim ; gjenta, takk ; x
-govorite li engleski ; snakker du engelsk ; x
-ne razumijem ; jeg forstår ikke ; x
-sporije, molim ; saktere, takk ; x
-koliko je sati ; hva er klokka ; x
-gdje je toalet ; hvor er toalettet ; x
-toalet ; toalett ; n:m ; nt=Også WC (ve-ce).
-račun, molim ; regningen, takk ; x
-u zdravlje ; skål ; x ; nt=Også «Živjeli!».
-volim te ; jeg elsker deg ; x
-nedostaješ mi ; jeg savner deg ; x
-sretan rođendan ; gratulerer med dagen ; x
-čestit Bajram ; god bajram ; x ; nt=Muslimsk høytid.
-sretna Nova godina ; godt nytt år ; x
-Bajram ; bajram (muslimsk høytid) ; n:m
-Ramazan ; ramadan ; n:m
-Uskrs ; påske ; n:m
-iftar ; iftar (måltid ved solnedgang) ; n:m
-kahva ; kaffe (bosnisk) ; n:z ; nt=Tradisjonelt bosnisk ord for kaffe. Også kafa.
-džezva ; kaffekjele ; n:z ; nt=Liten kjele for bosnisk kaffe.
-fildžan ; kaffekopp (liten) ; n:m
-rahat-lokum ; rahat-lokum ; n:m
-baklava ; baklava ; n:z
-somun ; somun (flatbrød) ; n:m
-pita krompiruša ; potetpai ; x
-sirnica ; ostepai ; n:z
-zeljanica ; spinatpai ; n:z
-begova čorba ; begova-suppe ; x
-čevabdžinica ; ćevapi-restaurant ; n:z
-aščinica ; tradisjonell matkafé ; n:z
-čaršija ; gamlebyen; basar ; n:z ; nt=Baščaršija = gamlebyen i Sarajevo.
-mahala ; nabolag ; n:z
-avlija ; gårdsplass ; n:z
-sevdah ; sevdah (lengsel; sang) ; n:m ; nt=Bosnisk folkemusikk og følelse av lengsel.
-merak ; nytelse; lyst ; n:m ; nt=Bosnisk: å nyte noe i fred og ro.
-ćejf ; kos; nytelse ; n:m
-inšallah ; om Gud vil ; x
-mašala ; så flott (Gud har villet det) ; x
-bujrum ; vær så god (kom inn) ; x
-haman ; nesten ; d ; nt=Bosnisk dagligtale.
-raja ; gjengen; folk ; n:z ; nt=Bosnisk: «naša raja» = våre folk.
-brate ; bror! (tiltale) ; x ; nt=Vokativ av brat, brukes som «kompis».
-burazer ; bror (dagligtale) ; n:m ; an
-keva ; mamma (slang) ; n:z ; an
-ćale ; pappa (slang) ; n:m ; an ; nt=Uregelmessig: ćaleta, ćaletu.
-lova ; penger (slang) ; n:z
-kafica ; en liten kaffe ; n:z
-pivce ; en liten øl ; n:s
-fino ; fint ; d
-super ; supert ; x
-okej ; ok ; x
-tačka ; punkt ; n:z ; ux=sib ; nt=Kroatisk: točka.
-linija ; linje ; n:z
-krug ; sirkel ; n:m
-boja ; farge ; n:z
-oblik ; form ; n:m
-veličina ; størrelse ; n:z
-težina ; vekt ; n:z
-visina ; høyde ; n:z
-dužina ; lengde ; n:z
-broj telefona ; telefonnummer ; x
-novčanik ; lommebok ; n:m
-torbica ; håndveske ; n:z
-kišobran ; paraply ; n:m
-čizme ; støvler ; n:z ; pt ; ux=pt
-rukavice ; hansker ; n:z ; pt ; ux=pt
-šal ; skjerf ; n:m
-pidžama ; pyjamas ; n:z
-četkica za zube ; tannbørste ; x
-pasta za zube ; tannkrem ; x
-lijek protiv bolova ; smertestillende ; x
-recept ; resept; oppskrift ; n:m
-kilogram ; kilo ; n:m ; nt=Dagligtale: kila.
-litar ; liter ; n:m ; st=litr ; ux=flykt
-metar ; meter ; n:m ; st=metr ; ux=flykt
-kilometar ; kilometer ; n:m ; st=kilometr ; ux=flykt
-marka ; mark (BAM) ; n:z ; ux=sib ; nt=Konvertibilna marka (KM), valutaen i Bosnia-Hercegovina.
-euro ; euro ; n:m ; ux=m-o
-kusur ; vekslepenger ; n:m
-popust ; rabatt ; n:m
-ponuda ; tilbud ; n:z
-narudžba ; bestilling ; n:z
-konobar ; kelner ; n:m ; an
-jelovnik ; meny ; n:m
-predjelo ; forrett ; n:s
-glavno jelo ; hovedrett ; x
-desert ; dessert ; n:m
-jelo ; rett; mat ; n:s
-gladovati ; å sulte ; v ; nt=Presens: gladujem …
-hraniti ; å mate ; v
-zalijevati ; å vanne ; v ; ek=zalivati
+šta znači ; hva betyr ; x ; ex=Šta znači ova riječ?|Hva betyr dette ordet?
+ponovite, molim ; gjenta, takk ; x ; ex=Izvinite, ponovite, molim.|Unnskyld, kan De gjenta?
+govorite li engleski ; snakker du engelsk ; x ; ex=Izvinite, govorite li engleski?|Unnskyld, snakker du engelsk?
+ne razumijem ; jeg forstår ikke ; x ; ex=Izvini, ne razumijem.|Beklager, jeg forstår ikke.
+sporije, molim ; saktere, takk ; x ; ex=Govorite sporije, molim.|Snakk saktere, takk.
+koliko je sati ; hva er klokka ; x ; ex=Izvinite, koliko je sati?|Unnskyld, hva er klokka?
+gdje je toalet ; hvor er toalettet ; x ; ex=Izvinite, gdje je toalet?|Unnskyld, hvor er toalettet?
+toalet ; toalett ; n:m ; nt=Også WC (ve-ce). ; ex=Toalet je lijevo.|Toalettet er til venstre.
+račun, molim ; regningen, takk ; x ; ex=Konobar, račun, molim.|Kelner, regningen, takk.
+u zdravlje ; skål ; x ; nt=Også «Živjeli!». ; ex=U zdravlje!|Skål!
+volim te ; jeg elsker deg ; x ; ex=Volim te, dušo.|Jeg elsker deg, kjære.
+nedostaješ mi ; jeg savner deg ; x ; ex=Nedostaješ mi, mama.|Jeg savner deg, mamma.
+sretan rođendan ; gratulerer med dagen ; x ; ex=Sretan rođendan, Aida!|Gratulerer med dagen, Aida!
+čestit Bajram ; god bajram ; x ; nt=Muslimsk høytid. ; ex=Čestit Bajram, komšija!|God bajram, nabo!
+sretna Nova godina ; godt nytt år ; x ; ex=Sretna Nova godina svima!|Godt nytt år, alle sammen!
+Bajram ; bajram (muslimsk høytid) ; n:m ; ex=Za Bajram idemo kod bake.|Til bajram drar vi til bestemor.
+Ramazan ; ramadan ; n:m ; ex=Za vrijeme Ramazana posti.|Under ramadan faster han.
+Uskrs ; påske ; n:m ; ex=Sretan Uskrs!|God påske!
+iftar ; iftar (måltid ved solnedgang) ; n:m ; ex=Pozvali su nas na iftar.|De inviterte oss til iftar.
+kahva ; kaffe (bosnisk) ; n:z ; nt=Tradisjonelt bosnisk ord for kaffe. Også kafa. ; ex=Hoćeš li kahvu?|Vil du ha kaffe?
+džezva ; kaffekjele ; n:z ; nt=Liten kjele for bosnisk kaffe. ; ex=Kafa se kuha u džezvi.|Kaffen kokes i en džezva.
+fildžan ; kaffekopp (liten) ; n:m ; ex=Sipaj kafu u fildžan.|Hell kaffen i koppen.
+rahat-lokum ; rahat-lokum ; n:m ; ex=Kafa i rahat-lokum.|Kaffe og rahat-lokum.
+baklava ; baklava ; n:z ; ex=Baklava je jako slatka.|Baklava er veldig søt.
+somun ; somun (flatbrød) ; n:m ; ex=Ćevapi u somunu.|Ćevapi i somun.
+pita krompiruša ; potetpai ; x ; ex=Volim pitu krompirušu.|Jeg elsker potetpai.
+sirnica ; ostepai ; n:z ; ex=Jedna sirnica i jogurt.|En ostepai og yoghurt.
+zeljanica ; spinatpai ; n:z ; ex=Zeljanica je s blitvom ili špinatom.|Zeljanica lages med mangold eller spinat.
+begova čorba ; begova-suppe ; x ; ex=Begova čorba je sa piletinom.|Begova-suppe lages med kylling.
+čevabdžinica ; ćevapi-restaurant ; n:z ; ex=Idemo u čevabdžinicu.|Vi går på en ćevapi-restaurant.
+aščinica ; tradisjonell matkafé ; n:z ; ex=U aščinici je domaća hrana.|På en aščinica får du hjemmelaget mat.
+čaršija ; gamlebyen; basar ; n:z ; nt=Baščaršija = gamlebyen i Sarajevo. ; ex=Šetamo po Baščaršiji.|Vi spaserer i Baščaršija.
+mahala ; nabolag ; n:z ; ex=Odrastao sam u ovoj mahali.|Jeg vokste opp i dette nabolaget.
+avlija ; gårdsplass ; n:z ; ex=Pijemo kafu u avliji.|Vi drikker kaffe på gårdsplassen.
+sevdah ; sevdah (lengsel; sang) ; n:m ; nt=Bosnisk folkemusikk og følelse av lengsel. ; ex=Slušamo sevdah uz kafu.|Vi hører på sevdah til kaffen.
+merak ; nytelse; lyst ; n:m ; nt=Bosnisk: å nyte noe i fred og ro. ; ex=Pijem kafu na merak.|Jeg nyter kaffen i ro og mak.
+ćejf ; kos; nytelse ; n:m ; ex=Kako ti je ćejf.|Som du vil.
+inšallah ; om Gud vil ; x ; ex=Vidimo se sutra, inšallah.|Vi ses i morgen, om Gud vil.
+mašala ; så flott (Gud har villet det) ; x ; ex=Mašala, kako je dijete naraslo!|Så flott, som barnet har vokst!
+bujrum ; vær så god (kom inn) ; x ; ex=Bujrum, uđite!|Vær så god, kom inn!
+haman ; nesten ; d ; nt=Bosnisk dagligtale. ; ex=Haman sam gotov.|Jeg er nesten ferdig.
+raja ; gjengen; folk ; n:z ; nt=Bosnisk: «naša raja» = våre folk. ; ex=Gdje je raja?|Hvor er gjengen?
+brate ; bror! (tiltale) ; x ; nt=Vokativ av brat, brukes som «kompis». ; ex=Šta ima, brate?|Hva skjer, kompis?
+burazer ; bror (dagligtale) ; n:m ; an ; ex=Moj burazer živi u Beču.|Broren min bor i Wien.
+keva ; mamma (slang) ; n:z ; an ; ex=Keva zove.|Mamma ringer.
+ćale ; pappa (slang) ; n:m ; an ; nt=Uregelmessig: ćaleta, ćaletu. ; ex=Ćale je na poslu.|Pappa er på jobb.
+lova ; penger (slang) ; n:z ; ex=Nemam love.|Jeg er blakk.
+kafica ; en liten kaffe ; n:z ; ex=Idemo na kaficu?|Skal vi ta en kaffe?
+pivce ; en liten øl ; n:s ; ex=Jedno pivce poslije posla.|En liten øl etter jobb.
+fino ; fint ; d ; ex=Fino je ovdje.|Det er fint her.
+super ; supert ; x ; ex=Super ideja!|Supert forslag!
+okej ; ok ; x ; ex=Okej, vidimo se.|Ok, vi ses.
+tačka ; punkt ; n:z ; ux=sib ; nt=Kroatisk: točka. ; ex=Stavi tačku na kraj rečenice.|Sett punktum på slutten av setningen.
+linija ; linje ; n:z ; ex=Autobusna linija broj tri.|Busslinje nummer tre.
+krug ; sirkel ; n:m ; ex=Sjedimo u krugu.|Vi sitter i ring.
+boja ; farge ; n:z ; ex=Koja ti je omiljena boja?|Hva er yndlingsfargen din?
+oblik ; form ; n:m ; ex=Kakvog je oblika?|Hvilken form har den?
+veličina ; størrelse ; n:z ; ex=Koja vam je veličina?|Hvilken størrelse bruker De?
+težina ; vekt ; n:z ; ex=Kolika je težina paketa?|Hvor mye veier pakken?
+visina ; høyde ; n:z ; ex=Kolika ti je visina?|Hvor høy er du?
+dužina ; lengde ; n:z ; ex=Dužina mosta je trideset metara.|Brua er tretti meter lang.
+broj telefona ; telefonnummer ; x ; ex=Daj mi svoj broj telefona.|Gi meg telefonnummeret ditt.
+novčanik ; lommebok ; n:m ; ex=Izgubio sam novčanik.|Jeg har mistet lommeboka.
+torbica ; håndveske ; n:z ; ex=Novčanik je u torbici.|Lommeboka er i håndveska.
+kišobran ; paraply ; n:m ; ex=Ponesi kišobran.|Ta med paraply.
+čizme ; støvler ; n:z ; pt ; ux=pt ; ex=Obuci čizme, pada snijeg.|Ta på deg støvler, det snør.
+rukavice ; hansker ; n:z ; pt ; ux=pt ; ex=Gdje su mi rukavice?|Hvor er hanskene mine?
+šal ; skjerf ; n:m ; ex=Treba ti šal.|Du trenger et skjerf.
+pidžama ; pyjamas ; n:z ; ex=Još sam u pidžami.|Jeg er fortsatt i pyjamas.
+četkica za zube ; tannbørste ; x ; ex=Zaboravio sam četkicu za zube.|Jeg glemte tannbørsten.
+pasta za zube ; tannkrem ; x ; ex=Treba mi pasta za zube.|Jeg trenger tannkrem.
+lijek protiv bolova ; smertestillende ; x ; ex=Imaš li lijek protiv bolova?|Har du noe smertestillende?
+recept ; resept; oppskrift ; n:m ; ex=Daj mi recept za pitu.|Gi meg oppskriften på paien.
+kilogram ; kilo ; n:m ; nt=Dagligtale: kila. ; ex=Kilogram jabuka, molim.|En kilo epler, takk.
+litar ; liter ; n:m ; st=litr ; ux=flykt ; ex=Litar mlijeka.|En liter melk.
+metar ; meter ; n:m ; st=metr ; ux=flykt ; ex=Sto metara odavde.|Hundre meter herfra.
+kilometar ; kilometer ; n:m ; st=kilometr ; ux=flykt ; ex=Mostar je sto trideset kilometara od Sarajeva.|Mostar ligger 130 kilometer fra Sarajevo.
+marka ; mark (BAM) ; n:z ; ux=sib ; nt=Konvertibilna marka (KM), valutaen i Bosnia-Hercegovina. ; ex=To košta deset maraka.|Det koster ti mark.
+euro ; euro ; n:m ; ux=m-o ; ex=Mogu li platiti u eurima?|Kan jeg betale med euro?
+kusur ; vekslepenger ; n:m ; ex=Zadržite kusur.|Behold vekslepengene.
+popust ; rabatt ; n:m ; ex=Ima li popusta?|Er det rabatt?
+ponuda ; tilbud ; n:z ; ex=Ovo je dobra ponuda.|Dette er et godt tilbud.
+narudžba ; bestilling ; n:z ; ex=Vaša narudžba je spremna.|Bestillingen deres er klar.
+konobar ; kelner ; n:m ; an ; ex=Konobar, molim vas!|Kelner, unnskyld!
+jelovnik ; meny ; n:m ; ex=Mogu li vidjeti jelovnik?|Kan jeg få se menyen?
+predjelo ; forrett ; n:s ; ex=Za predjelo supa.|Suppe til forrett.
+glavno jelo ; hovedrett ; x ; ex=Za glavno jelo ćevapi.|Ćevapi til hovedrett.
+desert ; dessert ; n:m ; ex=Šta ima za desert?|Hva er det til dessert?
+jelo ; rett; mat ; n:s ; ex=Ovo je tradicionalno bosansko jelo.|Dette er en tradisjonell bosnisk rett.
+gladovati ; å sulte ; v ; nt=Presens: gladujem … ; ex=Ne moraš gladovati.|Du trenger ikke sulte.
+hraniti ; å mate ; v ; ex=Djed hrani golubove.|Bestefar mater duene.
+zalijevati ; å vanne ; v ; ek=zalivati ; ex=Zalijevam cvijeće.|Jeg vanner blomstene.
