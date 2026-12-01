@@ -1490,20 +1490,20 @@ function startSync() {
   });
 }
 
-/* ---------- Blink ved oppstart: Tito eller Vučić i 0,6 sekunder ---------- */
+/* ---------- Blink ved oppstart: Tito eller Vučić i 1 sekund (Vučić speilvendt) ---------- */
 (function () {
-  var img = new Image(), shown = false;
+  var img = new Image(), shown = false, isV = Math.random() >= 0.5;
   img.onload = function () {
     if (shown) return; shown = true;
     var o = document.createElement("div");
     o.setAttribute("aria-hidden", "true");
     o.style.cssText = "position:fixed;inset:0;z-index:100;background:#000;display:flex;align-items:center;justify-content:center";
-    img.style.cssText = "width:100%;height:100%;object-fit:cover";
+    img.style.cssText = "width:100%;height:100%;object-fit:cover" + (isV ? ";transform:scaleX(-1)" : "");
     o.appendChild(img); document.body.appendChild(o);
-    setTimeout(function () { o.remove(); }, 600);
+    setTimeout(function () { o.remove(); }, 1000);
   };
   setTimeout(function () { shown = true; }, 1500); // er bildet ikke klart etter 1,5 s, hoppes blinket over
-  img.src = Math.random() < 0.5 ? SPLASH.tito : SPLASH.vucic;
+  img.src = isV ? SPLASH.vucic : SPLASH.tito;
 })();
 
 /* ---------- Oppstart ---------- */
