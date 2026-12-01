@@ -4,13 +4,13 @@
 var FIGHT = { raf: 0 };
 var RIG = { thigh: 31, shin: 30, torso: 48, upper: 23, fore: 22, neck: 7, hrx: 17, hry: 21 };
 var POSES = {
-  guard: { lean: 0.10, hf: 0.28, kf: -0.22, hb: -0.22, kb: -0.05, sf: -1.25, ef: -1.95, sb: -0.95, eb: -2.25, head: 0.05 },
-  jab:   { lean: 0.24, hf: 0.32, kf: -0.18, hb: -0.35, kb: -0.02, sf: -1.55, ef: -1.58, sb: -0.90, eb: -2.30, head: 0.10 },
-  upper: { lean: 0.05, hf: 0.40, kf: -0.45, hb: -0.30, kb: -0.20, sf: -0.80, ef: -2.70, sb: -0.70, eb: -2.30, head: -0.15 },
-  duck:  { lean: 0.55, hf: 0.65, kf: -1.10, hb: -0.10, kb: -0.80, sf: -1.10, ef: -2.30, sb: -0.80, eb: -2.40, head: 0.25 },
-  kick:  { lean: -0.25, hf: 1.45, kf: -0.15, hb: -0.10, kb: 0.00, sf: -0.50, ef: -1.30, sb: 0.60, eb: -0.80, head: -0.10 },
-  hit:   { lean: -0.40, hf: 0.10, kf: -0.10, hb: -0.45, kb: -0.10, sf: 0.60, ef: -0.40, sb: 0.90, eb: -0.30, head: -0.50 },
-  down:  { lean: -0.10, hf: 0.15, kf: -0.30, hb: -0.10, kb: -0.20, sf: 1.60, ef: -0.20, sb: 1.20, eb: -0.40, head: -0.30 }
+  guard: { lean: 0.10, hf: 0.28, kf: -0.22, hb: -0.22, kb: -0.05, sf: 0.55, ef: 2.15, sb: 0.35, eb: 2.35, head: 0.05 },
+  jab:   { lean: 0.22, hf: 0.34, kf: -0.18, hb: -0.35, kb: -0.02, sf: 1.55, ef: 0.05, sb: 0.40, eb: 2.30, head: 0.10 },
+  upper: { lean: 0.08, hf: 0.40, kf: -0.45, hb: -0.30, kb: -0.20, sf: 0.95, ef: 1.70, sb: 0.30, eb: 2.30, head: -0.10 },
+  duck:  { lean: 0.38, hf: 0.65, kf: -1.10, hb: -0.10, kb: -0.80, sf: 0.80, ef: 2.10, sb: 0.50, eb: 2.30, head: 0.20 },
+  kick:  { lean: -0.25, hf: 1.45, kf: -0.15, hb: -0.10, kb: 0.00, sf: 0.60, ef: 1.20, sb: -0.60, eb: 0.80, head: -0.10 },
+  hit:   { lean: -0.40, hf: 0.10, kf: -0.10, hb: -0.45, kb: -0.10, sf: -0.50, ef: 0.70, sb: -0.80, eb: 0.50, head: -0.45 },
+  down:  { lean: -0.10, hf: 0.15, kf: -0.30, hb: -0.10, kb: -0.20, sf: 1.60, ef: 0.20, sb: 1.20, eb: 0.40, head: -0.30 }
 };
 function startFight(canvas) {
   cancelAnimationFrame(FIGHT.raf);
@@ -43,14 +43,14 @@ function startFight(canvas) {
   function mix(p, q, w) { if (w <= 0) return p; var o = {}; for (var k in p) o[k] = p[k] + (q[k] - p[k]) * Math.min(1, w); return o; }
   function scene(t, W) {
     var A = { x: 0, y: 0, rot: 0, p: Object.assign({}, POSES.guard), dizzy: 0, say: null }, B = { x: 0, y: 0, rot: 0, p: Object.assign({}, POSES.guard), dizzy: 0, say: null }, fx = [];
-    var walk = ease(seg(t, 0, 1.3)), ax = W / 2 - 40, bx = W / 2 + 40;
+    var walk = ease(seg(t, 0, 1.3)), ax = W / 2 - 34, bx = W / 2 + 34;
     A.x = -70 + (ax + 70) * walk; B.x = W + 70 - (W + 70 - bx) * walk;
     if (t < 1.3) [A, B].forEach(function (F, i) { var ph = t * 9 + i; F.p.hf = 0.45 * Math.sin(ph); F.p.hb = -0.45 * Math.sin(ph); F.p.kf = -0.35 * Math.max(0, -Math.sin(ph)); F.p.kb = -0.35 * Math.max(0, Math.sin(ph)); F.y = -Math.abs(Math.cos(ph)) * 2.5; });
     if (t > 1.3 && t < 2.6) { A.say = "Bratstvo i jedinstvo!"; B.say = "Beograd na vodi!"; }
     var idle = Math.sin(t * 6) * 1.5; if (t > 1.3) { A.y += idle; B.y -= idle; }
     A.p = mix(A.p, POSES.jab, bump(t, 2.6, 3.15) * 1.6);
     var h1 = bump(t, 2.9, 3.9); B.p = mix(B.p, POSES.hit, h1); B.x += h1 * 26; if (t > 2.9 && t < 3.45) fx.push({ text: "BUM!", who: "b" });
-    B.p = mix(B.p, POSES.jab, bump(t, 4.15, 4.75) * 1.6); A.p = mix(A.p, POSES.duck, bump(t, 4.15, 4.95) * 1.4); A.y += bump(t, 4.15, 4.95) * 10;
+    B.p = mix(B.p, POSES.jab, bump(t, 4.15, 4.75) * 1.6); A.p = mix(A.p, POSES.duck, bump(t, 4.15, 4.95) * 1.4); A.y += bump(t, 4.15, 4.95) * 10; A.x -= bump(t, 4.15, 4.95) * 14;
     if (t > 4.4 && t < 4.85) fx.push({ text: "VUŠ!", who: "a" });
     A.p = mix(A.p, POSES.upper, bump(t, 4.95, 5.45) * 1.6); var up = bump(t, 5.15, 6.0); B.p = mix(B.p, POSES.hit, up); B.y -= up * 30; B.rot -= up * 0.2;
     if (t > 5.15 && t < 5.75) fx.push({ text: "TRAS!", who: "b" });
@@ -67,13 +67,14 @@ function startFight(canvas) {
     if (t > 10.5 && t < 11.3) { A.say = "Druže…"; B.say = "Brate…"; }
     return { A: A, B: B, fx: fx, alpha: 1 - bump(t, 11.6, 12) * 0.9 };
   }
-  var HOLD = { lean: 0.02, hf: 0.05, kf: 0, hb: -0.05, kb: 0, sf: -0.55, ef: -1.7, sb: 0.12, eb: -0.15, head: 0 };
-  var SIP = { lean: -0.05, hf: 0.05, kf: 0, hb: -0.05, kb: 0, sf: -1.05, ef: -2.15, sb: 0.12, eb: -0.15, head: -0.3 };
-  function guest(c, W) { // c: sekunder inn i besøket (0–8)
-    var spot = W * 0.16, G = { x: 0, y: 0, rot: 0, p: Object.assign({}, HOLD), facing: 1, scale: 0.88, cup: 1, cupTilt: 0, dizzy: 0 };
-    if (c < 2.2) { G.x = -50 + (spot + 50) * (c / 2.2); var ph = c * 8; G.p.hf = 0.4 * Math.sin(ph); G.p.hb = -0.4 * Math.sin(ph); G.p.kf = -0.3 * Math.max(0, -Math.sin(ph)); G.p.kb = -0.3 * Math.max(0, Math.sin(ph)); G.y = -Math.abs(Math.cos(ph)) * 2; }
-    else if (c < 5.6) { G.x = spot; var s = Math.min(1, Math.max(0, (c - 2.4) / 0.6)) * (1 - Math.min(1, Math.max(0, (c - 4.8) / 0.6))); G.p = mix(G.p, SIP, s); G.cupTilt = -0.9 * s; }
-    else { G.facing = -1; G.x = spot - (spot + 60) * ((c - 5.6) / 2.4); var ph2 = c * 8; G.p.hf = 0.4 * Math.sin(ph2); G.p.hb = -0.4 * Math.sin(ph2); G.p.kf = -0.3 * Math.max(0, -Math.sin(ph2)); G.p.kb = -0.3 * Math.max(0, Math.sin(ph2)); }
+  var HOLD = { lean: 0.02, hf: 0.05, kf: 0, hb: -0.05, kb: 0, sf: 0.40, ef: 1.85, sb: -0.10, eb: 0.15, head: 0 };
+  var SIP = { lean: -0.05, hf: 0.05, kf: 0, hb: -0.05, kb: 0, sf: 1.30, ef: 1.90, sb: -0.10, eb: 0.15, head: -0.3 };
+  function guest(c, W) { // c: sekunder inn i besøket (0–8). Kommer inn fra høyre.
+    var spot = W * 0.84, G = { x: 0, y: 0, rot: 0, p: Object.assign({}, HOLD), facing: -1, scale: 0.88, cup: 1, cupTilt: 0, dizzy: 0 };
+    function walk(ph) { G.p.hf = 0.4 * Math.sin(ph); G.p.hb = -0.4 * Math.sin(ph); G.p.kf = -0.3 * Math.max(0, -Math.sin(ph)); G.p.kb = -0.3 * Math.max(0, Math.sin(ph)); G.y = -Math.abs(Math.cos(ph)) * 2; }
+    if (c < 2.2) { G.x = W + 50 - (W + 50 - spot) * (c / 2.2); walk(c * 8); }
+    else if (c < 5.6) { G.x = spot; var s = Math.min(1, Math.max(0, (c - 2.4) / 0.6)) * (1 - Math.min(1, Math.max(0, (c - 4.8) / 0.6))); G.p = mix(G.p, SIP, s); G.cupTilt = 0.9 * s; }
+    else { G.facing = 1; G.x = spot + (W + 60 - spot) * ((c - 5.6) / 2.4); walk(c * 8); }
     return G;
   }
   function pt(o, a, len) { return { x: o.x + Math.sin(a) * len, y: o.y + Math.cos(a) * len }; }
@@ -94,13 +95,13 @@ function startFight(canvas) {
     var hip = { x: 0, y: -(R.thigh + R.shin) + 4 };
     var kb = pt(hip, P.hb, R.thigh), ab = pt(kb, P.hb + P.kb, R.shin);
     limb(hip, kb, 7, 6, L.pantsDark, L.pantsDark); limb(kb, ab, 6, 5, L.pantsDark, L.pantsDark); shoe(ab, L);
-    var neckBase = pt(hip, Math.PI + P.lean, R.torso), shB = { x: neckBase.x - 6, y: neckBase.y + 4 }, shF = { x: neckBase.x + 6, y: neckBase.y + 4 };
+    var neckBase = pt(hip, Math.PI - P.lean, R.torso), shB = { x: neckBase.x - 6, y: neckBase.y + 4 }, shF = { x: neckBase.x + 6, y: neckBase.y + 4 };
     var eB = pt(shB, P.sb, R.upper), hB = pt(eB, P.sb + P.eb, R.fore);
     limb(shB, eB, 6, 5, L.jacketDark, L.jacketDark); limb(eB, hB, 5, 4.5, L.jacketDark, L.jacketDark); if (L.civil) { ctx.fillStyle = L.skin; ctx.beginPath(); ctx.arc(hB.x, hB.y, 3.6, 0, 7); ctx.fill(); } else glove(hB, 7, L);
     var kf = pt(hip, P.hf, R.thigh), af = pt(kf, P.hf + P.kf, R.shin);
     limb(hip, kf, 7.5, 6.5, L.pants, L.pantsDark); limb(kf, af, 6.5, 5, L.pants, L.pantsDark); shoe(af, L);
     if (L.tito) { ctx.strokeStyle = "#B3261E"; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(kf.x, kf.y); ctx.lineTo(af.x, af.y); ctx.stroke(); }
-    var ux = Math.sin(Math.PI + P.lean), uy = Math.cos(Math.PI + P.lean), nx = -uy, ny = ux;
+    var ux = Math.sin(Math.PI - P.lean), uy = Math.cos(Math.PI - P.lean), nx = -uy, ny = ux;
     var tg = ctx.createLinearGradient(hip.x - 14, 0, hip.x + 14, 0); tg.addColorStop(0, L.jacketDark); tg.addColorStop(0.55, L.jacket); tg.addColorStop(1, L.jacketDark);
     ctx.fillStyle = tg; ctx.beginPath();
     ctx.moveTo(hip.x + nx * 11, hip.y + ny * 11); ctx.lineTo(neckBase.x + nx * 15, neckBase.y + ny * 15 + 3);
@@ -109,14 +110,14 @@ function startFight(canvas) {
     if (L.tito) {
       var b1 = mid(0.12); ctx.strokeStyle = "#5A4630"; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(b1.x + nx * 11, b1.y + ny * 11); ctx.lineTo(b1.x - nx * 11, b1.y - ny * 11); ctx.stroke();
       var m = mid(0.68); ["#C8261E", "#2B57C4", "#E8B53A", "#3E8E4F"].forEach(function (c, i) { ctx.fillStyle = c; ctx.fillRect(m.x - 9 + (i % 2) * 5, m.y - 3 + Math.floor(i / 2) * 4, 4, 3); });
-      ctx.fillStyle = "#E3B441"; [shF, shB].forEach(function (s) { ctx.beginPath(); ctx.ellipse(s.x, s.y - 1, 7, 2.6, P.lean, 0, 7); ctx.fill(); });
+      ctx.fillStyle = "#E3B441"; [shF, shB].forEach(function (s) { ctx.beginPath(); ctx.ellipse(s.x, s.y - 1, 7, 2.6, -P.lean, 0, 7); ctx.fill(); });
     } else {
       var c1 = mid(1), c2 = mid(0.55); ctx.fillStyle = "#EEF0F3"; ctx.beginPath(); ctx.moveTo(c1.x - 5, c1.y + 2); ctx.lineTo(c1.x + 5, c1.y + 2); ctx.lineTo(c2.x, c2.y); ctx.closePath(); ctx.fill();
       ctx.fillStyle = "#B5232A"; ctx.beginPath(); ctx.moveTo(c1.x - 1.6, c1.y + 3); ctx.lineTo(c1.x + 1.6, c1.y + 3); ctx.lineTo(c2.x + 2.2, c2.y + 4); ctx.lineTo(c2.x, c2.y + 7); ctx.lineTo(c2.x - 2.2, c2.y + 4); ctx.closePath(); ctx.fill();
     }
-    var nk = pt(neckBase, Math.PI + P.lean + P.head * 0.5, R.neck); ctx.strokeStyle = L.skin; ctx.lineWidth = 9; ctx.lineCap = "round"; ctx.beginPath(); ctx.moveTo(neckBase.x, neckBase.y); ctx.lineTo(nk.x, nk.y); ctx.stroke();
-    var hc = pt(nk, Math.PI + P.lean + P.head, R.hry - 3);
-    ctx.save(); ctx.translate(hc.x, hc.y); ctx.rotate(-(P.lean + P.head) * 0.9);
+    var nk = pt(neckBase, Math.PI - P.lean - P.head * 0.5, R.neck); ctx.strokeStyle = L.skin; ctx.lineWidth = 9; ctx.lineCap = "round"; ctx.beginPath(); ctx.moveTo(neckBase.x, neckBase.y); ctx.lineTo(nk.x, nk.y); ctx.stroke();
+    var hc = pt(nk, Math.PI - P.lean - P.head, R.hry - 3);
+    ctx.save(); ctx.translate(hc.x, hc.y); ctx.rotate((P.lean + P.head) * 0.9);
     if (faces[key]) { ctx.drawImage(faces[key], -R.hrx * 1.35, -R.hry * 1.3, R.hrx * 2.7, R.hry * 2.6); } else { ctx.fillStyle = L.skin; ctx.beginPath(); ctx.ellipse(0, 0, R.hrx, R.hry, 0, 0, 7); ctx.fill(); if (L.civil) { ctx.fillStyle = "#E9E6E0"; ctx.beginPath(); ctx.ellipse(-3, -R.hry * 0.55, R.hrx * 0.95, R.hry * 0.5, -0.2, 0, 7); ctx.fill(); ctx.beginPath(); ctx.ellipse(2, R.hry * 0.55, R.hrx * 0.7, R.hry * 0.45, 0, 0, 7); ctx.fill(); ctx.fillStyle = "#3A2F28"; ctx.fillRect(4, -4, 4, 2.5); } }
     ctx.restore();
     var eF = pt(shF, P.sf, R.upper), hF = pt(eF, P.sf + P.ef, R.fore);

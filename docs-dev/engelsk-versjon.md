@@ -153,9 +153,10 @@ blir han «huket ut» med vaudeville-kroken fra 30- og 40-tallets tegnefilmer:
 
 1. Gjesten går inn og drikker av koppen som i dag (`guest()` i `tools/fight.js`).
 2. Han senker koppen. Etter ca. 0,4 s kommer en lang, buet stokk (krok i enden,
-   brun/gull) inn fra venstre kant i høyde med halsen.
+   brun/gull) inn fra **høyre** kant i høyde med halsen. Gjesten kommer inn fra høyre
+   (står ved ca. 84 % av bredden) og ser mot venstre.
 3. Kroken hekter seg rundt halsen. Et lite «?» vises over hodet.
-4. Han rykkes bakover og ut til venstre på ca. 0,5 s, med føttene i lufta
+4. Han rykkes bakover og ut til **høyre** på ca. 0,5 s, med føttene i lufta
    (lårene vinklet framover) og en liten støvsky der han stod.
 5. Kampen i forgrunnen fortsetter uforstyrret.
 
