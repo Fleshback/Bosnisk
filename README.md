@@ -23,6 +23,7 @@ En mobilapp for å lære bosnisk (ijekavisk standard), med forklaringer på nors
 | `tools/assemble.py` | Setter sammen `index.html` fra kildekoden |
 | `tools/build_offline.py` | Bygger offline-versjonen i `docs/` |
 | `docs/` | Offline-versjonen (installerbar nettapp) |
+| `assets/icon-source.png` | Kildebildet til app-ikonet |
 
 ## To versjoner
 
