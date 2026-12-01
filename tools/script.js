@@ -118,18 +118,27 @@ function collect() {
   var d = daily(), allowed = S.settings.newPerDay + d.extra * 10 - res.introduced;
   res.backlog = res.overdue > 50 && d.extra === 0;
   if (res.backlog) allowed = 0;
-  res.rNew = res.fNew.concat(res.rNew).slice(0, Math.max(0, allowed));
+  // Bland substantiv og andre ord annenhver gang, så substantiv kommer tidlig
+  var nn = res.rNew.filter(function (id) { var w = W(id.slice(0, -2)) || W(+id.slice(0, -2)); return w && w.t === "n"; }), oo = res.rNew.filter(function (id) { return nn.indexOf(id) < 0; }), mix = [];
+  var nounFirst = res.introduced % 2 === 1;
+  while (nn.length || oo.length) { var A1 = nounFirst ? nn : oo, B1 = nounFirst ? oo : nn; if (A1.length) mix.push(A1.shift()); if (B1.length) mix.push(B1.shift()); }
+  res.rNew = res.fNew.concat(mix).slice(0, Math.max(0, allowed));
   var byDue = function (a, b) { return S.cards[a].due - S.cards[b].due; };
   res.learnNow.sort(byDue); res.learnAhead.sort(byDue); res.reviews.sort(byDue);
   res.news = res.pNew.concat(res.rNew, res.cNew.slice(0, Math.max(0, 5 - res.cIntro)));
   res.remainingNew = allWords().filter(function (w) { var c = S.cards[w + ":r"]; return !locked(W(w)) && (!c || c.st === 0); }).length;
   return res;
 }
-function pickNext(n) {
-  var q = collect();
-  if (q.learnNow.length) return q.learnNow[0];
+function pickNext(n, recent) {
+  var q = collect(); recent = recent || [];
+  var fresh = function (l) { return l.filter(function (id) { return recent.indexOf(id) < 0; }); };
+  var ln = fresh(q.learnNow); if (ln.length) return ln[0];
   if (q.reviews.length && q.news.length) return n % 3 === 2 ? q.news[0] : q.reviews[0];
-  return q.reviews[0] || q.news[0] || q.learnAhead[0] || null;
+  if (q.reviews.length || q.news.length) return q.reviews[0] || q.news[0];
+  var la = fresh(q.learnAhead); if (la.length) return la[0];
+  if (q.learnNow.length) return q.learnNow[0];
+  if (q.learnAhead.length) return { wait: q.learnAhead[0], due: S.cards[q.learnAhead[0]].due };
+  return null;
 }
 
 /* ---------- Ord-hjelpere ---------- */
@@ -570,9 +579,9 @@ function go(v, arg) { hideTip(); UI.view = v; UI.arg = arg; render(); window.scr
 function render() {
   if (!S.settings.me && LES) return vWelcome();
   var v = UI.view, a = UI.arg || {};
-  var navMap = { home: "home", cards: "home", lessons: "lessons", lesson: "lessons", sent: "lessons", cases: "lessons", exceptions: "lessons", dialogs: "lessons", dialog: "lessons", drill: "lessons", own: "lessons", oral: "oral", stats: "stats", report: a.kind === "s" ? "lessons" : a.kind === "o" ? "oral" : "home" };
+  var navMap = { home: "home", cards: "home", cardwait: "home", lessons: "lessons", lesson: "lessons", sent: "lessons", cases: "lessons", exceptions: "lessons", dialogs: "lessons", dialog: "lessons", drill: "lessons", own: "lessons", oral: "oral", stats: "stats", report: a.kind === "s" ? "lessons" : a.kind === "o" ? "oral" : "home" };
   setNav(navMap[v] || "more");
-  ({ home: vHome, cards: vCards, report: vReport, lessons: vLessons, lesson: vLesson, sent: vSent, cases: vCases, exceptions: vExceptions, oral: vOral, stats: vStats, more: vMore, words: vWords, edit: vEdit, leeches: vLeeches, settings: vSettings, backup: vBackup, homescreen: vHomescreen, names: vNames, dialogs: vDialogs, dialog: vDialog, drill: vDrill, own: vOwn })[v]();
+  ({ home: vHome, cards: vCards, report: vReport, lessons: vLessons, lesson: vLesson, sent: vSent, cases: vCases, exceptions: vExceptions, oral: vOral, stats: vStats, more: vMore, words: vWords, edit: vEdit, leeches: vLeeches, settings: vSettings, backup: vBackup, homescreen: vHomescreen, names: vNames, cardwait: vCardWait, dialogs: vDialogs, dialog: vDialog, drill: vDrill, own: vOwn })[v]();
 }
 function vWelcome() {
   setNav("home");
@@ -608,9 +617,11 @@ function nextPlan() {
 }
 
 /* Ordkort-økt */
-function startCards() { UI.fc = { n: 0, log: [], start: now() }; nextCard(); }
+function startCards() { UI.fc = { n: 0, log: [], start: now(), recent: [] }; nextCard(); }
 function nextCard() {
-  var id = pickNext(UI.fc.n);
+  clearTimeout(UI.waitT);
+  var id = pickNext(UI.fc.n, UI.fc.recent);
+  if (id && id.wait) { UI.fc.wait = id; go("cardwait"); return; }
   if (!id) { if (UI.fc.log.length) go("report", { kind: "c", log: UI.fc.log }); else if (UI.plan) nextPlan(); else go("home"); return; }
   UI.fc.id = id; UI.fc.side = "front"; UI.fc.shown = now(); UI.fc.gpick = null; UI.fc.gok = null; UI.fc.showTr = false; UI.fc.showUx = false; UI.fc.cz = null; UI.fc.czPick = null;
   go("cards");
@@ -665,6 +676,15 @@ function metaRows(w, fn) {
   if (w.hk) r.push(["Huskeregel", esc(w.hk)]);
   return r.map(function (x) { return "<dt>" + x[0] + "</dt><dd>" + x[1] + "</dd>"; }).join("");
 }
+function vCardWait() {
+  var fc = UI.fc, left = Math.max(0, fc.wait.due - now());
+  view.innerHTML = planBar() + '<div class="card" style="min-height:0;align-items:center;text-align:center"><p class="prompt">Bare kortene du nettopp øvde på, er igjen.</p><p class="muted">De kommer tilbake om litt, så hjernen får en kort pause først. Neste kort om <b id="wait-s">' + Math.ceil(left / 1000) + '</b> sekunder.</p><div class="row" style="justify-content:center"><button class="btn primary" id="w-now">Vis nå</button><button class="btn" id="w-quit">Avslutt</button></div></div>';
+  $("w-now").onclick = function () { fc.recent = []; var id = fc.wait.wait; fc.wait = null; showCard(id); };
+  $("w-quit").onclick = function () { clearTimeout(UI.waitT); if (fc.log.length) go("report", { kind: "c", log: fc.log }); else go("home"); };
+  clearTimeout(UI.waitT);
+  UI.waitT = setTimeout(function tick() { if (UI.view !== "cardwait") return; var l = fc.wait.due - now(); if (l <= 0) { fc.recent = []; nextCard(); return; } var el = $("wait-s"); if (el) el.textContent = Math.ceil(l / 1000); UI.waitT = setTimeout(tick, 1000); }, 1000);
+}
+function showCard(id) { var fc = UI.fc; fc.id = id; fc.side = "front"; fc.shown = now(); fc.gpick = null; fc.gok = null; fc.showTr = false; fc.showUx = false; fc.cz = null; fc.czPick = null; go("cards"); }
 function flip() { UI.fc.ms = now() - UI.fc.shown; UI.fc.side = "back"; render(); }
 function rate(g) {
   var fc = UI.fc, id = fc.id, t = now(), c0 = S.cards[id];
@@ -673,6 +693,7 @@ function rate(g) {
   if (c.lapses >= S.settings.leech && !(c0 && c0.lapses >= S.settings.leech)) { c.le = 1; toast("Merket som vanskelig ord. Se «Vanskelige ord» under Mer."); }
   if (c.gm === 4 && fc.gok === false) toast("Du har bommet på kjønnet fire ganger. Ordet er lagt i «Vanskelige ord».");
   S.cards[id] = c;
+  fc.recent = (fc.recent || []).concat([id]).slice(-3);
   var entry = [t, id, g, Math.round(fc.ms || 0), fc.gok == null ? -1 : fc.gok ? 1 : 0];
   S.logs.r.push(entry); fc.log.push(entry); fc.n++;
   changed(); nextCard();
@@ -1047,7 +1068,7 @@ function vEdit() {
   h += '<label class="f">Ordklasse<select id="f-t">' + Object.keys(TYPE).map(function (k) { return '<option value="' + k + '"' + (w.t === k ? " selected" : "") + '>' + TYPE[k] + '</option>'; }).join("") + '</select></label>';
   h += '<label class="f" id="gwrap">Kjønn<select id="f-g">' + ["m", "z", "s"].map(function (g) { return '<option value="' + g + '"' + (w.g === g ? " selected" : "") + '>' + GN[g][0] + " · " + GN[g][2] + '</option>'; }).join("") + '</select></label>';
   FIELDS.forEach(function (f) { var big = /^(nt|hk|ex|cx)$/.test(f[0]); h += '<label class="f">' + f[1] + (big ? '<textarea id="f-' + f[0] + '">' + esc(w[f[0]] || "") + '</textarea>' : '<input type="text" id="f-' + f[0] + '" value="' + esc(w[f[0]] || "") + '">') + '</label>'; });
-  h += '<div class="row"><button class="btn primary" type="submit">Lagre</button>' + (!isNew && !custom && S.edits[a.id] ? '<button class="btn" type="button" id="reset">Tilbakestill til original</button>' : "") + (custom ? '<button class="btn" type="button" id="del">Slett ordet</button>' : "") + '</div><p class="small muted" id="emsg"></p></form>' + (!isNew && !custom ? '<div class="panel"><h2>Rapporter feil</h2><p class="small muted">Ser du en feil i ordet? Rett feltene over, skriv gjerne en kommentar, og send rapporten på SMS. Du velger selv hvem den går til.</p><label class="f">Kommentar (valgfritt)<textarea id="rep-c" placeholder="For eksempel: kjønnet er feil, eller oversettelsen passer ikke"></textarea></label><a class="btn primary" id="rep" href="#" style="text-decoration:none">Rapporter feil på SMS</a><div id="rep-box" hidden><p class="small muted">Fikk du ikke opp SMS? Kopier teksten og send den selv:</p><textarea id="rep-t" readonly style="min-height:110px"></textarea><button class="btn sm" type="button" id="rep-copy">Kopier</button></div></div>' : "");
+  h += '<div class="row"><button class="btn primary" type="submit">Lagre</button>' + (!isNew && !custom && S.edits[a.id] ? '<button class="btn" type="button" id="reset">Tilbakestill til original</button>' : "") + (custom ? '<button class="btn" type="button" id="del">Slett ordet</button>' : "") + '</div><p class="small muted" id="emsg"></p></form>' + (!isNew && !custom ? '<div class="panel"><h2>Rapporter feil</h2><p class="small muted">Ser du en feil i ordet? Rett feltene over, skriv gjerne en kommentar, og send rapporten til Alexander på SMS.</p><label class="f">Kommentar (valgfritt)<textarea id="rep-c" placeholder="For eksempel: kjønnet er feil, eller oversettelsen passer ikke"></textarea></label><a class="btn primary" id="rep" href="#" style="text-decoration:none">Rapporter feil til Alexander</a><div id="rep-box" hidden><p class="small muted">Fikk du ikke opp SMS? Kopier teksten og send den selv:</p><textarea id="rep-t" readonly style="min-height:110px"></textarea><button class="btn sm" type="button" id="rep-copy">Kopier</button></div></div>' : "");
   view.innerHTML = h;
   function gvis() { $("gwrap").hidden = $("f-t").value !== "n"; }
   $("f-t").onchange = gvis; gvis();
