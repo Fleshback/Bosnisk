@@ -311,6 +311,10 @@ function collect() {
   var d = daily(), allowed = S.settings.newPerDay + d.extra * 10 - res.introduced;
   res.backlog = res.overdue > 50 && d.extra === 0;
   if (res.backlog) allowed = 0;
+  // Rekkefølge for nye ord: egne ord, så tallene under 1000 og de første ordenstallene, så etter frekvens
+  var key = function (id) { var w = W(id.slice(0, -2)) || W(+id.slice(0, -2)); if (!w || typeof w.i === "string") return -1; return isSmallNumber(w) ? (NUMORDER.indexOf(w.b) + 1) / 100 : +(w.fr || 60000); };
+  res.rNew.sort(function (a, b) { return key(a) - key(b); });
+  res.fNew.sort(function (a, b) { return key(a) - key(b); });
   // Bland substantiv og andre ord annenhver gang, så substantiv kommer tidlig
   var nn = res.rNew.filter(function (id) { var w = W(id.slice(0, -2)) || W(+id.slice(0, -2)); return w && w.t === "n"; }), oo = res.rNew.filter(function (id) { return nn.indexOf(id) < 0; }), mix = [];
   var nounFirst = res.introduced % 2 === 1;
@@ -335,6 +339,9 @@ function pickNext(n, recent) {
 }
 
 /* ---------- Ord-hjelpere ---------- */
+var ORDINALS = ["prvi", "drugi", "treći", "četvrti", "peti"];
+var NUMORDER = "jedan dva dvije tri četiri pet šest sedam osam devet deset jedanaest dvanaest trinaest četrnaest petnaest šesnaest sedamnaest osamnaest devetnaest dvadeset trideset četrdeset pedeset šezdeset sedamdeset osamdeset devedeset sto dvjesto prvi drugi treći četvrti peti".split(" ");
+function isSmallNumber(w) { return (w.t === "t" && w.b !== "hiljada" && w.b !== "milion") || ORDINALS.indexOf(w.b) >= 0; }
 var TYPE = { n: "substantiv", v: "verb", a: "adjektiv", d: "adverb", p: "pronomen", r: "preposisjon", c: "konjunksjon", x: "uttrykk", q: "småord", t: "tall" };
 var GN = { m: ["M", "muški", "hankjønn"], z: ["Ž", "ženski", "hunkjønn"], s: ["S", "srednji", "intetkjønn"] };
 function gChip(w) { if (w.t !== "n" || !w.g) return '<span class="chip chip-n">' + esc(TYPE[w.t] || "") + "</span>"; return '<span class="chip chip-' + w.g + '">' + GN[w.g][0] + " · " + GN[w.g][1] + (w.pt ? " · flertall" : "") + "</span>"; }

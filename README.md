@@ -20,6 +20,7 @@ En mobilapp for å lære bosnisk (ijekavisk standard), med forklaringer på nors
 | `tools/script.js`, `tools/extra.css` | Kildekoden som settes inn i `index.html` |
 | `tools/convert.py` | Lager `words.json` fra `data-src/words.src` |
 | `tools/tag.py` | Merker småord og unntak i ordlisten |
+| `tools/freqrank.py` | Gir hvert ord en frekvensrangering (fr=) fra en frekvensliste |
 | `tools/assemble.py` | Setter sammen `index.html` fra kildekoden |
 | `tools/build_offline.py` | Bygger offline-versjonen i `docs/` |
 | `docs/` | Offline-versjonen (installerbar nettapp) |
