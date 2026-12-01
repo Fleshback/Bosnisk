@@ -14,7 +14,7 @@ En mobilapp for å lære bosnisk (ijekavisk standard), med forklaringer på nors
 | Fil | Hva den er |
 |---|---|
 | `index.html` | Selve appen (HTML, CSS og JavaScript i én fil) |
-| `words.json` | Ordlisten (514 ord) |
+| `words.json` | Ordlisten (1504 ord) |
 | `lessons.json` | Leksjoner, navn, kasus, unntak, dialoger og bøyningstabeller |
 | `data-src/words.src` | Kilden til ordlisten, ett ord per linje |
 | `tools/script.js`, `tools/extra.css` | Kildekoden som settes inn i `index.html` |
