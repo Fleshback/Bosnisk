@@ -19,3 +19,5 @@ mark.hl { background: none; color: inherit; font-weight: 700; padding: 0; }
 .plan { display: flex; gap: 6px; font-size: .78rem; color: var(--muted); }
 .plan span.on { color: var(--accent); font-weight: 600; }
 .ratings3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.greet { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.greet h1 { font-size: 1.4rem; line-height: 1.3; }

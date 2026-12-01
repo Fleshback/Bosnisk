@@ -189,6 +189,8 @@ mark.hl { background: none; color: inherit; font-weight: 700; padding: 0; }
 .plan { display: flex; gap: 6px; font-size: .78rem; color: var(--muted); }
 .plan span.on { color: var(--accent); font-weight: 600; }
 .ratings3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.greet { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.greet h1 { font-size: 1.4rem; line-height: 1.3; }
 </style>
 
 <div class="wrap">
@@ -795,11 +797,74 @@ function diagnose(it, userStr) {
   return msgs;
 }
 
+/* ---------- Hilsen på forsiden ---------- */
+// 1 av 10: svært høflig. 1 av 3: hyggelig. Resten: en (kjærlig) fornærmelse,
+// gjerne basert på brukerens egen fremgang.
+function greetStats() {
+  var t = now(), tt = totals(), all = S.logs.r.concat(S.logs.s, S.logs.o), last = all.reduce(function (m, l) { return Math.max(m, l[0]); }, 0);
+  var g30 = S.logs.r.filter(function (l) { return l[0] > t - 30 * DAY && l[4] >= 0; });
+  var tags = {}; S.logs.s.slice(-80).forEach(function (l) { if (!l[7]) return; tags[l[7]] = tags[l[7]] || [0, 0]; tags[l[7]][0]++; if (!l[3]) tags[l[7]][1]++; });
+  var worst = Object.keys(tags).filter(function (k) { return tags[k][0] >= 4; }).sort(function (a, b) { return tags[b][1] / tags[b][0] - tags[a][1] / tags[a][0]; })[0];
+  var leech = leechList().map(function (id) { return W(id).b; });
+  return {
+    learned: tt.learned, utenat: tt.utenat, streak: streak(), away: last ? Math.floor((dayStart(t) - dayStart(last)) / DAY) : -1,
+    genderPct: g30.length >= 10 ? g30.filter(function (l) { return l[4] === 1; }).length / g30.length : null,
+    worst: worst && tags[worst][1] / tags[worst][0] >= 0.3 ? worst : null, leech: leech, overdue: collect().overdue, today: S.logs.r.filter(function (l) { return l[0] >= dayStart(t); }).length
+  };
+}
+var CASEBS = { akk: "akuzativ", "akk-an": "akuzativ", dir: "akuzativ", lok: "lokativ", gen: "genitiv", ins: "instrumental", num: "brojevi", perf: "perfekat", fut: "futur", adj: "pridjevi", pres: "prezent", neg: "negacija", q: "pitanja" };
+function greeting() {
+  var st = greetStats(), z = meG() === "z", g = function (m, f) { return z ? f : m; }, r = Math.random(), pool;
+  if (r < 0.1) pool = [
+    ["Poštovani " + g("gospodine", "gospođo") + ", izvolite, sve je spremno za Vas.", "Ærede " + g("herr", "frue") + ", vær så god, alt er klart for Dem."],
+    ["Dobro došli, uvaženi " + g("gospodine", "gospođo") + ". Čast nam je što ste ovdje.", "Velkommen, aktede " + g("herr", "frue") + ". Det er oss en ære at De er her."],
+    ["Najljepše Vas pozdravljamo i želimo Vam ugodno učenje.", "Vi hilser Dem på det aller vakreste og ønsker Dem en behagelig læringsstund."],
+    ["Smijem li Vam ponuditi kahvu prije nego što počnemo?", "Kan jeg få lov til å tilby Dem en kaffe før vi begynner?"],
+    ["Klanjam Vam se. Vaša posvećenost bosanskom jeziku nas duboko dira.", "Jeg bøyer meg for Dem. Deres hengivenhet til det bosniske språket rører oss dypt."],
+    ["Izvolite, sjedite. Kako je zdravlje, kako porodica?", "Vær så god, sett Dem. Hvordan er helsa, hvordan har familien det?"]
+  ];
+  else if (r < 0.1 + 1 / 3) {
+    pool = [
+      ["Dobro jutro, srce! Danas ćeš naučiti nešto lijepo.", "God morgen, hjertet mitt! I dag skal du lære noe fint."],
+      ["Bravo, " + g("junače", "ljepotice") + "! Svaki dan si " + g("bolji", "bolja") + ".", "Bravo, " + g("helten min", "vakre") + "! Du blir bedre for hver dag."],
+      ["Sretan sam što si tu. Hajde da učimo!", "Jeg er glad for at du er her. Kom, la oss lære!"],
+      ["Ti si " + g("pravi majstor", "prava majstorica") + ". Polako, ali sigurno.", "Du er en ekte mester. Sakte, men sikkert."],
+      ["Mašala! Kako napreduješ!", "Så flott! Som du gjør fremgang!"],
+      ["Kahva je spremna, a ti si " + g("spreman", "spremna") + " za bosanski.", "Kaffen er klar, og du er klar for bosnisk."]
+    ];
+    if (st.streak >= 3) pool.push([st.streak + " dana zaredom! Svaka čast!", st.streak + " dager på rad! All ære!"]);
+    if (st.learned >= 20) pool.push(["Već znaš " + st.learned + " riječi. Ponosni smo na tebe!", "Du kan allerede " + st.learned + " ord. Vi er stolte av deg!"]);
+    if (st.utenat >= 5) pool.push([st.utenat + " riječi znaš napamet. Glava ti radi kao sat!", "Du kan " + st.utenat + " ord utenat. Hodet ditt går som en klokke!"]);
+  } else {
+    pool = [
+      ["Opet ti? Mislio sam da si " + g("odustao", "odustala") + ".", "Du igjen? Jeg trodde du hadde gitt opp."],
+      ["Hajde, " + g("magarče", "magarice") + ", bosanski se neće sam naučiti.", "Kom igjen, ditt esel, bosnisk lærer seg ikke av seg selv."],
+      ["Gle ko je došao. " + g("Tikvan", "Tikva") + " s planom.", "Se hvem som kom. Et gresskarhode med en plan."],
+      ["Tvoj bosanski je kao burek bez mesa: tužan.", "Bosnisken din er som burek uten kjøtt: trist."],
+      ["Moja baka uči brže od tebe, a ima devedeset godina.", "Bestemoren min lærer raskere enn deg, og hun er nitti år."],
+      ["Ti i gramatika? Kao pas i mačka.", "Du og grammatikken? Som hund og katt."],
+      ["Ajde, " + g("budalo", "budalo") + ", kartice te čekaju.", "Kom igjen, din tosk, kortene venter på deg."],
+      ["Jesi li " + g("došao", "došla") + " da učiš ili samo da gledaš ikonu?", "Kom du for å lære, eller bare for å se på ikonet?"],
+      ["Neretva teče brže nego što ti učiš.", "Neretva renner fortere enn du lærer."],
+      ["Ni Tito nije mogao spasiti tvoj akcenat.", "Ikke engang Tito kunne ha reddet aksenten din."]
+    ];
+    if (st.away >= 2) pool.push(["Gdje si " + g("bio", "bila") + " " + st.away + " dana? Mislio sam da si " + g("umro", "umrla") + ".", "Hvor har du vært i " + st.away + " dager? Jeg trodde du var død."], ["" + st.away + " dana bez bosanskog. Sramota, " + g("magarče", "magarice") + "!", st.away + " dager uten bosnisk. Skam deg, ditt esel!"]);
+    if (st.learned < 30) pool.push(["Znaš " + st.learned + " riječi. Moj pas zna više, a on ne zna ni čitati.", "Du kan " + st.learned + " ord. Hunden min kan flere, og han kan ikke engang lese."]);
+    else pool.push(["Znaš " + st.learned + " riječi. Za psa bi to bilo odlično.", "Du kan " + st.learned + " ord. For en hund hadde det vært utmerket."]);
+    if (st.genderPct != null && st.genderPct < 0.8) pool.push(["Pogađaš rod u " + Math.round(st.genderPct * 100) + " % slučajeva. Kuća je ženskog roda, " + g("genije", "genijalko") + ".", "Du treffer kjønnet i " + Math.round(st.genderPct * 100) + " % av tilfellene. Kuća er hunkjønn, ditt geni."]);
+    if (st.worst) pool.push(["Opet " + (CASEBS[st.worst] || st.worst) + "? Ni komšijin pas ne griješi toliko.", "Igjen " + (TAGN[st.worst] || st.worst) + "? Ikke engang naboens hund bommer så mye."]);
+    if (st.leech.length) { var lw = pick(st.leech); pool.push(["«" + lw + "» te opet pobjeđuje. Sramota.", "«" + lw + "» slår deg igjen. Skammelig."]); }
+    if (st.overdue > 10) pool.push([st.overdue + " kartica te čeka. Šta čekaš ti, Bajram?", st.overdue + " kort venter på deg. Hva venter du på, bajram?"]);
+    if (st.today === 0 && new Date().getHours() >= 18) pool.push(["Danas nisi " + g("naučio", "naučila") + " ništa. Jebote, bravo.", "I dag har du ikke lært noe som helst. Faen, bra jobba."]);
+  }
+  return pick(pool);
+}
+
 /* ---------- Visninger ---------- */
 var UI = { view: "home" };
 var view = $("view");
 function setNav(n) { document.querySelectorAll("nav.bottom button").forEach(function (b) { b.setAttribute("aria-current", b.dataset.nav === n ? "page" : "false"); }); }
-function go(v, arg) { hideTip(); UI.view = v; UI.arg = arg; render(); window.scrollTo(0, 0); }
+function go(v, arg) { hideTip(); if (v === "home") { UI.greet = null; UI.greetTr = false; } UI.view = v; UI.arg = arg; render(); window.scrollTo(0, 0); }
 function render() {
   if (!S.settings.me && LES) return vWelcome();
   var v = UI.view, a = UI.arg || {};
@@ -817,7 +882,8 @@ function planBar() { if (!UI.plan) return ""; var st = [["c", "Ordkort"], ["s", 
 function vHome() {
   var q = collect(), tt = totals(), st = streak(), d = daily();
   var due = q.learnNow.length + q.reviews.length + q.news.length;
-  var h = '<h1>Dobar dan!</h1>';
+  if (!UI.greet) UI.greet = greeting();
+  var gr = UI.greet, h = '<div class="greet"><h1>' + esc(gr[0]) + '</h1>' + (UI.greetTr ? '<p class="small muted">' + esc(gr[1]) + '</p>' : '<button class="reveal" id="gr-tr">Vis oversettelse</button>') + '</div>';
   h += '<button class="btn primary big" id="plan">Dagens økt · ca. 15 min</button><p class="small muted" style="margin-top:-8px">Ordkortene som forfaller, noen setninger og litt muntlig oversettelse.</p>';
   if (q.backlog) h += '<div class="banner">Du har ' + q.overdue + ' forsinkede repetisjoner. Nye ord står på pause til du har tatt dem igjen. Du kan likevel trykke «Lær 10 nye ord til».</div>';
   h += '<div class="panel"><h2>Ordkort</h2><div class="counts"><span><b>' + q.news.length + '</b> nye</span><span><b>' + (q.learnNow.length + q.learnAhead.length) + '</b> læring</span><span><b>' + q.reviews.length + '</b> repetisjon</span></div>';
@@ -830,6 +896,7 @@ function vHome() {
   if ($("start-cards")) $("start-cards").onclick = function () { UI.plan = null; startCards(); };
   if ($("more-new")) $("more-new").onclick = function () { UI.plan = null; daily().extra++; changed(); startCards(); };
   $("plan").onclick = startPlan;
+  if ($("gr-tr")) $("gr-tr").onclick = function () { UI.greetTr = true; render(); };
 }
 function startPlan() { UI.plan = { cur: "c", res: {} }; var q = collect(); if (q.learnNow.length + q.reviews.length + q.news.length + q.learnAhead.length) startCards(); else nextPlan(); }
 function currentLesson() { for (var i = 0; i < LES.lessons.length; i++) if (!S.done[i]) return i; return "m"; }
@@ -1189,7 +1256,7 @@ function vOral() {
 
 /* Claude */
 var HAS = { sample: null, downloads: null };
-var APPVER = "2026-12-01 16:32";
+var APPVER = "2026-12-01 16:35";
 var OFFLINE = !(window.claude && window.claude.use); // kjører utenfor Claude, f.eks. som installert app
 function askClaude(meaning) {
   var ss = UI.ss, it = ss.items[ss.i];
