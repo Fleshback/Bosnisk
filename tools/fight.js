@@ -29,9 +29,10 @@ function startFight(canvas) {
       faces[key] = c; if (reduce) frame(performance.now());
     }; img.src = src;
   }
-  featherFace(FIGHT_HEADS.tito, "a"); featherFace(FIGHT_HEADS.vucic, "b");
+  featherFace(FIGHT_HEADS.tito, "a"); featherFace(FIGHT_HEADS.vucic, "b"); if (FIGHT_HEADS.praljak) featherFace(FIGHT_HEADS.praljak, "c");
   var LOOK = {
     a: { jacket: "#C9C5B6", jacketDark: "#9E9A8B", pants: "#8C887A", pantsDark: "#6F6B5E", glove: "#C8261E", gloveDark: "#8F160F", shoe: "#2A2622", skin: "#C9A88E", tito: 1 },
+    c: { jacket: "#2E2E30", jacketDark: "#1C1C1E", pants: "#2A2A2C", pantsDark: "#19191A", glove: "#D9B9A2", gloveDark: "#B8957D", shoe: "#111111", skin: "#D9B9A2", tito: 0, civil: 1 },
     b: { jacket: "#1F2C4D", jacketDark: "#141D35", pants: "#1A2542", pantsDark: "#111933", glove: "#2650B8", gloveDark: "#173478", shoe: "#141414", skin: "#D9B9A2", tito: 0 }
   };
   function size() { var r = canvas.getBoundingClientRect(); canvas.width = Math.round(r.width * dpr); canvas.height = Math.round(r.height * dpr); }
@@ -66,6 +67,15 @@ function startFight(canvas) {
     if (t > 10.5 && t < 11.3) { A.say = "Druže…"; B.say = "Brate…"; }
     return { A: A, B: B, fx: fx, alpha: 1 - bump(t, 11.6, 12) * 0.9 };
   }
+  var HOLD = { lean: 0.02, hf: 0.05, kf: 0, hb: -0.05, kb: 0, sf: -0.55, ef: -1.7, sb: 0.12, eb: -0.15, head: 0 };
+  var SIP = { lean: -0.05, hf: 0.05, kf: 0, hb: -0.05, kb: 0, sf: -1.05, ef: -2.15, sb: 0.12, eb: -0.15, head: -0.3 };
+  function guest(c, W) { // c: sekunder inn i besøket (0–8)
+    var spot = W * 0.16, G = { x: 0, y: 0, rot: 0, p: Object.assign({}, HOLD), facing: 1, scale: 0.88, cup: 1, cupTilt: 0, dizzy: 0 };
+    if (c < 2.2) { G.x = -50 + (spot + 50) * (c / 2.2); var ph = c * 8; G.p.hf = 0.4 * Math.sin(ph); G.p.hb = -0.4 * Math.sin(ph); G.p.kf = -0.3 * Math.max(0, -Math.sin(ph)); G.p.kb = -0.3 * Math.max(0, Math.sin(ph)); G.y = -Math.abs(Math.cos(ph)) * 2; }
+    else if (c < 5.6) { G.x = spot; var s = Math.min(1, Math.max(0, (c - 2.4) / 0.6)) * (1 - Math.min(1, Math.max(0, (c - 4.8) / 0.6))); G.p = mix(G.p, SIP, s); G.cupTilt = -0.9 * s; }
+    else { G.facing = -1; G.x = spot - (spot + 60) * ((c - 5.6) / 2.4); var ph2 = c * 8; G.p.hf = 0.4 * Math.sin(ph2); G.p.hb = -0.4 * Math.sin(ph2); G.p.kf = -0.3 * Math.max(0, -Math.sin(ph2)); G.p.kb = -0.3 * Math.max(0, Math.sin(ph2)); }
+    return G;
+  }
   function pt(o, a, len) { return { x: o.x + Math.sin(a) * len, y: o.y + Math.cos(a) * len }; }
   function limb(a, b, w0, w1, col, dark) { // tykk strek med avrundede ender og skygge på tvers
     var dx = b.x - a.x, dy = b.y - a.y, L = Math.hypot(dx, dy) || 1, nx = -dy / L, ny = dx / L, w = (w0 + w1);
@@ -80,12 +90,13 @@ function startFight(canvas) {
     ctx.save(); ctx.scale(dpr, dpr);
     ctx.fillStyle = "rgba(0,0,0,0.25)"; ctx.beginPath(); ctx.ellipse(F.x, g + 2, 26 * (1 - Math.min(0.5, -F.y / 80)), 5, 0, 0, 7); ctx.fill();
     ctx.translate(F.x, g + F.y); ctx.scale(facing, 1); ctx.rotate(F.rot);
+    if (F.scale) ctx.scale(F.scale, F.scale);
     var hip = { x: 0, y: -(R.thigh + R.shin) + 4 };
     var kb = pt(hip, P.hb, R.thigh), ab = pt(kb, P.hb + P.kb, R.shin);
     limb(hip, kb, 7, 6, L.pantsDark, L.pantsDark); limb(kb, ab, 6, 5, L.pantsDark, L.pantsDark); shoe(ab, L);
     var neckBase = pt(hip, Math.PI + P.lean, R.torso), shB = { x: neckBase.x - 6, y: neckBase.y + 4 }, shF = { x: neckBase.x + 6, y: neckBase.y + 4 };
     var eB = pt(shB, P.sb, R.upper), hB = pt(eB, P.sb + P.eb, R.fore);
-    limb(shB, eB, 6, 5, L.jacketDark, L.jacketDark); limb(eB, hB, 5, 4.5, L.jacketDark, L.jacketDark); glove(hB, 7, L);
+    limb(shB, eB, 6, 5, L.jacketDark, L.jacketDark); limb(eB, hB, 5, 4.5, L.jacketDark, L.jacketDark); if (L.civil) { ctx.fillStyle = L.skin; ctx.beginPath(); ctx.arc(hB.x, hB.y, 3.6, 0, 7); ctx.fill(); } else glove(hB, 7, L);
     var kf = pt(hip, P.hf, R.thigh), af = pt(kf, P.hf + P.kf, R.shin);
     limb(hip, kf, 7.5, 6.5, L.pants, L.pantsDark); limb(kf, af, 6.5, 5, L.pants, L.pantsDark); shoe(af, L);
     if (L.tito) { ctx.strokeStyle = "#B3261E"; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(kf.x, kf.y); ctx.lineTo(af.x, af.y); ctx.stroke(); }
@@ -106,10 +117,11 @@ function startFight(canvas) {
     var nk = pt(neckBase, Math.PI + P.lean + P.head * 0.5, R.neck); ctx.strokeStyle = L.skin; ctx.lineWidth = 9; ctx.lineCap = "round"; ctx.beginPath(); ctx.moveTo(neckBase.x, neckBase.y); ctx.lineTo(nk.x, nk.y); ctx.stroke();
     var hc = pt(nk, Math.PI + P.lean + P.head, R.hry - 3);
     ctx.save(); ctx.translate(hc.x, hc.y); ctx.rotate(-(P.lean + P.head) * 0.9);
-    if (faces[key]) { if (facing < 0) ctx.scale(-1, 1); ctx.drawImage(faces[key], -R.hrx * 1.35, -R.hry * 1.3, R.hrx * 2.7, R.hry * 2.6); } else { ctx.fillStyle = L.skin; ctx.beginPath(); ctx.ellipse(0, 0, R.hrx, R.hry, 0, 0, 7); ctx.fill(); }
+    if (faces[key]) { ctx.drawImage(faces[key], -R.hrx * 1.35, -R.hry * 1.3, R.hrx * 2.7, R.hry * 2.6); } else { ctx.fillStyle = L.skin; ctx.beginPath(); ctx.ellipse(0, 0, R.hrx, R.hry, 0, 0, 7); ctx.fill(); if (L.civil) { ctx.fillStyle = "#E9E6E0"; ctx.beginPath(); ctx.ellipse(-3, -R.hry * 0.55, R.hrx * 0.95, R.hry * 0.5, -0.2, 0, 7); ctx.fill(); ctx.beginPath(); ctx.ellipse(2, R.hry * 0.55, R.hrx * 0.7, R.hry * 0.45, 0, 0, 7); ctx.fill(); ctx.fillStyle = "#3A2F28"; ctx.fillRect(4, -4, 4, 2.5); } }
     ctx.restore();
     var eF = pt(shF, P.sf, R.upper), hF = pt(eF, P.sf + P.ef, R.fore);
-    limb(shF, eF, 6.5, 5.5, L.jacket, L.jacketDark); limb(eF, hF, 5.5, 4.8, L.jacket, L.jacketDark); glove(hF, 7.5, L);
+    limb(shF, eF, 6.5, 5.5, L.jacket, L.jacketDark); limb(eF, hF, 5.5, 4.8, L.jacket, L.jacketDark);
+    if (L.civil) { ctx.fillStyle = L.skin; ctx.beginPath(); ctx.arc(hF.x, hF.y, 4, 0, 7); ctx.fill(); if (F.cup) { ctx.save(); ctx.translate(hF.x + 3, hF.y - 3); ctx.rotate(F.cupTilt || 0); ctx.fillStyle = "#F4F1EA"; ctx.beginPath(); ctx.moveTo(-4, -6); ctx.lineTo(4, -6); ctx.lineTo(3, 2); ctx.lineTo(-3, 2); ctx.closePath(); ctx.fill(); ctx.fillStyle = "#2B57C4"; ctx.fillRect(-4, -5, 8, 1.4); ctx.restore(); } } else glove(hF, 7.5, L);
     if (F.dizzy > 0.3) { ctx.fillStyle = "#F2C230"; for (var i = 0; i < 3; i++) { var an = performance.now() / 280 + i * 2.1; star(hc.x + Math.cos(an) * 24, hc.y - 22 + Math.sin(an) * 6, 4.5); } }
     var top = { x: hc.x, y: hc.y - 26 }, mt = ctx.getTransform();
     ctx.restore();
@@ -129,6 +141,8 @@ function startFight(canvas) {
     var t = reduce ? 2.95 : ((now - t0) / 1000) % T, W = canvas.width / dpr, S = scene(t, W);
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, canvas.width, canvas.height); ctx.globalAlpha = S.alpha;
     ctx.strokeStyle = C.line; ctx.lineWidth = 1.5 * dpr; ctx.beginPath(); ctx.moveTo(0, canvas.height - 14 * dpr); ctx.lineTo(canvas.width, canvas.height - 14 * dpr); ctx.stroke();
+    var tc = reduce ? -1 : ((now - t0) / 1000) % 30;
+    if (tc >= 13 && tc < 21) { var G = guest(tc - 13, W); fighter(G, "c", G.facing); }
     var pa = fighter(S.A, "a", 1), pb = fighter(S.B, "b", -1);
     if (S.A.say) bubble(pa.x, pa.y - 4 * dpr, S.A.say, -1); if (S.B.say) bubble(pb.x, pb.y - 4 * dpr, S.B.say, 1);
     S.fx.forEach(function (f) { var p = f.who === "a" ? pa : pb; ctx.save(); ctx.font = "900 " + (18 * dpr) + "px system-ui, sans-serif"; ctx.textAlign = "center"; ctx.lineWidth = 4 * dpr; ctx.strokeStyle = C.bg; ctx.fillStyle = "#E8A317"; ctx.translate(p.x, p.y + 48 * dpr); ctx.rotate(-0.15); ctx.strokeText(f.text, 0, 0); ctx.fillText(f.text, 0, 0); ctx.restore(); });
