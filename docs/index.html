@@ -798,7 +798,7 @@ function diagnose(it, userStr) {
 }
 
 /* ---------- Hilsen på forsiden ---------- */
-// 1 av 10: svært høflig. 1 av 3: hyggelig. Resten: en (kjærlig) fornærmelse,
+// 1 av 10: svært høflig. 1 av 10: svært grov. 1 av 3: hyggelig (nøktern). Resten: en (kjærlig) fornærmelse,
 // gjerne basert på brukerens egen fremgang.
 function greetStats() {
   var t = now(), tt = totals(), all = S.logs.r.concat(S.logs.s, S.logs.o), last = all.reduce(function (m, l) { return Math.max(m, l[0]); }, 0);
@@ -823,18 +823,35 @@ function greeting() {
     ["Klanjam Vam se. Vaša posvećenost bosanskom jeziku nas duboko dira.", "Jeg bøyer meg for Dem. Deres hengivenhet til det bosniske språket rører oss dypt."],
     ["Izvolite, sjedite. Kako je zdravlje, kako porodica?", "Vær så god, sett Dem. Hvordan er helsa, hvordan har familien det?"]
   ];
-  else if (r < 0.1 + 1 / 3) {
+  else if (r < 0.2) {
+    // 1 av 10: svært grov
     pool = [
-      ["Dobro jutro, srce! Danas ćeš naučiti nešto lijepo.", "God morgen, hjertet mitt! I dag skal du lære noe fint."],
-      ["Bravo, " + g("junače", "ljepotice") + "! Svaki dan si " + g("bolji", "bolja") + ".", "Bravo, " + g("helten min", "vakre") + "! Du blir bedre for hver dag."],
-      ["Sretan sam što si tu. Hajde da učimo!", "Jeg er glad for at du er her. Kom, la oss lære!"],
-      ["Ti si " + g("pravi majstor", "prava majstorica") + ". Polako, ali sigurno.", "Du er en ekte mester. Sakte, men sikkert."],
-      ["Mašala! Kako napreduješ!", "Så flott! Som du gjør fremgang!"],
-      ["Kahva je spremna, a ti si " + g("spreman", "spremna") + " za bosanski.", "Kaffen er klar, og du er klar for bosnisk."]
+      ["Jebem ti gramatiku, opet ti!", "Faen ta grammatikken, det er deg igjen!"],
+      ["Pička ti materina, je li to bosanski ili norveški s greškama?", "Faen heller, er det bosnisk eller norsk med feil?"],
+      ["Tvoj akuzativ je govno, a lokativ još gore.", "Akkusativen din er dritt, og lokativen er enda verre."],
+      ["Kurac si " + g("naučio", "naučila") + " jučer. Ajde sad, jebote.", "En dritt har du lært i går. Kom igjen nå, for faen."],
+      ["Sranje od izgovora, ali barem si tu, " + g("šupče", "kravo") + ".", "Uttalen er dritt, men du er i det minste her, " + g("drittsekk", "kua di") + "."],
+      ["Jebote, " + g("magarče", "magarice") + ", rod nije tako težak!", "Faen, ditt esel, kjønn er ikke så vanskelig!"],
+      ["Idi u pičku materinu s tim padežima.", "Dra til helvete med de kasusene dine."],
+      ["Da ti jebem znanje, opet ništa ne znaš.", "Faen ta kunnskapen din, du kan fortsatt ingenting."]
     ];
-    if (st.streak >= 3) pool.push([st.streak + " dana zaredom! Svaka čast!", st.streak + " dager på rad! All ære!"]);
-    if (st.learned >= 20) pool.push(["Već znaš " + st.learned + " riječi. Ponosni smo na tebe!", "Du kan allerede " + st.learned + " ord. Vi er stolte av deg!"]);
-    if (st.utenat >= 5) pool.push([st.utenat + " riječi znaš napamet. Glava ti radi kao sat!", "Du kan " + st.utenat + " ord utenat. Hodet ditt går som en klokke!"]);
+    if (st.leech.length) { var lw0 = pick(st.leech); pool.push(["Jebem ti «" + lw0 + "». Sto puta, i opet ništa.", "Faen ta «" + lw0 + "». Hundre ganger, og fortsatt ingenting."]); }
+    if (st.away >= 2) pool.push(["Gdje si se " + g("jebo", "jebala") + " " + st.away + " dana?", "Hvor faen har du vært i " + st.away + " dager?"]);
+  }
+  else if (r < 0.2 + 1 / 3) {
+    // 1 av 3: hyggelig, men nøktern
+    pool = [
+      ["Nije loše.", "Ikke verst."],
+      ["Dobro je. Moglo je i gore.", "Det går greit. Det kunne vært verre."],
+      ["Hajde, učimo malo.", "Kom igjen, la oss lære litt."],
+      ["Vidim da si tu. Dobro.", "Jeg ser at du er her. Bra."],
+      ["Ide polako.", "Det går sakte, men det går."],
+      ["Kahva je spremna. Možemo početi.", "Kaffen er klar. Vi kan begynne."],
+      ["Dobar dan. Bit će to sasvim pristojan dan za učenje.", "God dag. Det blir en helt grei dag for læring."]
+    ];
+    if (st.streak >= 3) pool.push([st.streak + " dana zaredom. Nije loše.", st.streak + " dager på rad. Ikke verst."]);
+    if (st.learned >= 20) pool.push(["Znaš " + st.learned + " riječi. Može to i bolje, ali dobro.", "Du kan " + st.learned + " ord. Det kan bli bedre, men greit nok."]);
+    if (st.utenat >= 5) pool.push([st.utenat + " riječi napamet. Polako ide.", st.utenat + " ord utenat. Det går sakte fremover."]);
   } else {
     pool = [
       ["Opet ti? Mislio sam da si " + g("odustao", "odustala") + ".", "Du igjen? Jeg trodde du hadde gitt opp."],
@@ -1256,7 +1273,7 @@ function vOral() {
 
 /* Claude */
 var HAS = { sample: null, downloads: null };
-var APPVER = "2026-12-01 16:35";
+var APPVER = "2026-12-01 16:39";
 var OFFLINE = !(window.claude && window.claude.use); // kjører utenfor Claude, f.eks. som installert app
 function askClaude(meaning) {
   var ss = UI.ss, it = ss.items[ss.i];
