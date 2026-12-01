@@ -1258,7 +1258,7 @@ function vEdit() {
   h += '<label class="f">Ordklasse<select id="f-t">' + Object.keys(TYPE).map(function (k) { return '<option value="' + k + '"' + (w.t === k ? " selected" : "") + '>' + TYPE[k] + '</option>'; }).join("") + '</select></label>';
   h += '<label class="f" id="gwrap">Kjønn<select id="f-g">' + ["m", "z", "s"].map(function (g) { return '<option value="' + g + '"' + (w.g === g ? " selected" : "") + '>' + GN[g][0] + " · " + GN[g][2] + '</option>'; }).join("") + '</select></label>';
   FIELDS.forEach(function (f) { var big = /^(nt|hk|ex|cx)$/.test(f[0]); h += '<label class="f">' + f[1] + (big ? '<textarea id="f-' + f[0] + '">' + esc(w[f[0]] || "") + '</textarea>' : '<input type="text" id="f-' + f[0] + '" value="' + esc(w[f[0]] || "") + '">') + '</label>'; });
-  h += '<div class="row"><button class="btn primary" type="submit">Lagre</button>' + (!isNew && !custom && S.edits[a.id] ? '<button class="btn" type="button" id="reset">Tilbakestill til original</button>' : "") + (custom ? '<button class="btn" type="button" id="del">Slett ordet</button>' : "") + '</div><p class="small muted" id="emsg"></p></form>';
+  h += '<div class="row"><button class="btn primary" type="submit">Lagre</button>' + (!isNew && !custom && S.edits[a.id] ? '<button class="btn" type="button" id="reset">Tilbakestill til original</button>' : "") + (custom ? '<button class="btn" type="button" id="del">Slett ordet</button>' : "") + '</div><p class="small muted" id="emsg"></p></form>' + (!isNew && !custom ? '<div class="panel"><h2>Rapporter feil</h2><p class="small muted">Ser du en feil i ordet? Rett feltene over, skriv gjerne en kommentar, og send rapporten på SMS. Du velger selv hvem den går til.</p><label class="f">Kommentar (valgfritt)<textarea id="rep-c" placeholder="For eksempel: kjønnet er feil, eller oversettelsen passer ikke"></textarea></label><a class="btn primary" id="rep" href="#" style="text-decoration:none">Rapporter feil på SMS</a><div id="rep-box" hidden><p class="small muted">Fikk du ikke opp SMS? Kopier teksten og send den selv:</p><textarea id="rep-t" readonly style="min-height:110px"></textarea><button class="btn sm" type="button" id="rep-copy">Kopier</button></div></div>' : "");
   view.innerHTML = h;
   function gvis() { $("gwrap").hidden = $("f-t").value !== "n"; }
   $("f-t").onchange = gvis; gvis();
@@ -1277,6 +1277,21 @@ function vEdit() {
   };
   if ($("reset")) $("reset").onclick = function () { S.edits[a.id] = { ts: now(), reset: 1 }; changed(); toast("Tilbakestilt"); back(); };
   if ($("del")) $("del").onclick = function () { var c = BYID[a.id]; c.del = 1; c.ts = now(); changed(); toast("Slettet"); go("words"); };
+  function reportText() {
+    var base = BYID[a.id], lines = ["Bosnisk: feil i ordlisten", "Ord-ID: " + a.id, "Ord: " + base.b + " (" + base.n + ")"], ch = [];
+    var cur = { t: $("f-t").value, g: $("f-t").value === "n" ? $("f-g").value : base.g };
+    FIELDS.forEach(function (f) { cur[f[0]] = $("f-" + f[0]).value.trim(); });
+    Object.keys(cur).forEach(function (k) { if ((cur[k] || "") !== (base[k] || "") && !(k === "g" && base.t !== "n" && cur.t !== "n")) { var show = function (v) { return k === "g" ? (GN[v] ? GN[v][0] : v || "") : k === "t" ? TYPE[v] || v || "" : v || ""; }; ch.push("- " + (({ t: "Ordklasse", g: "Kjønn" })[k] || (FIELDS.filter(function (f) { return f[0] === k; })[0] || [k, k])[1]) + ": «" + show(base[k]) + "» → «" + show(cur[k]) + "»"); } });
+    if (ch.length) lines.push("Endringer:", ch.join("\n")); else lines.push("Ingen felt endret.");
+    var c = $("rep-c").value.trim(); if (c) lines.push("Kommentar: " + c);
+    return lines.join("\n");
+  }
+  if ($("rep")) $("rep").onclick = function () {
+    var txt = reportText(), l = $("rep");
+    l.href = "sms:?body=" + encodeURIComponent(txt);
+    $("rep-t").value = txt; $("rep-box").hidden = false;
+  };
+  if ($("rep-copy")) $("rep-copy").onclick = function () { var t = $("rep-t"); navigator.clipboard.writeText(t.value).then(function () { toast("Kopiert"); }).catch(function () { t.select(); toast("Marker teksten og kopier"); }); };
 }
 function leechList() { return allWords().filter(function (w) { return isLeech(w) || genderMiss(w) >= 4; }); }
 function vLeeches() {
