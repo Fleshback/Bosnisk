@@ -30,7 +30,7 @@ head = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#B5170C">
+<meta name="theme-color" content="#1F3FA0">
 <meta name="description" content="Lær bosnisk med ordkort, setninger og muntlig oversettelse.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png" type="image/png">
@@ -80,7 +80,7 @@ manifest = {
     "display": "standalone",
     "orientation": "portrait",
     "background_color": "#E4E1D8",
-    "theme_color": "#B5170C",
+    "theme_color": "#1F3FA0",
     "icons": [
         {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
         {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
@@ -125,22 +125,23 @@ self.addEventListener("fetch", (e) => {
 """ % version
 open(os.path.join(DOCS, "sw.js"), "w", encoding="utf8").write(sw)
 
-# Ikoner: lages fra assets/icon-source.png (brutalistisk Tito foran en stjerne).
-# Kildebildet har svarte hjørner rundt et avrundet kvadrat. Vi beskjærer til
-# kvadratet og lager egne, gjennomsiktige avrundede hjørner.
+# Ikoner: lages fra assets/icon-source.png (brutalistisk Tito foran det jugoslaviske flagget).
+# Har kildebildet svarte hjørner, beskjæres de bort. Vi lager egne,
+# gjennomsiktige avrundede hjørner.
 from PIL import Image, ImageDraw
 
 SRC = os.path.join(ROOT, "assets", "icon-source.png")
 
 def icon(size, maskable=False):
     im = Image.open(SRC).convert("RGB")
-    bbox = im.convert("L").point(lambda v: 255 if v > 40 else 0).getbbox()
-    im = im.crop(bbox)
+    framed = sum(im.getpixel((2, 2))) < 60  # har bildet svarte hjørner rundt et avrundet kvadrat?
+    if framed:
+        im = im.crop(im.convert("L").point(lambda v: 255 if v > 40 else 0).getbbox())
     w = min(im.size)
-    im = im.crop((0, 0, w, w))
+    im = im.crop(((im.size[0] - w) // 2, (im.size[1] - w) // 2, (im.size[0] + w) // 2, (im.size[1] + w) // 2))
     if maskable:
-        # maskerbare ikoner må fylle hele flaten: kutt bort de avrundede hjørnene
-        m = int(w * 0.07)
+        # maskerbare ikoner må fylle hele flaten; kutt bort eventuelle avrundede hjørner
+        m = int(w * 0.07) if framed else 0
         return im.crop((m, m, w - m, w - m)).resize((size, size), Image.LANCZOS).convert("RGBA")
     im = im.convert("RGBA")
     mask = Image.new("L", (w, w), 0)
