@@ -1,5 +1,5 @@
 // Service worker for Bosnisk. Versjonen endres automatisk ved hvert bygg.
-const VERSION = "5c3d4c9caf";
+const VERSION = "21404ebabe";
 const CACHE = "bosnisk-" + VERSION;
 const FONTS = "bosnisk-fonts";
 const FILES = ["./", "index.html", "words.json", "lessons.json", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png"];

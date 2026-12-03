@@ -277,13 +277,17 @@ function startFight(canvas) {
     mill: { lean: 0, hf: 1.20, kf: 0, hb: -1.20, kb: 0, sf: 1.50, ef: 0, sb: -1.50, eb: 0, head: 0 },
     spin: { lean: 0, hf: 0.60, kf: 0, hb: -0.60, kb: 0, sf: 0.25, ef: 0.10, sb: -0.25, eb: 0.10, head: 0 },
     freeze: { lean: 0.30, hf: 1.60, kf: -1.60, hb: 0.80, kb: -1.40, sf: 0.10, ef: 0.20, sb: 0.40, eb: 0.30, head: 0.20 },
+    tut: { lean: 0, hf: 0.10, kf: -0.15, hb: -0.10, kb: -0.15, sf: 1.57, ef: -1.57, sb: 0, eb: 1.57, head: 0.25 },
+    robo1: { lean: 0, hf: 0.05, kf: 0, hb: -0.05, kb: 0, sf: 1.57, ef: 0, sb: -0.3, eb: 1.57, head: 0.3 },
+    robo2: { lean: 0, hf: 0.35, kf: -0.5, hb: -0.05, kb: 0, sf: 0.3, ef: 1.57, sb: 1.57, eb: -1.2, head: -0.3 },
+    robo3: { lean: 0.15, hf: 0.05, kf: -0.2, hb: -0.35, kb: -0.3, sf: 0.2, ef: 1.9, sb: 2.7, eb: 0.4, head: 0 },
     watch: { lean: -0.05, hf: 0.15, kf: 0, hb: -0.15, kb: 0, sf: 0.90, ef: 1.40, sb: 0.70, eb: 1.60, head: 0 }
   };
   var HIP = RIG.thigh + RIG.shin - 4;
   // roterer figuren th radianer rundt et punkt «piv» over føttene, plassert i (cx, bakken - lift)
   function around(F, th, cx, lift, facing, piv) { piv = piv || HIP; F.rot = th; F.x = cx - facing * piv * Math.sin(th); F.y = piv * Math.cos(th) - lift; }
   function dance(t, W) {
-    var cx = W * 0.42, A = { x: 0, y: 0, rot: 0, p: Object.assign({}, DP.watch), bare: 1, say: null, dizzy: 0 }, B = { x: 0, y: 0, rot: 0, p: Object.assign({}, DP.watch), bare: 1, say: null, dizzy: 0, flip: 0 };
+    var cx = W * 0.42, A = { x: 0, y: 0, rot: 0, p: Object.assign({}, DP.watch), bare: 1, say: null, dizzy: 0 }, B = { x: 0, y: 0, rot: 0, p: Object.assign({}, DP.watch), bare: 1, say: null, dizzy: 0 };
     var ax = cx - 58, bx = cx + 58, walk = ease(seg(t, 0, 1.3)), beat = Math.floor(t * 2) % 2;
     A.x = -70 + (ax + 70) * walk; B.x = W + 70 - (W + 70 - bx) * walk;
     if (t < 1.3) [A, B].forEach(function (F, i) { var ph = t * 9 + i; F.p = Object.assign({}, DP.watch); F.p.hf = 0.45 * Math.sin(ph); F.p.hb = -0.45 * Math.sin(ph); F.y = -Math.abs(Math.cos(ph)) * 2.5; });
@@ -292,22 +296,29 @@ function startFight(canvas) {
     function foot(F, u) { F.p = mix(DP.crouch, DP.sweep, (Math.sin(u * Math.PI * 3) + 1) / 2); F.y = 30; }
     function mill(F, u, home, facing) { F.p = Object.assign({}, DP.mill); F.p.hf = 1.2 + Math.sin(u * 9) * 0.3; F.p.hb = -1.2 + Math.sin(u * 9) * 0.3; around(F, u * Math.PI * 2.4, home, 86, facing, HIP + RIG.torso / 2); }
     function spinH(F, u, home) { F.p = Object.assign({}, DP.spin); F.p.hf = 0.6 + Math.sin(u * 20) * 0.25; F.p.hb = -0.6 - Math.sin(u * 20) * 0.25; F.rot = Math.PI; F.x = home; F.y = -(HIP + RIG.torso + RIG.neck + RIG.hry * 2 + 4); F.flip = Math.floor(u * 7) % 2; }
+    // electric boogie: armbølge, robot med rykk, moonwalk og poser som «popper»
+    function wave(F, u) { var w = u * 7; F.p = Object.assign({}, DP.watch); F.p.lean = 0; F.p.sf = 1.57 + 0.35 * Math.sin(w); F.p.ef = 0.7 * Math.sin(w - 1.3); F.p.sb = 1.45 + 0.35 * Math.sin(w - 2.2); F.p.eb = 0.7 * Math.sin(w - 3.4); F.p.head = 0.25 * Math.sin(w - 0.6); F.p.lean = 0.08 * Math.sin(w - 1.8); F.p.kf = F.p.kb = -0.15 - 0.15 * Math.max(0, Math.sin(u * 12.6)); F.y = 3 * Math.max(0, Math.sin(u * 12.6)); }
+    function robot(F, u) { var L = [DP.robo1, DP.robo2, DP.robo3, DP.tut], i = Math.floor(u * 3), w = (u * 3) % 1; F.p = mix(L[i % 4], L[(i + 1) % 4], w < 0.8 ? 0 : (w - 0.8) / 0.2); F.y = w < 0.08 ? -2 : 0; }
+    function glide(F, u, home) { var ph = u * 5, s = Math.sin(ph); F.p = Object.assign({}, DP.watch); F.p.sf = 0.3 - 0.4 * s; F.p.ef = 0.6; F.p.sb = 0.3 + 0.4 * s; F.p.eb = 0.6; F.p.head = 0.1;
+      F.p.hf = s > 0 ? 0.25 : -0.05; F.p.kf = s > 0 ? -0.55 : 0; F.p.hb = s > 0 ? -0.05 : 0.25; F.p.kb = s > 0 ? 0 : -0.55; F.x = home - 20 + 45 * u / 2; }
+    function popIn(F, u) { F.p = Object.assign({}, DP.tut); F.y = Math.sin(u * 60) * 0.8 * Math.max(0, 1 - u * 2); }
     function freeze(F, home, facing) { F.p = Object.assign({}, DP.freeze); around(F, 2.5, home, 100, facing); }
     function turn(F, home, facing, steps, t0) { // en dansers runde: liste [varighet, trinn]
       var u = t - t0; for (var i = 0; i < steps.length; i++) { var d = steps[i][0]; if (u < d) { var k = steps[i][1];
-        if (k === "rock") rock(F, u); else if (k === "foot") foot(F, u); else if (k === "mill") mill(F, u, home, facing); else if (k === "spin") spinH(F, u, home); else if (k === "freeze") freeze(F, home, facing); return true; } u -= d; } return false; }
+        if (k === "rock") rock(F, u); else if (k === "foot") foot(F, u); else if (k === "mill") mill(F, u, home, facing); else if (k === "spin") spinH(F, u, home); else if (k === "freeze") freeze(F, home, facing); else if (k === "wave") wave(F, u); else if (k === "robot") robot(F, u); else if (k === "glide") glide(F, u, home); else if (k === "tut") popIn(F, u); return true; } u -= d; } return false; }
     if (t >= 1.3) { watch(A, t); watch(B, t); A.x = ax; B.x = bx; }
     if (t >= 1.3 && t < 3) { A.say = "Muzika!"; B.say = "Ajmo, druže!"; }
-    if (t >= 3 && t < 7) { rock(A, t); rock(B, t + 0.5); }
+    if (t >= 3 && t < 7) { rock(A, t); wave(B, t - 3); }
     var mid = cx; // danseren går fram mot midten
     if (t >= 7 && t < 13) { A.x = mid - 45; turn(A, mid - 45, 1, [[2, "foot"], [2.5, "mill"], [1.5, "freeze"]], 7); B.x = mid + 78; }
     if (t >= 13 && t < 14.2) { B.say = "To je ništa!"; }
-    if (t >= 14 && t < 20) { B.x = mid + 45; turn(B, mid + 45, -1, [[2, "foot"], [2.5, "spin"], [1.5, "freeze"]], 14); A.x = mid - 78; }
-    if (t >= 20 && t < 21.4) { A.say = "Bravo, brate!"; }
+    if (t >= 14 && t < 20) { B.x = mid + 45; turn(B, mid + 45, -1, [[2, "glide"], [2.5, "wave"], [1.5, "tut"]], 14); A.x = mid - 78; }
+    if (t >= 14 && t < 15.2) { B.say = "Električni bugi!"; }
+    if (t >= 20 && t < 21.4) { A.say = "Šta je ovo, robot?"; }
     if (t >= 20 && t < 26) { A.x = mid - 45; turn(A, mid - 45, 1, [[2, "rock"], [2.5, "mill"], [1.5, "freeze"]], 20); B.x = mid + 78; }
-    if (t >= 26 && t < 32) { B.x = mid + 45; turn(B, mid + 45, -1, [[2, "foot"], [2.5, "mill"], [1.5, "spin"]], 26); A.x = mid - 78; }
-    if (t >= 32 && t < 36) { A.x = ax; B.x = bx; rock(A, t); rock(B, t); }
-    if (t >= 36 && t < 39.4) { freeze(A, mid - 62, 1); freeze(B, mid + 62, -1); if (t > 36.4) { A.say = "Bratstvo i breakdance!"; B.say = "Opa!"; } }
+    if (t >= 26 && t < 32) { B.x = mid + 45; turn(B, mid + 45, -1, [[3, "robot"], [2, "glide"], [1, "tut"]], 26); A.x = mid - 78; }
+    if (t >= 32 && t < 36) { A.x = ax; B.x = bx; rock(A, t); robot(B, t - 32); }
+    if (t >= 36 && t < 39.4) { freeze(A, mid - 62, 1); B.x = mid + 62; popIn(B, t - 36); if (t > 36.4) { A.say = "Bratstvo i breakdance!"; B.say = "Opa!"; } }
     return { A: A, B: B, fx: [], alpha: 1 - bump(t, 39.4, 40) * 0.9, box: cx, beat: beat };
   }
   function boombox(x, t) { // liten høyttaler med noter som svever opp
@@ -351,12 +362,17 @@ function startFight(canvas) {
   }
   var HOLD = { lean: 0.02, hf: 0.05, kf: 0, hb: -0.05, kb: 0, sf: 0.40, ef: 1.85, sb: -0.10, eb: 0.15, head: 0 };
   var SIP = { lean: -0.05, hf: 0.05, kf: 0, hb: -0.05, kb: 0, sf: 1.30, ef: 1.90, sb: -0.10, eb: 0.15, head: -0.3 };
-  function guest(c, W) { // c: sekunder inn i besøket (0–7.5). Kommer inn fra høyre, huket ut til høyre.
+  function guest(c, W, charl) { // charl: i dansescenen danser han charleston i stedet for å drikke // c: sekunder inn i besøket (0–7.5). Kommer inn fra høyre, huket ut til høyre.
     var spot = Math.min(W - 24, Math.max(W * 0.42 + 34 + 110, W * 0.8)), G = { spot: spot, x: 0, y: 0, rot: 0, p: Object.assign({}, HOLD), facing: -1, scale: 0.88, cup: 1, cupTilt: 0, dizzy: 0, hook: null, q: false, dust: 0 };
     function walk(ph) { G.p.hf = 0.4 * Math.sin(ph); G.p.hb = -0.4 * Math.sin(ph); G.p.kf = -0.3 * Math.max(0, -Math.sin(ph)); G.p.kb = -0.3 * Math.max(0, Math.sin(ph)); G.y = -Math.abs(Math.cos(ph)) * 2; }
     if (c < 2.2) { G.x = W + 50 - (W + 50 - spot) * (c / 2.2); walk(c * 8); return G; }
     G.x = spot;
-    var s = Math.min(1, Math.max(0, (c - 2.4) / 0.6)) * (1 - Math.min(1, Math.max(0, (c - 4.8) / 0.6))); G.p = mix(G.p, SIP, s); G.cupTilt = 0.9 * s;
+    if (charl) { G.cup = 0; var ph = (c - 2.2) * 7.5, sn = Math.sin(ph), k = Math.min(1, (c - 2.2) * 3) * (c < 5.6 ? 1 : Math.max(0, 1 - (c - 5.6) * 3));
+      G.p = mix(G.p, { lean: 0.12, hf: sn > 0 ? 1.15 * sn : 0.45 * sn, kf: sn > 0 ? -0.1 : -1.9 * -sn, hb: 0.05, kb: -0.25 - 0.2 * Math.abs(sn), sf: 0.3 - 1.1 * sn, ef: 0.9, sb: 0.3 + 1.1 * sn, eb: 0.9, head: 0.15 * sn }, k);
+      G.y = 3 * Math.abs(sn) * k; G.x = spot + 6 * Math.sin(ph / 2) * k;
+      if (c >= 2.6 && c < 3.8) G.say = "Čarlston!";
+    } else {
+    var s = Math.min(1, Math.max(0, (c - 2.4) / 0.6)) * (1 - Math.min(1, Math.max(0, (c - 4.8) / 0.6))); G.p = mix(G.p, SIP, s); G.cupTilt = 0.9 * s; }
     if (c >= 5.4) G.hook = { k: ease(seg(c, 5.4, 5.9)) };          // kroken kommer inn fra høyre kant
     if (c >= 5.9 && c < 6.4) G.q = true;                            // «?» over hodet
     if (c >= 6.3) {                                                 // rykket ut til høyre
@@ -446,12 +462,13 @@ function startFight(canvas) {
     ctx.strokeStyle = C.line; ctx.lineWidth = 1.5 * dpr; ctx.beginPath(); ctx.moveTo(0, canvas.height - 14 * dpr); ctx.lineTo(canvas.width, canvas.height - 14 * dpr); ctx.stroke();
     var tc = reduce ? -1 : ((now - t0) / 1000) % 30;
     if (tc >= 13 && tc < 20.5) {
-      var G = guest(tc - 13, W);
+      var vr = Math.floor((tt - (tc - 13)) / T), G = guest(tc - 13, W, !reduce && FIGHT.modes[vr] === 1);
       if (G.dust > 0 && G.dust < 1) { ctx.save(); ctx.fillStyle = "rgba(170,160,150," + (0.55 * (1 - G.dust)) + ")"; for (var d = 0; d < 5; d++) { ctx.beginPath(); ctx.arc((G.spot + (d - 2) * 9) * dpr, (canvas.height / dpr - 18 - (d % 2) * 6) * dpr, (5 + G.dust * 10 + d) * dpr, 0, 7); ctx.fill(); } ctx.restore(); }
       // tuppen tegnes bak gjesten (posisjonen til halsen fra forrige bilde), resten foran
       if (G.hook && FIGHT.neck) drawHook(FIGHT.neck, G.hook.k, W, "back");
       var gp = fighter(G, "c", G.facing); FIGHT.neck = { x: gp.nx, y: gp.ny };
       if (G.hook) drawHook(FIGHT.neck, G.hook.k, W, "front");
+      if (G.say) bubble(gp.x, Math.min(gp.y - 4 * dpr, canvas.height * 0.4), G.say, 1);
       if (G.q) { ctx.save(); ctx.font = "900 " + (20 * dpr) + "px system-ui, sans-serif"; ctx.textAlign = "center"; ctx.lineWidth = 4 * dpr; ctx.strokeStyle = C.bg; ctx.fillStyle = C.fg; ctx.strokeText("?", gp.x, gp.y - 2 * dpr); ctx.fillText("?", gp.x, gp.y - 2 * dpr); ctx.restore(); }
     }
     if (danceMode) boombox(S.box, t);
@@ -1542,7 +1559,7 @@ function vOral() {
 
 /* Claude */
 var HAS = { sample: null, downloads: null };
-var APPVER = "2026-12-03 02:30";
+var APPVER = "2026-12-03 02:35";
 var OFFLINE = !(window.claude && window.claude.use); // kjører utenfor Claude, f.eks. som installert app
 function askClaude(meaning) {
   var ss = UI.ss, it = ss.items[ss.i];
