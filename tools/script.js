@@ -1503,7 +1503,7 @@ function startSync() {
     bg.style.cssText = "position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(24px) brightness(0.55)" + flip;
     img.style.cssText = "position:relative;width:100%;height:100%;object-fit:contain" + flip;
     o.style.overflow = "hidden"; o.appendChild(bg); o.appendChild(img); document.body.appendChild(o);
-    setTimeout(function () { o.remove(); }, 1000);
+    setTimeout(function () { o.remove(); }, 1100);
   };
   setTimeout(function () { shown = true; }, 1500); // er bildet ikke klart etter 1,5 s, hoppes blinket over
   img.src = isV ? SPLASH.vucic : SPLASH.tito;

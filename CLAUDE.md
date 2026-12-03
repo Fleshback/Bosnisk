@@ -76,7 +76,7 @@ et ord som må fjernes, byttes ut på samme linje.
   `assets/`). Hvert 30. sekund går en gjest (Slobodan) inn fra høyre, drikker av en liten kopp (i dansescenen danser han
   charleston i stedet) og blir så «huket ut» til høyre med vaudeville-kroken (ferdig; bare portrettet mangler). **Lag aldri en scene der gjesten dør, faller om eller drikker gift.**
   Det er avtalt med brukeren.
-- Ved oppstart: portrett av Tito eller Vučić (speilvendt) i 1 s, ett enkelt blink (ikke flere blink
+- Ved oppstart: portrett av Tito eller Vučić (speilvendt) i 1,1 s, ett enkelt blink (ikke flere blink
   på rad, av hensyn til epilepsi).
 - «Rapporter feil til Alexander» i redigeringsvisningen sender en SMS uten mottaker
   (brukeren velger selv). **Legg aldri inn telefonnummer eller e-post: repoet er offentlig.**
