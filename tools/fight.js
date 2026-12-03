@@ -1,4 +1,4 @@
-/* ---------- Slåsskamp på forsiden (loop, 40 sekunder) ----------
+/* ---------- Slåsskamp på forsiden (loop, 40 sekunder: slåsskamp eller breakdance, valgt tilfeldig hver runde) ----------
    2D-rigg med ledd: hver figur har hofte, overkropp, lår/legg og overarm/underarm.
    Vinkler måles fra loddrett ned, positivt = framover (mot motstanderen). */
 var FIGHT = { raf: 0 };
@@ -13,7 +13,7 @@ var POSES = {
   down:  { lean: -0.10, hf: 0.15, kf: -0.30, hb: -0.10, kb: -0.20, sf: 1.60, ef: 0.20, sb: 1.20, eb: 0.40, head: -0.30 }
 };
 function startFight(canvas) {
-  cancelAnimationFrame(FIGHT.raf);
+  cancelAnimationFrame(FIGHT.raf); FIGHT.modes = {};
   var ctx = canvas.getContext("2d"), dpr = Math.min(2, window.devicePixelRatio || 1), T = 40, t0 = performance.now();
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var css = getComputedStyle(document.documentElement), tok = function (n) { return css.getPropertyValue(n).trim() || "#888"; };
@@ -51,9 +51,62 @@ function startFight(canvas) {
     [27.9, "jab", "B", "BUM!"], [29.2, "kickmiss", "B"], [30.1, "quick", "A", "PAF!"],
     [31.2, "say", "Druže, umoran sam.", "I ja, brate."], [33.6, "cross"], [34.0, "ko"]
   ];
+
+  // ---------- Breakdance (40 s): dansebattle med boombox ----------
+  var DP = {
+    rockA: { lean: 0.05, hf: 0.50, kf: -0.30, hb: -0.35, kb: -0.20, sf: 1.20, ef: 1.30, sb: -0.60, eb: 1.00, head: 0.10 },
+    rockB: { lean: -0.05, hf: -0.20, kf: -0.40, hb: 0.40, kb: -0.10, sf: -0.40, ef: 1.60, sb: 1.10, eb: 1.20, head: -0.05 },
+    crouch: { lean: 0.60, hf: 1.40, kf: -2.20, hb: -0.60, kb: -1.60, sf: 0.30, ef: 0.20, sb: -0.20, eb: 0.30, head: 0.30 },
+    sweep: { lean: 0.55, hf: 1.30, kf: -2.10, hb: 1.30, kb: -0.10, sf: 0.20, ef: 0.10, sb: -0.30, eb: 0.20, head: 0.25 },
+    mill: { lean: 0, hf: 1.20, kf: 0, hb: -1.20, kb: 0, sf: 1.50, ef: 0, sb: -1.50, eb: 0, head: 0 },
+    spin: { lean: 0, hf: 0.60, kf: 0, hb: -0.60, kb: 0, sf: 0.25, ef: 0.10, sb: -0.25, eb: 0.10, head: 0 },
+    freeze: { lean: 0.30, hf: 1.60, kf: -1.60, hb: 0.80, kb: -1.40, sf: 0.10, ef: 0.20, sb: 0.40, eb: 0.30, head: 0.20 },
+    watch: { lean: -0.05, hf: 0.15, kf: 0, hb: -0.15, kb: 0, sf: 0.90, ef: 1.40, sb: 0.70, eb: 1.60, head: 0 }
+  };
+  var HIP = RIG.thigh + RIG.shin - 4;
+  // roterer figuren th radianer rundt et punkt «piv» over føttene, plassert i (cx, bakken - lift)
+  function around(F, th, cx, lift, facing, piv) { piv = piv || HIP; F.rot = th; F.x = cx - facing * piv * Math.sin(th); F.y = piv * Math.cos(th) - lift; }
+  function dance(t, W) {
+    var cx = W * 0.42, A = { x: 0, y: 0, rot: 0, p: Object.assign({}, DP.watch), bare: 1, say: null, dizzy: 0 }, B = { x: 0, y: 0, rot: 0, p: Object.assign({}, DP.watch), bare: 1, say: null, dizzy: 0, flip: 0 };
+    var ax = cx - 58, bx = cx + 58, walk = ease(seg(t, 0, 1.3)), beat = Math.floor(t * 2) % 2;
+    A.x = -70 + (ax + 70) * walk; B.x = W + 70 - (W + 70 - bx) * walk;
+    if (t < 1.3) [A, B].forEach(function (F, i) { var ph = t * 9 + i; F.p = Object.assign({}, DP.watch); F.p.hf = 0.45 * Math.sin(ph); F.p.hb = -0.45 * Math.sin(ph); F.y = -Math.abs(Math.cos(ph)) * 2.5; });
+    function watch(F, u) { F.p = Object.assign({}, DP.watch); F.p.head = Math.sin(u * Math.PI * 4) * 0.15; F.y = -Math.abs(Math.sin(u * Math.PI * 2)) * 2; }
+    function rock(F, u) { var b = Math.floor(u * 2) % 2, w = (u * 2) % 1; F.p = mix(b ? DP.rockA : DP.rockB, b ? DP.rockB : DP.rockA, ease(w)); F.y = -Math.abs(Math.sin(u * Math.PI * 2)) * 4; }
+    function foot(F, u) { F.p = mix(DP.crouch, DP.sweep, (Math.sin(u * Math.PI * 3) + 1) / 2); F.y = 30; }
+    function mill(F, u, home, facing) { F.p = Object.assign({}, DP.mill); F.p.hf = 1.2 + Math.sin(u * 9) * 0.3; F.p.hb = -1.2 + Math.sin(u * 9) * 0.3; around(F, u * Math.PI * 2.4, home, 86, facing, HIP + RIG.torso / 2); }
+    function spinH(F, u, home) { F.p = Object.assign({}, DP.spin); F.p.hf = 0.6 + Math.sin(u * 20) * 0.25; F.p.hb = -0.6 - Math.sin(u * 20) * 0.25; F.rot = Math.PI; F.x = home; F.y = -(HIP + RIG.torso + RIG.neck + RIG.hry * 2 + 4); F.flip = Math.floor(u * 7) % 2; }
+    function freeze(F, home, facing) { F.p = Object.assign({}, DP.freeze); around(F, 2.5, home, 100, facing); }
+    function turn(F, home, facing, steps, t0) { // en dansers runde: liste [varighet, trinn]
+      var u = t - t0; for (var i = 0; i < steps.length; i++) { var d = steps[i][0]; if (u < d) { var k = steps[i][1];
+        if (k === "rock") rock(F, u); else if (k === "foot") foot(F, u); else if (k === "mill") mill(F, u, home, facing); else if (k === "spin") spinH(F, u, home); else if (k === "freeze") freeze(F, home, facing); return true; } u -= d; } return false; }
+    if (t >= 1.3) { watch(A, t); watch(B, t); A.x = ax; B.x = bx; }
+    if (t >= 1.3 && t < 3) { A.say = "Muzika!"; B.say = "Ajmo, druže!"; }
+    if (t >= 3 && t < 7) { rock(A, t); rock(B, t + 0.5); }
+    var mid = cx; // danseren går fram mot midten
+    if (t >= 7 && t < 13) { A.x = mid - 45; turn(A, mid - 45, 1, [[2, "foot"], [2.5, "mill"], [1.5, "freeze"]], 7); B.x = mid + 78; }
+    if (t >= 13 && t < 14.2) { B.say = "To je ništa!"; }
+    if (t >= 14 && t < 20) { B.x = mid + 45; turn(B, mid + 45, -1, [[2, "foot"], [2.5, "spin"], [1.5, "freeze"]], 14); A.x = mid - 78; }
+    if (t >= 20 && t < 21.4) { A.say = "Bravo, brate!"; }
+    if (t >= 20 && t < 26) { A.x = mid - 45; turn(A, mid - 45, 1, [[2, "rock"], [2.5, "mill"], [1.5, "freeze"]], 20); B.x = mid + 78; }
+    if (t >= 26 && t < 32) { B.x = mid + 45; turn(B, mid + 45, -1, [[2, "foot"], [2.5, "mill"], [1.5, "spin"]], 26); A.x = mid - 78; }
+    if (t >= 32 && t < 36) { A.x = ax; B.x = bx; rock(A, t); rock(B, t); }
+    if (t >= 36 && t < 39.4) { freeze(A, mid - 62, 1); freeze(B, mid + 62, -1); if (t > 36.4) { A.say = "Bratstvo i breakdance!"; B.say = "Opa!"; } }
+    return { A: A, B: B, fx: [], alpha: 1 - bump(t, 39.4, 40) * 0.9, box: cx, beat: beat };
+  }
+  function boombox(x, t) { // liten høyttaler med noter som svever opp
+    var S = dpr, g = canvas.height - 16 * S, p = 1 + Math.max(0, Math.sin(t * Math.PI * 4)) * 0.12;
+    ctx.save(); ctx.fillStyle = "#2B2B2E"; ctx.fillRect((x - 16) * S, g - 18 * S, 32 * S, 18 * S);
+    ctx.fillStyle = "#9A9AA0"; ctx.fillRect((x - 6) * S, g - 24 * S, 12 * S, 3 * S);
+    ctx.fillStyle = "#555"; [-9, 9].forEach(function (o) { ctx.beginPath(); ctx.arc((x + o) * S, g - 9 * S, 5.5 * S * p, 0, 7); ctx.fill(); });
+    ctx.fillStyle = C.fg; ctx.font = (13 * S) + "px system-ui, sans-serif"; ctx.textAlign = "center";
+    for (var i = 0; i < 4; i++) { var ph = (t * 0.5 + i / 4) % 1; ctx.globalAlpha = (1 - ph) * 0.8; ctx.fillText(i % 2 ? "♪" : "♫", (x + Math.sin(ph * 6 + i) * 14) * S, g - (24 + ph * 60) * S); }
+    ctx.restore();
+  }
+
   function scene(t, W) {
     var A = { x: 0, y: 0, rot: 0, p: Object.assign({}, POSES.guard), dizzy: 0, say: null }, B = { x: 0, y: 0, rot: 0, p: Object.assign({}, POSES.guard), dizzy: 0, say: null }, fx = [];
-    var walk = ease(seg(t, 0, 1.3)), ax = W / 2 - 34, bx = W / 2 + 34;
+    var walk = ease(seg(t, 0, 1.3)), ax = W * 0.42 - 34, bx = W * 0.42 + 34;
     A.x = -70 + (ax + 70) * walk; B.x = W + 70 - (W + 70 - bx) * walk;
     if (t < 1.3) [A, B].forEach(function (F, i) { var ph = t * 9 + i; F.p.hf = 0.45 * Math.sin(ph); F.p.hb = -0.45 * Math.sin(ph); F.p.kf = -0.35 * Math.max(0, -Math.sin(ph)); F.p.kb = -0.35 * Math.max(0, Math.sin(ph)); F.y = -Math.abs(Math.cos(ph)) * 2.5; });
     if (t > 1.3 && t < 2.6) { A.say = "Bratstvo i jedinstvo!"; B.say = "Beograd na vodi!"; }
@@ -83,7 +136,7 @@ function startFight(canvas) {
   var HOLD = { lean: 0.02, hf: 0.05, kf: 0, hb: -0.05, kb: 0, sf: 0.40, ef: 1.85, sb: -0.10, eb: 0.15, head: 0 };
   var SIP = { lean: -0.05, hf: 0.05, kf: 0, hb: -0.05, kb: 0, sf: 1.30, ef: 1.90, sb: -0.10, eb: 0.15, head: -0.3 };
   function guest(c, W) { // c: sekunder inn i besøket (0–7.5). Kommer inn fra høyre, huket ut til høyre.
-    var spot = Math.min(W - 24, W / 2 + 34 + 110), G = { spot: spot, x: 0, y: 0, rot: 0, p: Object.assign({}, HOLD), facing: -1, scale: 0.88, cup: 1, cupTilt: 0, dizzy: 0, hook: null, q: false, dust: 0 };
+    var spot = Math.min(W - 24, Math.max(W * 0.42 + 34 + 110, W * 0.8)), G = { spot: spot, x: 0, y: 0, rot: 0, p: Object.assign({}, HOLD), facing: -1, scale: 0.88, cup: 1, cupTilt: 0, dizzy: 0, hook: null, q: false, dust: 0 };
     function walk(ph) { G.p.hf = 0.4 * Math.sin(ph); G.p.hb = -0.4 * Math.sin(ph); G.p.kf = -0.3 * Math.max(0, -Math.sin(ph)); G.p.kb = -0.3 * Math.max(0, Math.sin(ph)); G.y = -Math.abs(Math.cos(ph)) * 2; }
     if (c < 2.2) { G.x = W + 50 - (W + 50 - spot) * (c / 2.2); walk(c * 8); return G; }
     G.x = spot;
@@ -121,14 +174,14 @@ function startFight(canvas) {
     var L = LOOK[key], P = F.p, R = RIG, g = canvas.height / dpr - 16;
     ctx.save(); ctx.scale(dpr, dpr);
     ctx.fillStyle = "rgba(0,0,0,0.25)"; ctx.beginPath(); ctx.ellipse(F.x, g + 2, 26 * (1 - Math.min(0.5, -F.y / 80)), 5, 0, 0, 7); ctx.fill();
-    ctx.translate(F.x, g + F.y); ctx.scale(facing, 1); ctx.rotate(F.rot);
+    ctx.translate(F.x, g + F.y); ctx.scale(F.flip ? -facing : facing, 1); ctx.rotate(F.rot);
     if (F.scale) ctx.scale(F.scale, F.scale);
     var hip = { x: 0, y: -(R.thigh + R.shin) + 4 };
     var kb = pt(hip, P.hb, R.thigh), ab = pt(kb, P.hb + P.kb, R.shin);
     limb(hip, kb, 7, 6, L.pantsDark, L.pantsDark); limb(kb, ab, 6, 5, L.pantsDark, L.pantsDark); shoe(ab, L);
     var neckBase = pt(hip, Math.PI - P.lean, R.torso), shB = { x: neckBase.x - 6, y: neckBase.y + 4 }, shF = { x: neckBase.x + 6, y: neckBase.y + 4 };
     var eB = pt(shB, P.sb, R.upper), hB = pt(eB, P.sb + P.eb, R.fore);
-    limb(shB, eB, 6, 5, L.jacketDark, L.jacketDark); limb(eB, hB, 5, 4.5, L.jacketDark, L.jacketDark); if (L.civil) { ctx.fillStyle = L.skin; ctx.beginPath(); ctx.arc(hB.x, hB.y, 3.6, 0, 7); ctx.fill(); } else glove(hB, 7, L);
+    limb(shB, eB, 6, 5, L.jacketDark, L.jacketDark); limb(eB, hB, 5, 4.5, L.jacketDark, L.jacketDark); if (L.civil || F.bare) { ctx.fillStyle = L.skin; ctx.beginPath(); ctx.arc(hB.x, hB.y, 3.6, 0, 7); ctx.fill(); } else glove(hB, 7, L);
     var kf = pt(hip, P.hf, R.thigh), af = pt(kf, P.hf + P.kf, R.shin);
     limb(hip, kf, 7.5, 6.5, L.pants, L.pantsDark); limb(kf, af, 6.5, 5, L.pants, L.pantsDark); shoe(af, L);
     if (L.tito) { ctx.strokeStyle = "#B3261E"; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(kf.x, kf.y); ctx.lineTo(af.x, af.y); ctx.stroke(); }
@@ -153,7 +206,7 @@ function startFight(canvas) {
     ctx.restore();
     var eF = pt(shF, P.sf, R.upper), hF = pt(eF, P.sf + P.ef, R.fore);
     limb(shF, eF, 6.5, 5.5, L.jacket, L.jacketDark); limb(eF, hF, 5.5, 4.8, L.jacket, L.jacketDark);
-    if (L.civil) { ctx.fillStyle = L.skin; ctx.beginPath(); ctx.arc(hF.x, hF.y, 4, 0, 7); ctx.fill(); if (F.cup) { ctx.save(); ctx.translate(hF.x + 3, hF.y - 3); ctx.rotate(F.cupTilt || 0); ctx.fillStyle = "#F4F1EA"; ctx.beginPath(); ctx.moveTo(-4, -6); ctx.lineTo(4, -6); ctx.lineTo(3, 2); ctx.lineTo(-3, 2); ctx.closePath(); ctx.fill(); ctx.fillStyle = "#2B57C4"; ctx.fillRect(-4, -5, 8, 1.4); ctx.restore(); } } else glove(hF, 7.5, L);
+    if (L.civil || F.bare) { ctx.fillStyle = L.skin; ctx.beginPath(); ctx.arc(hF.x, hF.y, 4, 0, 7); ctx.fill(); if (F.cup) { ctx.save(); ctx.translate(hF.x + 3, hF.y - 3); ctx.rotate(F.cupTilt || 0); ctx.fillStyle = "#F4F1EA"; ctx.beginPath(); ctx.moveTo(-4, -6); ctx.lineTo(4, -6); ctx.lineTo(3, 2); ctx.lineTo(-3, 2); ctx.closePath(); ctx.fill(); ctx.fillStyle = "#2B57C4"; ctx.fillRect(-4, -5, 8, 1.4); ctx.restore(); } } else glove(hF, 7.5, L);
     if (F.dizzy > 0.3) { ctx.fillStyle = "#F2C230"; for (var i = 0; i < 3; i++) { var an = performance.now() / 280 + i * 2.1; star(hc.x + Math.cos(an) * 24, hc.y - 22 + Math.sin(an) * 6, 4.5); } }
     var top = { x: hc.x, y: hc.y - 26 }, mt = ctx.getTransform();
     ctx.restore();
@@ -170,7 +223,9 @@ function startFight(canvas) {
   function frame(now) {
     if (!canvas.isConnected) return;
     if (canvas.width !== Math.round(canvas.getBoundingClientRect().width * dpr)) size();
-    var t = reduce ? 2.95 : ((now - t0) / 1000) % T, W = canvas.width / dpr, S = scene(t, W);
+    var tt = (now - t0) / 1000, round = Math.floor(tt / T), t = reduce ? 2.95 : tt % T, W = canvas.width / dpr;
+    FIGHT.modes = FIGHT.modes || {}; if (FIGHT.modes[round] == null) FIGHT.modes[round] = FIGHT.force != null ? FIGHT.force : (Math.random() < 0.5 ? 1 : 0);
+    var danceMode = !reduce && FIGHT.modes[round] === 1, S = danceMode ? dance(t, W) : scene(t, W);
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, canvas.width, canvas.height); ctx.globalAlpha = S.alpha;
     ctx.strokeStyle = C.line; ctx.lineWidth = 1.5 * dpr; ctx.beginPath(); ctx.moveTo(0, canvas.height - 14 * dpr); ctx.lineTo(canvas.width, canvas.height - 14 * dpr); ctx.stroke();
     var tc = reduce ? -1 : ((now - t0) / 1000) % 30;
@@ -183,8 +238,10 @@ function startFight(canvas) {
       if (G.hook) drawHook(FIGHT.neck, G.hook.k, W, "front");
       if (G.q) { ctx.save(); ctx.font = "900 " + (20 * dpr) + "px system-ui, sans-serif"; ctx.textAlign = "center"; ctx.lineWidth = 4 * dpr; ctx.strokeStyle = C.bg; ctx.fillStyle = C.fg; ctx.strokeText("?", gp.x, gp.y - 2 * dpr); ctx.fillText("?", gp.x, gp.y - 2 * dpr); ctx.restore(); }
     }
+    if (danceMode) boombox(S.box, t);
     var pa = fighter(S.A, "a", 1), pb = fighter(S.B, "b", -1);
-    if (S.A.say) bubble(pa.x, pa.y - 4 * dpr, S.A.say, -1); if (S.B.say) bubble(pb.x, pb.y - 4 * dpr, S.B.say, 1);
+    var topY = canvas.height * 0.4; // står de på hodet, holdes boblene oppe i bildet
+    if (S.A.say) bubble(pa.x, Math.min(pa.y - 4 * dpr, topY), S.A.say, -1); if (S.B.say) bubble(pb.x, Math.min(pb.y - 4 * dpr, topY), S.B.say, 1);
     S.fx.forEach(function (f) { var p = f.who === "a" ? pa : pb; ctx.save(); ctx.font = "900 " + (18 * dpr) + "px system-ui, sans-serif"; ctx.textAlign = "center"; ctx.lineWidth = 4 * dpr; ctx.strokeStyle = C.bg; ctx.fillStyle = "#E8A317"; ctx.translate(p.x, p.y + 48 * dpr); ctx.rotate(-0.15); ctx.strokeText(f.text, 0, 0); ctx.fillText(f.text, 0, 0); ctx.restore(); });
     ctx.globalAlpha = 1;
     if (!reduce && !document.hidden) FIGHT.raf = requestAnimationFrame(frame);
