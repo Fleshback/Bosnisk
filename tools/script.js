@@ -1498,8 +1498,11 @@ function startSync() {
     var o = document.createElement("div");
     o.setAttribute("aria-hidden", "true");
     o.style.cssText = "position:fixed;inset:0;z-index:100;background:#000;display:flex;align-items:center;justify-content:center";
-    img.style.cssText = "width:100%;height:100%;object-fit:cover" + (isV ? ";transform:scaleX(-1)" : "");
-    o.appendChild(img); document.body.appendChild(o);
+    // hele bildet vises (contain); en uskarp kopi fyller resten av skjermen
+    var flip = isV ? ";transform:scaleX(-1)" : "", bg = img.cloneNode();
+    bg.style.cssText = "position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(24px) brightness(0.55)" + flip;
+    img.style.cssText = "position:relative;width:100%;height:100%;object-fit:contain" + flip;
+    o.style.overflow = "hidden"; o.appendChild(bg); o.appendChild(img); document.body.appendChild(o);
     setTimeout(function () { o.remove(); }, 1000);
   };
   setTimeout(function () { shown = true; }, 1500); // er bildet ikke klart etter 1,5 s, hoppes blinket over
