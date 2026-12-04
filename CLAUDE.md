@@ -74,7 +74,7 @@ et ord som må fjernes, byttes ut på samme linje.
   en dansebattle med boombox (`dance()`: Tito breakdancer, Vučić gjør electric boogie), valgt tilfeldig hver runde (50/50). Midtpunktet
   mellom dem er på 42 % av bredden. Figurer med ledd, figurer med ledd, ansikter fra
   `assets/`). Hvert 30. sekund går en gjest (Slobodan) inn fra høyre, drikker av en liten kopp (i dansescenen danser han
-  charleston i stedet) og blir så «huket ut» til høyre med vaudeville-kroken (ferdig; bare portrettet mangler). **Lag aldri en scene der gjesten dør, faller om eller drikker gift.**
+  charleston i stedet) og blir så «huket ut» til høyre med vaudeville-kroken. **Lag aldri en scene der gjesten dør, faller om eller drikker gift.**
   Det er avtalt med brukeren.
 - Ved oppstart: portrett av Tito eller Vučić (speilvendt) i 1,1 s, ett enkelt blink (ikke flere blink
   på rad, av hensyn til epilepsi).
