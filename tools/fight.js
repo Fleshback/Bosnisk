@@ -156,7 +156,7 @@ function startFight(canvas) {
       G.y = 3 * Math.abs(sn) * k; G.x = spot + 6 * Math.sin(ph / 2) * k;
       if (c >= 2.6 && c < 3.8) G.say = "Čarlston!";
     } else {
-    var s = Math.min(1, Math.max(0, (c - 2.4) / 0.6)) * (1 - Math.min(1, Math.max(0, (c - 4.8) / 0.6))); G.p = mix(G.p, SIP, s); G.cupTilt = 0.9 * s; }
+    var s = Math.min(1, Math.max(0, (c - 2.4) / 0.6)) * (1 - Math.min(1, Math.max(0, (c - 4.8) / 0.6))); G.p = mix(G.p, SIP, s); G.sip = s; }
     if (c >= 5.4) G.hook = { k: ease(seg(c, 5.4, 5.9)) };          // kroken kommer inn fra høyre kant
     if (c >= 5.9 && c < 6.4) G.q = true;                            // «?» over hodet
     if (c >= 6.3) {                                                 // rykket ut til høyre
@@ -220,9 +220,19 @@ function startFight(canvas) {
     ctx.save(); ctx.translate(hc.x, hc.y); ctx.rotate((P.lean + P.head) * 0.9);
     if (faces[key]) { ctx.drawImage(faces[key], -R.hrx * 1.35, -R.hry * 1.3, R.hrx * 2.7, R.hry * 2.6); } else { ctx.fillStyle = L.skin; ctx.beginPath(); ctx.ellipse(0, 0, R.hrx, R.hry, 0, 0, 7); ctx.fill(); if (L.civil) { ctx.fillStyle = "#E9E6E0"; ctx.beginPath(); ctx.ellipse(-3, -R.hry * 0.55, R.hrx * 0.95, R.hry * 0.5, -0.2, 0, 7); ctx.fill(); ctx.beginPath(); ctx.ellipse(2, R.hry * 0.55, R.hrx * 0.7, R.hry * 0.45, 0, 0, 7); ctx.fill(); ctx.fillStyle = "#3A2F28"; ctx.fillRect(4, -4, 4, 2.5); } }
     ctx.restore();
-    var eF = pt(shF, P.sf, R.upper), hF = pt(eF, P.sf + P.ef, R.fore);
+    var sfA = P.sf, efA = P.ef;
+    if (F.sip > 0) { // armen fører koppen til munnen (to-ledds IK), blandet inn med F.sip
+      var rr = (P.lean + P.head) * 0.9, mx = R.hrx * 0.2, my = R.hry * 0.5, mo = { x: hc.x + mx * Math.cos(rr) - my * Math.sin(rr), y: hc.y + mx * Math.sin(rr) + my * Math.cos(rr) };
+      var tx = mo.x + 9 - shF.x, ty = mo.y + 5 - shF.y, d = Math.min(R.upper + R.fore - 0.5, Math.hypot(tx, ty)), base = Math.atan2(tx, ty);
+      var al = Math.acos(Math.max(-1, Math.min(1, (R.upper * R.upper + d * d - R.fore * R.fore) / (2 * R.upper * d))));
+      var s1 = base + al, s2 = base - al, sI = pt(shF, s1, R.upper).y > pt(shF, s2, R.upper).y ? s1 : s2, eI = pt(shF, sI, R.upper);
+      var eAng = Math.atan2(shF.x + tx - eI.x, shF.y + ty - eI.y) - sI;
+      while (eAng - efA > Math.PI) eAng -= 2 * Math.PI; while (efA - eAng > Math.PI) eAng += 2 * Math.PI;
+      sfA = P.sf + (sI - P.sf) * F.sip; efA = P.ef + (eAng - P.ef) * F.sip;
+    }
+    var eF = pt(shF, sfA, R.upper), hF = pt(eF, sfA + efA, R.fore);
     limb(shF, eF, 6.5, 5.5, L.jacket, L.jacketDark); limb(eF, hF, 5.5, 4.8, L.jacket, L.jacketDark);
-    if (L.civil || F.bare) { ctx.fillStyle = L.skin; ctx.beginPath(); ctx.arc(hF.x, hF.y, 4, 0, 7); ctx.fill(); if (F.cup) { ctx.save(); ctx.translate(hF.x + 3, hF.y - 3); ctx.rotate(F.cupTilt || 0); ctx.fillStyle = "#F4F1EA"; ctx.beginPath(); ctx.moveTo(-4, -6); ctx.lineTo(4, -6); ctx.lineTo(3, 2); ctx.lineTo(-3, 2); ctx.closePath(); ctx.fill(); ctx.fillStyle = "#2B57C4"; ctx.fillRect(-4, -5, 8, 1.4); ctx.restore(); } } else glove(hF, 7.5, L);
+    if (L.civil || F.bare) { ctx.fillStyle = L.skin; ctx.beginPath(); ctx.arc(hF.x, hF.y, 4, 0, 7); ctx.fill(); if (F.cup) { ctx.save(); ctx.translate(hF.x + 3, hF.y - 3); ctx.rotate(F.sip ? -1.5 * F.sip : (F.cupTilt || 0)); ctx.fillStyle = "#F4F1EA"; ctx.beginPath(); ctx.moveTo(-4, -6); ctx.lineTo(4, -6); ctx.lineTo(3, 2); ctx.lineTo(-3, 2); ctx.closePath(); ctx.fill(); ctx.fillStyle = "#2B57C4"; ctx.fillRect(-4, -5, 8, 1.4); ctx.restore(); } } else glove(hF, 7.5, L);
     if (F.dizzy > 0.3) { ctx.fillStyle = "#F2C230"; for (var i = 0; i < 3; i++) { var an = performance.now() / 280 + i * 2.1; star(hc.x + Math.cos(an) * 24, hc.y - 22 + Math.sin(an) * 6, 4.5); } }
     var top = { x: hc.x, y: hc.y - 26 }, mt = ctx.getTransform();
     ctx.restore();
